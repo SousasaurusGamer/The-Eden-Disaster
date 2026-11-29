@@ -1,0 +1,1054 @@
+[gd_scene format=3 uid="uid://dfernaf54tomh"]
+
+[node name="EscombrosCiudad" type="StaticBody2D" unique_id=523562102]
+
+[node name="CollisionShape2D" type="CollisionPolygon2D" parent="." unique_id=1613537129]
+z_index = 1
+position = Vector2(12.5, -41)
+polygon = PackedVector2Array(-115.5, -60, -143.5, -51, -139.5, 1, -152.5, -2, -172.5, 6, -181.5, 27, -173.5, 37, -110.5, 50, -48.5, 51, 14.5, 50, 100.5, 48, 160.5, 41, 142.5, 35, 145.5, 25, 132.5, 18, 103.5, 7, 118.5, -18, 109.5, -65, 81.5, -84, 62.5, -69, 55.5, -1, 41.5, 2, 31.5, 8, 17.5, 11, -13.5, 9, -26.5, 9, -44.5, -2, 17.5, -40, 6.5, -51, -56.5, -20, -68.5, -45, -104.5, -40)
+
+[node name="Sombra" type="Node2D" parent="." unique_id=689710051]
+
+[node name="Pieza_001" type="Polygon2D" parent="Sombra" unique_id=540593810]
+color = Color(0.067, 0.102, 0.125, 0.733)
+antialiased = true
+polygon = PackedVector2Array(172, -2, 166.276, 1.365, 149.492, 4.5, 122.794, 7.192, 88, 9.258, 47.482, 10.557, 4, 11, -39.482, 10.557, -80, 9.258, -114.794, 7.192, -141.492, 4.5, -158.276, 1.365, -164, -2, -158.276, -5.365, -141.492, -8.5, -114.794, -11.192, -80, -13.258, -39.482, -14.557, 4, -15, 47.482, -14.557, 88, -13.258, 122.794, -11.192, 149.492, -8.5, 166.276, -5.365)
+
+[node name="Pieza_002" type="Polygon2D" parent="Sombra" unique_id=1967389303]
+color = Color(0.145, 0.188, 0.216, 1)
+antialiased = true
+polygon = PackedVector2Array(171, -3, 165.684, -0.671, 150.1, 1.5, 125.309, 3.364, 93, 4.794, 55.376, 5.693, 15, 6, -25.376, 5.693, -63, 4.794, -95.309, 3.364, -120.1, 1.5, -135.684, -0.671, -141, -3, -135.684, -5.329, -120.1, -7.5, -95.309, -9.364, -63, -10.794, -25.376, -11.693, 15, -12, 55.376, -11.693, 93, -10.794, 125.309, -9.364, 150.1, -7.5, 165.684, -5.329)
+
+[node name="FragmentosTraseros" type="Node2D" parent="." unique_id=508252393]
+
+[node name="Pieza_003" type="Polygon2D" parent="FragmentosTraseros" unique_id=960453115]
+color = Color(0.376, 0.349, 0.329, 1)
+antialiased = true
+polygon = PackedVector2Array(-125, -15, -133, -92, -104, -102, -93, -80, -56, -85, -42, -49, -46, -21)
+
+[node name="Pieza_003_borde" type="Line2D" parent="FragmentosTraseros" unique_id=1621039382]
+points = PackedVector2Array(-125, -15, -133, -92, -104, -102, -93, -80, -56, -85, -42, -49, -46, -21, -125, -15)
+width = 2.0
+default_color = Color(0.176, 0.212, 0.239, 1)
+antialiased = true
+
+[node name="Pieza_004" type="Polygon2D" parent="FragmentosTraseros" unique_id=1019343315]
+color = Color(0.631, 0.545, 0.471, 1)
+antialiased = true
+polygon = PackedVector2Array(-132, -90, -104, -101, -94, -77, -115, -58)
+
+[node name="Detalle_002" type="Line2D" parent="FragmentosTraseros" unique_id=1412455190]
+points = PackedVector2Array(-123, -80, -106, -80)
+width = 1.7
+default_color = Color(0.271, 0.247, 0.243, 1)
+antialiased = true
+
+[node name="Detalle_003" type="Line2D" parent="FragmentosTraseros" unique_id=269568046]
+points = PackedVector2Array(-114.5, -80, -114.5, -71)
+width = 1.5
+default_color = Color(0.271, 0.247, 0.243, 1)
+antialiased = true
+
+[node name="Detalle_004" type="Line2D" parent="FragmentosTraseros" unique_id=141936267]
+points = PackedVector2Array(-105, -70, -85, -70)
+width = 1.7
+default_color = Color(0.271, 0.247, 0.243, 1)
+antialiased = true
+
+[node name="Detalle_005" type="Line2D" parent="FragmentosTraseros" unique_id=2109671641]
+points = PackedVector2Array(-95, -70, -95, -61)
+width = 1.5
+default_color = Color(0.271, 0.247, 0.243, 1)
+antialiased = true
+
+[node name="Detalle_006" type="Line2D" parent="FragmentosTraseros" unique_id=1398519582]
+points = PackedVector2Array(-124, -58, -104, -58)
+width = 1.7
+default_color = Color(0.271, 0.247, 0.243, 1)
+antialiased = true
+
+[node name="Detalle_007" type="Line2D" parent="FragmentosTraseros" unique_id=1388190395]
+points = PackedVector2Array(-114, -58, -114, -49)
+width = 1.5
+default_color = Color(0.271, 0.247, 0.243, 1)
+antialiased = true
+
+[node name="Detalle_008" type="Line2D" parent="FragmentosTraseros" unique_id=1165078215]
+points = PackedVector2Array(-91, -56, -74, -56)
+width = 1.7
+default_color = Color(0.271, 0.247, 0.243, 1)
+antialiased = true
+
+[node name="Detalle_009" type="Line2D" parent="FragmentosTraseros" unique_id=1044803994]
+points = PackedVector2Array(-82.5, -56, -82.5, -47)
+width = 1.5
+default_color = Color(0.271, 0.247, 0.243, 1)
+antialiased = true
+
+[node name="Detalle_010" type="Line2D" parent="FragmentosTraseros" unique_id=205999352]
+points = PackedVector2Array(-114, -39, -87, -39)
+width = 1.7
+default_color = Color(0.271, 0.247, 0.243, 1)
+antialiased = true
+
+[node name="Detalle_011" type="Line2D" parent="FragmentosTraseros" unique_id=2036858303]
+points = PackedVector2Array(-100.5, -39, -100.5, -30)
+width = 1.5
+default_color = Color(0.271, 0.247, 0.243, 1)
+antialiased = true
+
+[node name="Detalle_012" type="Line2D" parent="FragmentosTraseros" unique_id=1556731742]
+points = PackedVector2Array(-70, -66, -50, -66)
+width = 1.7
+default_color = Color(0.271, 0.247, 0.243, 1)
+antialiased = true
+
+[node name="Detalle_013" type="Line2D" parent="FragmentosTraseros" unique_id=1159036395]
+points = PackedVector2Array(-60, -66, -60, -57)
+width = 1.5
+default_color = Color(0.271, 0.247, 0.243, 1)
+antialiased = true
+
+[node name="Pieza_005" type="Polygon2D" parent="FragmentosTraseros" unique_id=249784694]
+color = Color(0.384, 0.349, 0.329, 1)
+antialiased = true
+polygon = PackedVector2Array(65, -25, 74, -107, 93, -124, 123, -98, 130, -60, 110, -24)
+
+[node name="Pieza_005_borde" type="Line2D" parent="FragmentosTraseros" unique_id=1323196996]
+points = PackedVector2Array(65, -25, 74, -107, 93, -124, 123, -98, 130, -60, 110, -24, 65, -25)
+width = 2.0
+default_color = Color(0.18, 0.212, 0.239, 1)
+antialiased = true
+
+[node name="Pieza_006" type="Polygon2D" parent="FragmentosTraseros" unique_id=42645824]
+color = Color(0.694, 0.631, 0.545, 1)
+antialiased = true
+polygon = PackedVector2Array(74, -107, 93, -124, 123, -98, 118, -78, 88, -94)
+
+[node name="Detalle_015" type="Line2D" parent="FragmentosTraseros" unique_id=1990171425]
+points = PackedVector2Array(86, -99, 115, -99)
+width = 1.8
+default_color = Color(0.271, 0.243, 0.243, 1)
+antialiased = true
+
+[node name="Detalle_016" type="Line2D" parent="FragmentosTraseros" unique_id=758877395]
+points = PackedVector2Array(96, -99, 96, -87)
+width = 1.5
+default_color = Color(0.271, 0.243, 0.243, 1)
+antialiased = true
+
+[node name="Detalle_017" type="Line2D" parent="FragmentosTraseros" unique_id=1996163125]
+points = PackedVector2Array(79, -84, 113, -84)
+width = 1.8
+default_color = Color(0.271, 0.243, 0.243, 1)
+antialiased = true
+
+[node name="Detalle_018" type="Line2D" parent="FragmentosTraseros" unique_id=18654552]
+points = PackedVector2Array(89, -84, 89, -72)
+width = 1.5
+default_color = Color(0.271, 0.243, 0.243, 1)
+antialiased = true
+
+[node name="Detalle_019" type="Line2D" parent="FragmentosTraseros" unique_id=462714718]
+points = PackedVector2Array(89, -67, 120, -67)
+width = 1.8
+default_color = Color(0.271, 0.243, 0.243, 1)
+antialiased = true
+
+[node name="Detalle_020" type="Line2D" parent="FragmentosTraseros" unique_id=383221512]
+points = PackedVector2Array(99, -67, 99, -55)
+width = 1.5
+default_color = Color(0.271, 0.243, 0.243, 1)
+antialiased = true
+
+[node name="Detalle_021" type="Line2D" parent="FragmentosTraseros" unique_id=673304965]
+points = PackedVector2Array(92, -49, 120, -49)
+width = 1.8
+default_color = Color(0.271, 0.243, 0.243, 1)
+antialiased = true
+
+[node name="Detalle_022" type="Line2D" parent="FragmentosTraseros" unique_id=1815318569]
+points = PackedVector2Array(102, -49, 102, -37)
+width = 1.5
+default_color = Color(0.271, 0.243, 0.243, 1)
+antialiased = true
+
+[node name="Detalle_025" type="Line2D" parent="FragmentosTraseros" unique_id=1835647389]
+points = PackedVector2Array(91, -106, 85, -124, 98, -139, 110, -130)
+width = 5.0
+default_color = Color(0.204, 0.184, 0.184, 1)
+antialiased = true
+
+[node name="Detalle_026" type="Line2D" parent="FragmentosTraseros" unique_id=1473490644]
+points = PackedVector2Array(91, -106, 85, -124, 98, -139, 110, -130)
+width = 2.4
+default_color = Color(0.678, 0.431, 0.286, 1)
+antialiased = true
+
+[node name="Detalle_027" type="Line2D" parent="FragmentosTraseros" unique_id=969130459]
+points = PackedVector2Array(-102, -78, -95, -106, -84, -116)
+width = 3.0
+default_color = Color(0.678, 0.431, 0.286, 1)
+antialiased = true
+
+[node name="Estructuras" type="Node2D" parent="." unique_id=1669071307]
+
+[node name="Pieza_007" type="Polygon2D" parent="Estructuras" unique_id=1104831492]
+color = Color(0.298, 0.329, 0.341, 1)
+antialiased = true
+polygon = PackedVector2Array(-68, -48, 18, -92, 29, -80, -62, -29)
+
+[node name="Pieza_007_borde" type="Line2D" parent="Estructuras" unique_id=688765039]
+points = PackedVector2Array(-68, -48, 18, -92, 29, -80, -62, -29, -68, -48)
+width = 2.0
+default_color = Color(0.165, 0.192, 0.208, 1)
+antialiased = true
+
+[node name="Pieza_008" type="Polygon2D" parent="Estructuras" unique_id=1724687852]
+color = Color(0.475, 0.51, 0.518, 1)
+antialiased = true
+polygon = PackedVector2Array(-63, -44, 16, -85, 20, -79, -59, -36)
+
+[node name="PiedrasFrente" type="Node2D" parent="." unique_id=651707416]
+
+[node name="Pieza_012" type="Polygon2D" parent="PiedrasFrente" unique_id=1777072664]
+color = Color(0.263, 0.325, 0.361, 1)
+antialiased = true
+polygon = PackedVector2Array(-166, -8, -171, -13.84, -160.8, -35.08, -142.6, -43, -118.55, -37.6, -101, -20.32, -106.85, -7)
+
+[node name="Pieza_012_borde" type="Line2D" parent="PiedrasFrente" unique_id=1926459142]
+points = PackedVector2Array(-166, -8, -171, -13.84, -160.8, -35.08, -142.6, -43, -118.55, -37.6, -101, -20.32, -106.85, -7, -166, -8)
+width = 1.4
+default_color = Color(0.161, 0.227, 0.271, 1)
+antialiased = true
+
+[node name="Pieza_013" type="Polygon2D" parent="PiedrasFrente" unique_id=370339017]
+color = Color(0.451, 0.51, 0.529, 1)
+antialiased = true
+polygon = PackedVector2Array(-160.8, -35.08, -142.6, -43, -118.55, -37.6, -127, -29.32, -153.65, -27.52)
+
+[node name="Pieza_014" type="Polygon2D" parent="PiedrasFrente" unique_id=907228880]
+color = Color(0.161, 0.227, 0.271, 1)
+antialiased = true
+polygon = PackedVector2Array(-166, -8, -171, -13.84, -160.8, -35.08, -154.3, -25.36, -146.5, -14.2, -143.25, -7)
+
+[node name="Detalle_029" type="Line2D" parent="PiedrasFrente" unique_id=377500725]
+points = PackedVector2Array(-142.6, -43, -127, -32.92, -118.55, -37.6)
+width = 1.7
+default_color = Color(0.451, 0.51, 0.529, 1)
+antialiased = true
+
+[node name="Detalle_030" type="Line2D" parent="PiedrasFrente" unique_id=1399556811]
+points = PackedVector2Array(-140.125, -25.337, -143.125, -17.337, -138.125, -13.337, -145.125, -3.337)
+width = 1.2
+default_color = Color(0.161, 0.227, 0.271, 1)
+antialiased = true
+
+[node name="Pieza_015" type="Polygon2D" parent="PiedrasFrente" unique_id=703494230]
+color = Color(0.345, 0.361, 0.365, 1)
+antialiased = true
+polygon = PackedVector2Array(-123, -7, -128, -11.32, -118.36, -27.84, -102.12, -34, -80.66, -29.8, -65, -16.36, -70.22, -6)
+
+[node name="Pieza_015_borde" type="Line2D" parent="PiedrasFrente" unique_id=744824586]
+points = PackedVector2Array(-123, -7, -128, -11.32, -118.36, -27.84, -102.12, -34, -80.66, -29.8, -65, -16.36, -70.22, -6, -123, -7)
+width = 1.4
+default_color = Color(0.231, 0.259, 0.275, 1)
+antialiased = true
+
+[node name="Pieza_016" type="Polygon2D" parent="PiedrasFrente" unique_id=1415291439]
+color = Color(0.565, 0.58, 0.576, 1)
+antialiased = true
+polygon = PackedVector2Array(-118.36, -27.84, -102.12, -34, -80.66, -29.8, -88.2, -23.36, -111.98, -21.96)
+
+[node name="Pieza_017" type="Polygon2D" parent="PiedrasFrente" unique_id=1699508695]
+color = Color(0.231, 0.259, 0.275, 1)
+antialiased = true
+polygon = PackedVector2Array(-123, -7, -128, -11.32, -118.36, -27.84, -112.56, -20.28, -105.6, -11.6, -102.7, -6)
+
+[node name="Detalle_032" type="Line2D" parent="PiedrasFrente" unique_id=2144768006]
+points = PackedVector2Array(-102.12, -34, -88.2, -26.16, -80.66, -29.8)
+width = 1.7
+default_color = Color(0.565, 0.58, 0.576, 1)
+antialiased = true
+
+[node name="Detalle_033" type="Line2D" parent="PiedrasFrente" unique_id=1193134208]
+points = PackedVector2Array(-97.159, -20.434, -100.159, -12.434, -95.159, -8.434, -102.159, 1.566)
+width = 1.2
+default_color = Color(0.231, 0.259, 0.275, 1)
+antialiased = true
+
+[node name="Pieza_018" type="Polygon2D" parent="PiedrasFrente" unique_id=342050343]
+color = Color(0.392, 0.396, 0.416, 1)
+antialiased = true
+polygon = PackedVector2Array(-78, -8, -83, -14.79, -72.16, -38.98, -51.72, -48, -24.71, -41.85, -5, -22.17, -11.57, -7)
+
+[node name="Pieza_018_borde" type="Line2D" parent="PiedrasFrente" unique_id=1755831448]
+points = PackedVector2Array(-78, -8, -83, -14.79, -72.16, -38.98, -51.72, -48, -24.71, -41.85, -5, -22.17, -11.57, -7, -78, -8)
+width = 1.4
+default_color = Color(0.271, 0.286, 0.306, 1)
+antialiased = true
+
+[node name="Pieza_019" type="Polygon2D" parent="PiedrasFrente" unique_id=2003357871]
+color = Color(0.651, 0.643, 0.627, 1)
+antialiased = true
+polygon = PackedVector2Array(-72.16, -38.98, -51.72, -48, -24.71, -41.85, -34.2, -32.42, -64.13, -30.37)
+
+[node name="Pieza_020" type="Polygon2D" parent="PiedrasFrente" unique_id=2001161499]
+color = Color(0.271, 0.286, 0.306, 1)
+antialiased = true
+polygon = PackedVector2Array(-78, -8, -83, -14.79, -72.16, -38.98, -64.86, -27.91, -56.1, -15.2, -52.45, -7)
+
+[node name="Detalle_035" type="Line2D" parent="PiedrasFrente" unique_id=154792490]
+points = PackedVector2Array(-51.72, -48, -34.2, -36.52, -24.71, -41.85)
+width = 1.7
+default_color = Color(0.651, 0.643, 0.627, 1)
+antialiased = true
+
+[node name="Detalle_036" type="Line2D" parent="PiedrasFrente" unique_id=558901046]
+points = PackedVector2Array(-37.123, -34.891, -40.123, -26.891, -35.123, -22.891, -42.123, -12.891)
+width = 1.2
+default_color = Color(0.271, 0.286, 0.306, 1)
+antialiased = true
+
+[node name="Pieza_021" type="Polygon2D" parent="PiedrasFrente" unique_id=587798809]
+color = Color(0.286, 0.353, 0.376, 1)
+antialiased = true
+polygon = PackedVector2Array(-23, -6, -28, -10.51, -17.4, -27.62, 2.2, -34, 28.1, -29.65, 47, -15.73, 40.7, -5)
+
+[node name="Pieza_021_borde" type="Line2D" parent="PiedrasFrente" unique_id=1507167472]
+points = PackedVector2Array(-23, -6, -28, -10.51, -17.4, -27.62, 2.2, -34, 28.1, -29.65, 47, -15.73, 40.7, -5, -23, -6)
+width = 1.4
+default_color = Color(0.192, 0.239, 0.275, 1)
+antialiased = true
+
+[node name="Pieza_022" type="Polygon2D" parent="PiedrasFrente" unique_id=302641099]
+color = Color(0.51, 0.553, 0.549, 1)
+antialiased = true
+polygon = PackedVector2Array(-17.4, -27.62, 2.2, -34, 28.1, -29.65, 19, -22.98, -9.7, -21.53)
+
+[node name="Pieza_023" type="Polygon2D" parent="PiedrasFrente" unique_id=1849227594]
+color = Color(0.192, 0.239, 0.275, 1)
+antialiased = true
+polygon = PackedVector2Array(-23, -6, -28, -10.51, -17.4, -27.62, -10.4, -19.79, -2, -10.8, 1.5, -5)
+
+[node name="Detalle_038" type="Line2D" parent="PiedrasFrente" unique_id=41009613]
+points = PackedVector2Array(2.2, -34, 19, -25.88, 28.1, -29.65)
+width = 1.7
+default_color = Color(0.51, 0.553, 0.549, 1)
+antialiased = true
+
+[node name="Detalle_039" type="Line2D" parent="PiedrasFrente" unique_id=1541074041]
+points = PackedVector2Array(17.004, -19.217, 14.004, -11.217, 19.004, -7.217, 12.004, 2.783)
+width = 1.2
+default_color = Color(0.192, 0.239, 0.275, 1)
+antialiased = true
+
+[node name="Pieza_024" type="Polygon2D" parent="PiedrasFrente" unique_id=278175041]
+color = Color(0.357, 0.4, 0.412, 1)
+antialiased = true
+polygon = PackedVector2Array(35, -6, 30, -11.84, 40.6, -33.08, 60.2, -41, 86.1, -35.6, 105, -18.32, 98.7, -5)
+
+[node name="Pieza_024_borde" type="Line2D" parent="PiedrasFrente" unique_id=797307463]
+points = PackedVector2Array(35, -6, 30, -11.84, 40.6, -33.08, 60.2, -41, 86.1, -35.6, 105, -18.32, 98.7, -5, 35, -6)
+width = 1.4
+default_color = Color(0.204, 0.286, 0.314, 1)
+antialiased = true
+
+[node name="Pieza_025" type="Polygon2D" parent="PiedrasFrente" unique_id=704249004]
+color = Color(0.545, 0.588, 0.573, 1)
+antialiased = true
+polygon = PackedVector2Array(40.6, -33.08, 60.2, -41, 86.1, -35.6, 77, -27.32, 48.3, -25.52)
+
+[node name="Pieza_026" type="Polygon2D" parent="PiedrasFrente" unique_id=657110867]
+color = Color(0.204, 0.286, 0.314, 1)
+antialiased = true
+polygon = PackedVector2Array(35, -6, 30, -11.84, 40.6, -33.08, 47.6, -23.36, 56, -12.2, 59.5, -5)
+
+[node name="Detalle_041" type="Line2D" parent="PiedrasFrente" unique_id=1911580876]
+points = PackedVector2Array(60.2, -41, 77, -30.92, 86.1, -35.6)
+width = 1.7
+default_color = Color(0.545, 0.588, 0.573, 1)
+antialiased = true
+
+[node name="Detalle_042" type="Line2D" parent="PiedrasFrente" unique_id=1785570100]
+points = PackedVector2Array(75.688, -26.299, 72.688, -18.299, 77.688, -14.299, 70.688, -4.299)
+width = 1.2
+default_color = Color(0.204, 0.286, 0.314, 1)
+antialiased = true
+
+[node name="Pieza_027" type="Polygon2D" parent="PiedrasFrente" unique_id=983921110]
+color = Color(0.275, 0.349, 0.384, 1)
+antialiased = true
+polygon = PackedVector2Array(87, -6, 82, -10.13, 92.68, -26.06, 112.56, -32, 138.83, -27.95, 158, -14.99, 151.61, -5)
+
+[node name="Pieza_027_borde" type="Line2D" parent="PiedrasFrente" unique_id=1681753762]
+points = PackedVector2Array(87, -6, 82, -10.13, 92.68, -26.06, 112.56, -32, 138.83, -27.95, 158, -14.99, 151.61, -5, 87, -6)
+width = 1.4
+default_color = Color(0.149, 0.212, 0.247, 1)
+antialiased = true
+
+[node name="Pieza_028" type="Polygon2D" parent="PiedrasFrente" unique_id=641346226]
+color = Color(0.529, 0.569, 0.557, 1)
+antialiased = true
+polygon = PackedVector2Array(92.68, -26.06, 112.56, -32, 138.83, -27.95, 129.6, -21.74, 100.49, -20.39)
+
+[node name="Pieza_029" type="Polygon2D" parent="PiedrasFrente" unique_id=728653560]
+color = Color(0.149, 0.212, 0.247, 1)
+antialiased = true
+polygon = PackedVector2Array(87, -6, 82, -10.13, 92.68, -26.06, 99.78, -18.77, 108.3, -10.4, 111.85, -5)
+
+[node name="Detalle_044" type="Line2D" parent="PiedrasFrente" unique_id=849044123]
+points = PackedVector2Array(112.56, -32, 129.6, -24.44, 138.83, -27.95)
+width = 1.7
+default_color = Color(0.529, 0.569, 0.557, 1)
+antialiased = true
+
+[node name="Detalle_045" type="Line2D" parent="PiedrasFrente" unique_id=2147007377]
+points = PackedVector2Array(115.537, -21.31, 112.537, -13.31, 117.537, -9.31, 110.537, 0.69)
+width = 1.2
+default_color = Color(0.149, 0.212, 0.247, 1)
+antialiased = true
+
+[node name="Pieza_030" type="Polygon2D" parent="PiedrasFrente" unique_id=2134213256]
+color = Color(0.478, 0.38, 0.337, 1)
+antialiased = true
+polygon = PackedVector2Array(-137, -14, -134, -27, -111, -29.6, -108, -14)
+
+[node name="Pieza_030_borde" type="Line2D" parent="PiedrasFrente" unique_id=223889655]
+points = PackedVector2Array(-137, -14, -134, -27, -111, -29.6, -108, -14, -137, -14)
+width = 1.5
+default_color = Color(0.259, 0.247, 0.251, 1)
+antialiased = true
+
+[node name="Pieza_031" type="Polygon2D" parent="PiedrasFrente" unique_id=1096455735]
+color = Color(0.478, 0.38, 0.337, 1)
+antialiased = true
+polygon = PackedVector2Array(-84, -11, -81, -24, -57, -26.6, -54, -11)
+
+[node name="Pieza_031_borde" type="Line2D" parent="PiedrasFrente" unique_id=332599339]
+points = PackedVector2Array(-84, -11, -81, -24, -57, -26.6, -54, -11, -84, -11)
+width = 1.5
+default_color = Color(0.259, 0.247, 0.251, 1)
+antialiased = true
+
+[node name="Pieza_032" type="Polygon2D" parent="PiedrasFrente" unique_id=6244539]
+color = Color(0.478, 0.38, 0.337, 1)
+antialiased = true
+polygon = PackedVector2Array(-18, -13, -15, -23, 0, -25, 3, -13)
+
+[node name="Pieza_032_borde" type="Line2D" parent="PiedrasFrente" unique_id=1452215337]
+points = PackedVector2Array(-18, -13, -15, -23, 0, -25, 3, -13, -18, -13)
+width = 1.5
+default_color = Color(0.259, 0.247, 0.251, 1)
+antialiased = true
+
+[node name="Pieza_033" type="Polygon2D" parent="PiedrasFrente" unique_id=895422552]
+color = Color(0.478, 0.38, 0.337, 1)
+antialiased = true
+polygon = PackedVector2Array(27, -12, 30, -24, 62, -26.4, 65, -12)
+
+[node name="Pieza_033_borde" type="Line2D" parent="PiedrasFrente" unique_id=1112230324]
+points = PackedVector2Array(27, -12, 30, -24, 62, -26.4, 65, -12, 27, -12)
+width = 1.5
+default_color = Color(0.259, 0.247, 0.251, 1)
+antialiased = true
+
+[node name="Pieza_034" type="Polygon2D" parent="PiedrasFrente" unique_id=1260099722]
+color = Color(0.478, 0.38, 0.337, 1)
+antialiased = true
+polygon = PackedVector2Array(110, -10, 113, -24, 141, -26.8, 144, -10)
+
+[node name="Pieza_034_borde" type="Line2D" parent="PiedrasFrente" unique_id=440896293]
+points = PackedVector2Array(110, -10, 113, -24, 141, -26.8, 144, -10, 110, -10)
+width = 1.5
+default_color = Color(0.259, 0.247, 0.251, 1)
+antialiased = true
+
+[node name="Detalles" type="Node2D" parent="." unique_id=703222890]
+
+[node name="Detalle_024" type="Line2D" parent="Detalles" unique_id=1385810617]
+points = PackedVector2Array(-54, -38, 10, -72)
+width = 1.4
+default_color = Color(0.753, 0.631, 0.49, 1)
+antialiased = true
+
+[node name="Pieza_009" type="Polygon2D" parent="Detalles" unique_id=1253173035]
+color = Color(0.725, 0.475, 0.282, 1)
+antialiased = true
+polygon = PackedVector2Array(-43.7, -41, -44.139, -39.648, -45.289, -38.813, -46.711, -38.813, -47.861, -39.648, -48.3, -41, -47.861, -42.352, -46.711, -43.187, -45.289, -43.187, -44.139, -42.352)
+
+[node name="Pieza_010" type="Polygon2D" parent="Detalles" unique_id=1463986151]
+color = Color(0.725, 0.475, 0.282, 1)
+antialiased = true
+polygon = PackedVector2Array(-2.7, -65, -3.139, -63.648, -4.289, -62.813, -5.711, -62.813, -6.861, -63.648, -7.3, -65, -6.861, -66.352, -5.711, -67.187, -4.289, -67.187, -3.139, -66.352)
+
+[node name="Pieza_011" type="Polygon2D" parent="Detalles" unique_id=678507682]
+color = Color(0.725, 0.475, 0.282, 1)
+antialiased = true
+polygon = PackedVector2Array(18.3, -81, 17.861, -79.648, 16.711, -78.813, 15.289, -78.813, 14.139, -79.648, 13.7, -81, 14.139, -82.352, 15.289, -83.187, 16.711, -83.187, 17.861, -82.352)
+
+[node name="Detalle_047" type="Line2D" parent="Detalles" unique_id=1053955241]
+points = PackedVector2Array(-133, -24, -114, -24)
+width = 1.4
+default_color = Color(0.663, 0.58, 0.522, 1)
+antialiased = true
+
+[node name="Detalle_049" type="Line2D" parent="Detalles" unique_id=1712595746]
+points = PackedVector2Array(-80, -21, -60, -21)
+width = 1.4
+default_color = Color(0.663, 0.58, 0.522, 1)
+antialiased = true
+
+[node name="Detalle_051" type="Line2D" parent="Detalles" unique_id=1736249812]
+points = PackedVector2Array(-14, -20, -3, -20)
+width = 1.4
+default_color = Color(0.663, 0.58, 0.522, 1)
+antialiased = true
+
+[node name="Detalle_053" type="Line2D" parent="Detalles" unique_id=816832732]
+points = PackedVector2Array(31, -21, 59, -21)
+width = 1.4
+default_color = Color(0.663, 0.58, 0.522, 1)
+antialiased = true
+
+[node name="Detalle_055" type="Line2D" parent="Detalles" unique_id=14662658]
+points = PackedVector2Array(114, -21, 138, -21)
+width = 1.4
+default_color = Color(0.663, 0.58, 0.522, 1)
+antialiased = true
+
+[node name="Pieza_035" type="Polygon2D" parent="Detalles" unique_id=1430994551]
+color = Color(0.8, 0.682, 0.4, 1)
+antialiased = true
+polygon = PackedVector2Array(18, -24, 59, -25, 65, -15, 17, -12)
+
+[node name="Pieza_035_borde" type="Line2D" parent="Detalles" unique_id=1150143689]
+points = PackedVector2Array(18, -24, 59, -25, 65, -15, 17, -12, 18, -24)
+width = 1.2
+default_color = Color(0.204, 0.231, 0.251, 1)
+antialiased = true
+
+[node name="Pieza_036" type="Polygon2D" parent="Detalles" unique_id=792277362]
+color = Color(0.227, 0.255, 0.255, 1)
+antialiased = true
+polygon = PackedVector2Array(22, -24, 27, -25, 32, -14, 27, -13)
+
+[node name="Pieza_037" type="Polygon2D" parent="Detalles" unique_id=1103859908]
+color = Color(0.227, 0.255, 0.255, 1)
+antialiased = true
+polygon = PackedVector2Array(33, -24, 38, -25, 43, -14, 38, -13)
+
+[node name="Pieza_038" type="Polygon2D" parent="Detalles" unique_id=1641726276]
+color = Color(0.227, 0.255, 0.255, 1)
+antialiased = true
+polygon = PackedVector2Array(44, -24, 49, -25, 54, -14, 49, -13)
+
+[node name="Pieza_039" type="Polygon2D" parent="Detalles" unique_id=1131183024]
+color = Color(0.227, 0.255, 0.255, 1)
+antialiased = true
+polygon = PackedVector2Array(55, -24, 60, -25, 65, -14, 60, -13)
+
+[node name="Detalle_057" type="Line2D" parent="Detalles" unique_id=1535268550]
+points = PackedVector2Array(-145, -16, -130, -38, -100, -35, -88, -51)
+width = 5.0
+default_color = Color(0.2, 0.267, 0.294, 1)
+antialiased = true
+
+[node name="Detalle_058" type="Line2D" parent="Detalles" unique_id=1662371068]
+points = PackedVector2Array(-145, -16, -130, -38, -100, -35, -88, -51)
+width = 1.5
+default_color = Color(0.6, 0.486, 0.353, 1)
+antialiased = true
+
+[node name="Detalle_059" type="Line2D" parent="Detalles" unique_id=151088575]
+points = PackedVector2Array(143, -4, 139, -17, 145, -28, 138, -35)
+width = 2.8
+default_color = Color(0.231, 0.392, 0.298, 1)
+antialiased = true
+
+[node name="Pieza_135" type="Polygon2D" parent="Detalles" unique_id=697486472]
+color = Color(0.325, 0.471, 0.357, 1)
+antialiased = true
+polygon = PackedVector2Array(139, -17, 126, -22, 131, -27, 141, -21)
+
+[node name="Pieza_136" type="Polygon2D" parent="Detalles" unique_id=895188867]
+color = Color(0.341, 0.478, 0.384, 1)
+antialiased = true
+polygon = PackedVector2Array(146, -27, 157, -34, 156, -24)
+
+[node name="Particulas" type="Node2D" parent="." unique_id=968697873]
+
+[node name="Pieza_040" type="Polygon2D" parent="Particulas" unique_id=1275297]
+color = Color(0.553, 0.518, 0.486, 1)
+antialiased = true
+polygon = PackedVector2Array(42.444, -12.532, 44.456, -13.425, 46.378, -13.157, 47.362, -12.174, 43.674, -12.085)
+
+[node name="Pieza_041" type="Polygon2D" parent="Particulas" unique_id=1546421123]
+color = Color(0.702, 0.624, 0.525, 1)
+antialiased = true
+polygon = PackedVector2Array(16.175, -3.519, 17.592, -5.576, 20.088, -4.959, 21.066, -2.696, 17.398, -2.49)
+
+[node name="Pieza_042" type="Polygon2D" parent="Particulas" unique_id=1483987842]
+color = Color(0.553, 0.518, 0.486, 1)
+antialiased = true
+polygon = PackedVector2Array(-171.302, -9.77, -168.704, -11.847, -165.482, -11.224, -164.027, -8.938, -169.484, -8.731)
+
+[node name="Pieza_043" type="Polygon2D" parent="Particulas" unique_id=931615301]
+color = Color(0.702, 0.624, 0.525, 1)
+antialiased = true
+polygon = PackedVector2Array(17.893, -11.403, 17.907, -13.989, 19.985, -13.213, 20.508, -10.368, 18.547, -10.11)
+
+[node name="Pieza_044" type="Polygon2D" parent="Particulas" unique_id=664065078]
+color = Color(0.553, 0.518, 0.486, 1)
+antialiased = true
+polygon = PackedVector2Array(-16.548, -20.533, -13.65, -22.23, -10.554, -21.721, -9.056, -19.854, -14.675, -19.685)
+
+[node name="Pieza_045" type="Polygon2D" parent="Particulas" unique_id=1516247260]
+color = Color(0.392, 0.431, 0.443, 1)
+antialiased = true
+polygon = PackedVector2Array(0.422, -17.258, 2.894, -19.823, 6.429, -19.053, 7.931, -16.232, 2.299, -15.976)
+
+[node name="Pieza_046" type="Polygon2D" parent="Particulas" unique_id=535601453]
+color = Color(0.392, 0.431, 0.443, 1)
+antialiased = true
+polygon = PackedVector2Array(-16.099, -19.963, -15.41, -21.841, -13.493, -21.278, -12.841, -19.211, -15.285, -19.023)
+
+[node name="Pieza_047" type="Polygon2D" parent="Particulas" unique_id=1247645154]
+color = Color(0.702, 0.439, 0.306, 1)
+antialiased = true
+polygon = PackedVector2Array(127.715, -17.199, 130.548, -18.746, 133.486, -18.282, 134.929, -16.58, 129.518, -16.425)
+
+[node name="Pieza_048" type="Polygon2D" parent="Particulas" unique_id=1088568933]
+color = Color(0.702, 0.439, 0.306, 1)
+antialiased = true
+polygon = PackedVector2Array(-85.748, -22.946, -83.506, -25.254, -80.315, -24.561, -78.956, -22.023, -84.05, -21.792)
+
+[node name="Pieza_049" type="Polygon2D" parent="Particulas" unique_id=2060849699]
+color = Color(0.553, 0.518, 0.486, 1)
+antialiased = true
+polygon = PackedVector2Array(178.117, -12.718, 178.722, -14.487, 180.501, -13.956, 181.097, -12.01, 178.862, -11.833)
+
+[node name="Pieza_050" type="Polygon2D" parent="Particulas" unique_id=1519410627]
+color = Color(0.392, 0.431, 0.443, 1)
+antialiased = true
+polygon = PackedVector2Array(-61.231, -6.98, -60.226, -9.459, -57.64, -8.715, -56.742, -5.988, -60.109, -5.74)
+
+[node name="Pieza_051" type="Polygon2D" parent="Particulas" unique_id=1753724849]
+color = Color(0.247, 0.302, 0.329, 1)
+antialiased = true
+polygon = PackedVector2Array(170.854, -17.985, 171.947, -20.326, 174.476, -19.624, 175.381, -17.049, 171.985, -16.815)
+
+[node name="Pieza_052" type="Polygon2D" parent="Particulas" unique_id=246943176]
+color = Color(0.247, 0.302, 0.329, 1)
+antialiased = true
+polygon = PackedVector2Array(-165.702, -7.361, -163.505, -9.622, -160.378, -8.944, -159.047, -6.457, -164.038, -6.231)
+
+[node name="Pieza_053" type="Polygon2D" parent="Particulas" unique_id=1863030069]
+color = Color(0.702, 0.624, 0.525, 1)
+antialiased = true
+polygon = PackedVector2Array(172.701, -6.36, 175.315, -7.434, 177.743, -7.111, 179.004, -5.93, 174.276, -5.823)
+
+[node name="Pieza_054" type="Polygon2D" parent="Particulas" unique_id=1494961744]
+color = Color(0.247, 0.302, 0.329, 1)
+antialiased = true
+polygon = PackedVector2Array(-134.899, -2.728, -133.294, -3.708, -131.546, -3.414, -130.708, -2.335, -133.852, -2.237)
+
+[node name="Pieza_055" type="Polygon2D" parent="Particulas" unique_id=1204462381]
+color = Color(0.392, 0.431, 0.443, 1)
+antialiased = true
+polygon = PackedVector2Array(-143.354, -3.881, -142.833, -4.94, -141.673, -4.622, -141.253, -3.457, -142.829, -3.351)
+
+[node name="Pieza_056" type="Polygon2D" parent="Particulas" unique_id=326559511]
+color = Color(0.247, 0.302, 0.329, 1)
+antialiased = true
+polygon = PackedVector2Array(-153.086, -6.588, -152.172, -8.51, -150.087, -7.933, -149.337, -5.819, -152.149, -5.627)
+
+[node name="Pieza_057" type="Polygon2D" parent="Particulas" unique_id=918575579]
+color = Color(0.247, 0.302, 0.329, 1)
+antialiased = true
+polygon = PackedVector2Array(50.829, -5.113, 53.468, -7.46, 56.929, -6.756, 58.454, -4.174, 52.735, -3.94)
+
+[node name="Pieza_058" type="Polygon2D" parent="Particulas" unique_id=344006337]
+color = Color(0.702, 0.439, 0.306, 1)
+antialiased = true
+polygon = PackedVector2Array(159.653, -9.837, 162.743, -11.516, 165.939, -11.012, 167.511, -9.166, 161.618, -8.998)
+
+[node name="Pieza_059" type="Polygon2D" parent="Particulas" unique_id=931895270]
+color = Color(0.392, 0.431, 0.443, 1)
+antialiased = true
+polygon = PackedVector2Array(-168.231, -21.563, -166.377, -24.021, -163.298, -23.284, -162.065, -20.58, -166.69, -20.334)
+
+[node name="Pieza_060" type="Polygon2D" parent="Particulas" unique_id=2088003290]
+color = Color(0.702, 0.624, 0.525, 1)
+antialiased = true
+polygon = PackedVector2Array(88.017, -13.887, 88.372, -15.827, 90.137, -15.245, 90.667, -13.11, 88.68, -12.916)
+
+[node name="Pieza_061" type="Polygon2D" parent="Particulas" unique_id=1355302161]
+color = Color(0.702, 0.624, 0.525, 1)
+antialiased = true
+polygon = PackedVector2Array(-23.144, -8.426, -19.604, -9.309, -16.774, -9.044, -15.182, -8.073, -21.154, -7.985)
+
+[node name="Pieza_062" type="Polygon2D" parent="Particulas" unique_id=1202474773]
+color = Color(0.702, 0.439, 0.306, 1)
+antialiased = true
+polygon = PackedVector2Array(-74.455, -15.128, -73.852, -16.884, -72.086, -16.358, -71.494, -14.426, -73.715, -14.25)
+
+[node name="Pieza_063" type="Polygon2D" parent="Particulas" unique_id=2048187339]
+color = Color(0.247, 0.302, 0.329, 1)
+antialiased = true
+polygon = PackedVector2Array(64.507, -19.219, 65.136, -21.116, 67.031, -20.547, 67.662, -18.46, 65.296, -18.27)
+
+[node name="Pieza_064" type="Polygon2D" parent="Particulas" unique_id=1352287855]
+color = Color(0.247, 0.302, 0.329, 1)
+antialiased = true
+polygon = PackedVector2Array(39.844, -17.943, 43.328, -19, 46.264, -18.683, 47.869, -17.52, 41.85, -17.414)
+
+[node name="Pieza_065" type="Polygon2D" parent="Particulas" unique_id=1855753833]
+color = Color(0.247, 0.302, 0.329, 1)
+antialiased = true
+polygon = PackedVector2Array(47.169, -13.349, 49.161, -15.767, 52.29, -15.042, 53.57, -12.382, 48.77, -12.14)
+
+[node name="Pieza_066" type="Polygon2D" parent="Particulas" unique_id=1340726285]
+color = Color(0.553, 0.518, 0.486, 1)
+antialiased = true
+polygon = PackedVector2Array(143.112, -8.77, 143.835, -10.365, 145.546, -9.887, 146.154, -8.132, 143.872, -7.973)
+
+[node name="Pieza_067" type="Polygon2D" parent="Particulas" unique_id=931461184]
+color = Color(0.247, 0.302, 0.329, 1)
+antialiased = true
+polygon = PackedVector2Array(171.405, -16.718, 174.558, -18.76, 178.084, -18.148, 179.754, -15.901, 173.492, -15.696)
+
+[node name="Pieza_068" type="Polygon2D" parent="Particulas" unique_id=756611508]
+color = Color(0.392, 0.431, 0.443, 1)
+antialiased = true
+polygon = PackedVector2Array(122.349, -18.816, 123.784, -20.486, 125.98, -19.985, 126.888, -18.149, 123.484, -17.982)
+
+[node name="Pieza_069" type="Polygon2D" parent="Particulas" unique_id=964259912]
+color = Color(0.702, 0.624, 0.525, 1)
+antialiased = true
+polygon = PackedVector2Array(-43.448, -15.462, -42.501, -17.521, -40.286, -16.903, -39.495, -14.638, -42.46, -14.433)
+
+[node name="Pieza_070" type="Polygon2D" parent="Particulas" unique_id=1181477601]
+color = Color(0.702, 0.624, 0.525, 1)
+antialiased = true
+polygon = PackedVector2Array(170.198, -9.177, 171.195, -10.996, 173.248, -10.45, 174.01, -8.45, 171.151, -8.268)
+
+[node name="Pieza_071" type="Polygon2D" parent="Particulas" unique_id=489544260]
+color = Color(0.392, 0.431, 0.443, 1)
+antialiased = true
+polygon = PackedVector2Array(144.253, -7.351, 146.788, -9.777, 150.25, -9.049, 151.749, -6.381, 146.127, -6.139)
+
+[node name="Pieza_072" type="Polygon2D" parent="Particulas" unique_id=1118348222]
+color = Color(0.392, 0.431, 0.443, 1)
+antialiased = true
+polygon = PackedVector2Array(36.228, -15.601, 38.37, -17.519, 41.19, -16.944, 42.43, -14.834, 37.779, -14.642)
+
+[node name="Pieza_073" type="Polygon2D" parent="Particulas" unique_id=1022618978]
+color = Color(0.247, 0.302, 0.329, 1)
+antialiased = true
+polygon = PackedVector2Array(43.78, -4.029, 46.235, -5.385, 48.793, -4.978, 50.046, -3.486, 45.346, -3.35)
+
+[node name="Pieza_074" type="Polygon2D" parent="Particulas" unique_id=2087495673]
+color = Color(0.553, 0.518, 0.486, 1)
+antialiased = true
+polygon = PackedVector2Array(-167.489, -15.338, -167.274, -17.775, -165.195, -17.044, -164.622, -14.363, -166.772, -14.119)
+
+[node name="Pieza_075" type="Polygon2D" parent="Particulas" unique_id=1890119670]
+color = Color(0.553, 0.518, 0.486, 1)
+antialiased = true
+polygon = PackedVector2Array(88.162, -19.312, 88.713, -21.082, 90.46, -20.551, 91.034, -18.603, 88.88, -18.426)
+
+[node name="Pieza_076" type="Polygon2D" parent="Particulas" unique_id=457383951]
+color = Color(0.247, 0.302, 0.329, 1)
+antialiased = true
+polygon = PackedVector2Array(8.305, -3.817, 11.414, -5.079, 14.289, -4.701, 15.786, -3.312, 10.175, -3.186)
+
+[node name="Pieza_077" type="Polygon2D" parent="Particulas" unique_id=14336540]
+color = Color(0.247, 0.302, 0.329, 1)
+antialiased = true
+polygon = PackedVector2Array(164.451, -16.802, 167.2, -19.05, 170.647, -18.375, 172.196, -15.903, 166.387, -15.678)
+
+[node name="Pieza_078" type="Polygon2D" parent="Particulas" unique_id=786493620]
+color = Color(0.247, 0.302, 0.329, 1)
+antialiased = true
+polygon = PackedVector2Array(162.526, -20.044, 165.542, -22.392, 169.229, -21.688, 170.905, -19.105, 164.621, -18.87)
+
+[node name="Pieza_079" type="Polygon2D" parent="Particulas" unique_id=1228666235]
+color = Color(0.702, 0.624, 0.525, 1)
+antialiased = true
+polygon = PackedVector2Array(166.076, -6.104, 167.171, -8.327, 169.607, -7.66, 170.49, -5.214, 167.179, -4.992)
+
+[node name="Pieza_080" type="Polygon2D" parent="Particulas" unique_id=981619780]
+color = Color(0.553, 0.518, 0.486, 1)
+antialiased = true
+polygon = PackedVector2Array(-85.54, -20.405, -84.398, -22.553, -81.994, -21.908, -81.107, -19.545, -84.432, -19.331)
+
+[node name="Pieza_081" type="Polygon2D" parent="Particulas" unique_id=1758086163]
+color = Color(0.392, 0.431, 0.443, 1)
+antialiased = true
+polygon = PackedVector2Array(27.17, -5.729, 30.775, -6.724, 33.734, -6.426, 35.375, -5.331, 29.221, -5.232)
+
+[node name="Pieza_082" type="Polygon2D" parent="Particulas" unique_id=1203012844]
+color = Color(0.702, 0.439, 0.306, 1)
+antialiased = true
+polygon = PackedVector2Array(-13.324, -9.99, -9.906, -11.38, -6.744, -10.963, -5.099, -9.433, -11.268, -9.294)
+
+[node name="Pieza_083" type="Polygon2D" parent="Particulas" unique_id=1778670089]
+color = Color(0.553, 0.518, 0.486, 1)
+antialiased = true
+polygon = PackedVector2Array(-102.469, -21.672, -99.969, -24.109, -96.519, -23.378, -95.032, -20.698, -100.61, -20.454)
+
+[node name="Pieza_084" type="Polygon2D" parent="Particulas" unique_id=1886030617]
+color = Color(0.247, 0.302, 0.329, 1)
+antialiased = true
+polygon = PackedVector2Array(53.278, -20.55, 53.994, -21.417, 55.118, -21.157, 55.577, -20.203, 53.853, -20.116)
+
+[node name="Pieza_085" type="Polygon2D" parent="Particulas" unique_id=879803313]
+color = Color(0.553, 0.518, 0.486, 1)
+antialiased = true
+polygon = PackedVector2Array(-139.203, -18.069, -137.179, -19.569, -134.765, -19.119, -133.655, -17.469, -137.816, -17.319)
+
+[node name="Pieza_086" type="Polygon2D" parent="Particulas" unique_id=1396227783]
+color = Color(0.392, 0.431, 0.443, 1)
+antialiased = true
+polygon = PackedVector2Array(57.912, -7.394, 61.257, -8.948, 64.507, -8.482, 66.156, -6.772, 59.973, -6.617)
+
+[node name="Pieza_087" type="Polygon2D" parent="Particulas" unique_id=710222783]
+color = Color(0.553, 0.518, 0.486, 1)
+antialiased = true
+polygon = PackedVector2Array(135.227, -9.247, 138.024, -11.155, 141.229, -10.582, 142.729, -8.483, 137.103, -8.293)
+
+[node name="Pieza_088" type="Polygon2D" parent="Particulas" unique_id=680870373]
+color = Color(0.553, 0.518, 0.486, 1)
+antialiased = true
+polygon = PackedVector2Array(-168.751, -15.219, -167.543, -17.73, -164.81, -16.977, -163.824, -14.214, -167.519, -13.963)
+
+[node name="Pieza_089" type="Polygon2D" parent="Particulas" unique_id=518867065]
+color = Color(0.553, 0.518, 0.486, 1)
+antialiased = true
+polygon = PackedVector2Array(-145.228, -8.601, -143.711, -11.161, -140.753, -10.393, -139.634, -7.577, -143.829, -7.321)
+
+[node name="Pieza_090" type="Polygon2D" parent="Particulas" unique_id=246008878]
+color = Color(0.247, 0.302, 0.329, 1)
+antialiased = true
+polygon = PackedVector2Array(-160.518, -17.206, -157.577, -19.715, -153.806, -18.962, -152.128, -16.203, -158.421, -15.952)
+
+[node name="Pieza_091" type="Polygon2D" parent="Particulas" unique_id=1598207304]
+color = Color(0.702, 0.624, 0.525, 1)
+antialiased = true
+polygon = PackedVector2Array(-148.291, -18.546, -146.455, -21.094, -143.315, -20.329, -142.071, -17.527, -146.736, -17.272)
+
+[node name="Pieza_092" type="Polygon2D" parent="Particulas" unique_id=435056033]
+color = Color(0.702, 0.624, 0.525, 1)
+antialiased = true
+polygon = PackedVector2Array(102.257, -17.885, 102.764, -19.701, 104.522, -19.156, 105.088, -17.159, 102.965, -16.977)
+
+[node name="Pieza_093" type="Polygon2D" parent="Particulas" unique_id=1871921428]
+color = Color(0.392, 0.431, 0.443, 1)
+antialiased = true
+polygon = PackedVector2Array(116.14, -11.362, 117.943, -13.625, 120.836, -12.946, 122.01, -10.456, 117.607, -10.23)
+
+[node name="Pieza_094" type="Polygon2D" parent="Particulas" unique_id=897078940]
+color = Color(0.392, 0.431, 0.443, 1)
+antialiased = true
+polygon = PackedVector2Array(-64.347, -19.901, -60.778, -20.706, -57.993, -20.465, -56.404, -19.579, -62.362, -19.499)
+
+[node name="Pieza_095" type="Polygon2D" parent="Particulas" unique_id=1815108159]
+color = Color(0.702, 0.624, 0.525, 1)
+antialiased = true
+polygon = PackedVector2Array(171.9, -11.655, 175.036, -12.653, 177.716, -12.354, 179.17, -11.256, 173.717, -11.157)
+
+[node name="Pieza_096" type="Polygon2D" parent="Particulas" unique_id=2087327688]
+color = Color(0.702, 0.624, 0.525, 1)
+antialiased = true
+polygon = PackedVector2Array(-134.416, -15.477, -131.744, -17.337, -128.653, -16.779, -127.213, -14.733, -132.615, -14.547)
+
+[node name="Pieza_097" type="Polygon2D" parent="Particulas" unique_id=789543652]
+color = Color(0.702, 0.624, 0.525, 1)
+antialiased = true
+polygon = PackedVector2Array(-119.068, -21.9, -116.493, -23.647, -113.551, -23.122, -112.172, -21.201, -117.344, -21.026)
+
+[node name="Pieza_098" type="Polygon2D" parent="Particulas" unique_id=1365172785]
+color = Color(0.702, 0.439, 0.306, 1)
+antialiased = true
+polygon = PackedVector2Array(-10.198, -6.662, -8.002, -7.658, -5.888, -7.359, -4.81, -6.263, -8.851, -6.163)
+
+[node name="Pieza_099" type="Polygon2D" parent="Particulas" unique_id=934521550]
+color = Color(0.702, 0.439, 0.306, 1)
+antialiased = true
+polygon = PackedVector2Array(-102.085, -10.083, -99.903, -12.519, -96.645, -11.788, -95.285, -9.108, -100.385, -8.865)
+
+[node name="Pieza_100" type="Polygon2D" parent="Particulas" unique_id=1541671302]
+color = Color(0.247, 0.302, 0.329, 1)
+antialiased = true
+polygon = PackedVector2Array(-71.119, -9.49, -71.315, -12.087, -69.355, -11.308, -68.914, -8.451, -70.568, -8.191)
+
+[node name="Pieza_101" type="Polygon2D" parent="Particulas" unique_id=582218742]
+color = Color(0.702, 0.624, 0.525, 1)
+antialiased = true
+polygon = PackedVector2Array(-28.745, -20.733, -26.193, -22.331, -23.383, -21.852, -22.043, -20.093, -27.07, -19.934)
+
+[node name="Pieza_102" type="Polygon2D" parent="Particulas" unique_id=35983601]
+color = Color(0.702, 0.439, 0.306, 1)
+antialiased = true
+polygon = PackedVector2Array(-64.1, -19.885, -63.646, -21.809, -61.834, -21.232, -61.268, -19.115, -63.392, -18.923)
+
+[node name="Pieza_103" type="Polygon2D" parent="Particulas" unique_id=1665276954]
+color = Color(0.247, 0.302, 0.329, 1)
+antialiased = true
+polygon = PackedVector2Array(14.029, -16.171, 17.434, -17.926, 20.881, -17.4, 22.594, -15.469, 16.17, -15.294)
+
+[node name="Pieza_104" type="Polygon2D" parent="Particulas" unique_id=331704105]
+color = Color(0.702, 0.439, 0.306, 1)
+antialiased = true
+polygon = PackedVector2Array(-0.63, -13.966, 2.484, -14.972, 5.158, -14.67, 6.605, -13.563, 1.179, -13.463)
+
+[node name="Pieza_105" type="Polygon2D" parent="Particulas" unique_id=1736427181]
+color = Color(0.553, 0.518, 0.486, 1)
+antialiased = true
+polygon = PackedVector2Array(77.571, -18.485, 79.455, -19.696, 81.555, -19.332, 82.551, -18, 78.816, -17.879)
+
+[node name="Pieza_106" type="Polygon2D" parent="Particulas" unique_id=1815821267]
+color = Color(0.553, 0.518, 0.486, 1)
+antialiased = true
+polygon = PackedVector2Array(114.808, -14.627, 117.535, -15.989, 120.261, -15.58, 121.624, -14.082, 116.512, -13.945)
+
+[node name="Pieza_107" type="Polygon2D" parent="Particulas" unique_id=1774046005]
+color = Color(0.702, 0.624, 0.525, 1)
+antialiased = true
+polygon = PackedVector2Array(58.605, -15.14, 58.878, -17.601, 61.011, -16.863, 61.612, -14.155, 59.357, -13.909)
+
+[node name="Pieza_108" type="Polygon2D" parent="Particulas" unique_id=1951573769]
+color = Color(0.553, 0.518, 0.486, 1)
+antialiased = true
+polygon = PackedVector2Array(-147.767, -21.207, -146.412, -23.348, -143.886, -22.706, -142.916, -20.351, -146.554, -20.137)
+
+[node name="Pieza_109" type="Polygon2D" parent="Particulas" unique_id=892939112]
+color = Color(0.553, 0.518, 0.486, 1)
+antialiased = true
+polygon = PackedVector2Array(109.678, -11.316, 111.708, -13.127, 114.375, -12.584, 115.549, -10.592, 111.146, -10.411)
+
+[node name="Pieza_110" type="Polygon2D" parent="Particulas" unique_id=1134726766]
+color = Color(0.247, 0.302, 0.329, 1)
+antialiased = true
+polygon = PackedVector2Array(57.982, -14.373, 60.618, -16.867, 64.194, -16.119, 65.748, -13.375, 59.923, -13.126)
+
+[node name="Pieza_111" type="Polygon2D" parent="Particulas" unique_id=673755812]
+color = Color(0.553, 0.518, 0.486, 1)
+antialiased = true
+polygon = PackedVector2Array(128.581, -7.858, 131.837, -9.738, 135.294, -9.174, 136.973, -7.105, 130.679, -6.917)
+
+[node name="Pieza_112" type="Polygon2D" parent="Particulas" unique_id=399599837]
+color = Color(0.702, 0.624, 0.525, 1)
+antialiased = true
+polygon = PackedVector2Array(-142.422, -12.344, -141.745, -14.012, -140.005, -13.512, -139.4, -11.677, -141.666, -11.51)
+
+[node name="Pieza_113" type="Polygon2D" parent="Particulas" unique_id=842935453]
+color = Color(0.392, 0.431, 0.443, 1)
+antialiased = true
+polygon = PackedVector2Array(-54.038, -11.318, -53.31, -12.62, -51.832, -12.229, -51.28, -10.798, -53.349, -10.668)
+
+[node name="Pieza_114" type="Polygon2D" parent="Particulas" unique_id=2122859625]
+color = Color(0.702, 0.439, 0.306, 1)
+antialiased = true
+polygon = PackedVector2Array(106.769, -5.252, 109.849, -7.525, 113.515, -6.843, 115.201, -4.342, 108.877, -4.115)
+
+[node name="Pieza_115" type="Polygon2D" parent="Particulas" unique_id=143909733]
+color = Color(0.553, 0.518, 0.486, 1)
+antialiased = true
+polygon = PackedVector2Array(60.632, -11.308, 62.65, -13.293, 65.447, -12.697, 66.651, -10.515, 62.137, -10.316)
+
+[node name="Pieza_116" type="Polygon2D" parent="Particulas" unique_id=954197937]
+color = Color(0.553, 0.518, 0.486, 1)
+antialiased = true
+polygon = PackedVector2Array(-171.151, -17.261, -168.864, -19.72, -165.525, -18.982, -164.119, -16.278, -169.393, -16.032)
+
+[node name="Pieza_117" type="Polygon2D" parent="Particulas" unique_id=723528555]
+color = Color(0.392, 0.431, 0.443, 1)
+antialiased = true
+polygon = PackedVector2Array(-178.683, -4.733, -176.575, -6.254, -174.093, -5.798, -172.945, -4.124, -177.249, -3.972)
+
+[node name="Pieza_118" type="Polygon2D" parent="Particulas" unique_id=2112020551]
+color = Color(0.247, 0.302, 0.329, 1)
+antialiased = true
+polygon = PackedVector2Array(85.964, -2.592, 86.389, -4.347, 88.049, -3.82, 88.57, -1.89, 86.616, -1.715)
+
+[node name="Pieza_119" type="Polygon2D" parent="Particulas" unique_id=1779229684]
+color = Color(0.702, 0.439, 0.306, 1)
+antialiased = true
+polygon = PackedVector2Array(-29.921, -15.841, -28.749, -17.94, -26.367, -17.31, -25.479, -15.002, -28.811, -14.792)
+
+[node name="Pieza_120" type="Polygon2D" parent="Particulas" unique_id=173261059]
+color = Color(0.702, 0.624, 0.525, 1)
+antialiased = true
+polygon = PackedVector2Array(33.935, -4.45, 34.369, -6.608, 36.356, -5.96, 36.962, -3.587, 34.691, -3.371)
+
+[node name="Pieza_121" type="Polygon2D" parent="Particulas" unique_id=2024843541]
+color = Color(0.247, 0.302, 0.329, 1)
+antialiased = true
+polygon = PackedVector2Array(60.096, -17.286, 62.444, -18.96, 65.191, -18.458, 66.465, -16.616, 61.689, -16.449)
+
+[node name="Pieza_122" type="Polygon2D" parent="Particulas" unique_id=1765345413]
+color = Color(0.702, 0.624, 0.525, 1)
+antialiased = true
+polygon = PackedVector2Array(-32.413, -18.473, -30.433, -19.894, -28.108, -19.468, -27.031, -17.905, -31.068, -17.762)
+
+[node name="Pieza_123" type="Polygon2D" parent="Particulas" unique_id=1611458019]
+color = Color(0.702, 0.624, 0.525, 1)
+antialiased = true
+polygon = PackedVector2Array(-79.204, -8.752, -77.598, -10.753, -75.034, -10.152, -73.992, -7.951, -77.901, -7.751)
+
+[node name="Pieza_124" type="Polygon2D" parent="Particulas" unique_id=661506705]
+color = Color(0.392, 0.431, 0.443, 1)
+antialiased = true
+polygon = PackedVector2Array(-100.235, -2.327, -99.638, -3.495, -98.346, -3.144, -97.874, -1.859, -99.645, -1.743)
+
+[node name="Pieza_125" type="Polygon2D" parent="Particulas" unique_id=1640080502]
+color = Color(0.247, 0.302, 0.329, 1)
+antialiased = true
+polygon = PackedVector2Array(94.756, -6.953, 96.203, -7.969, 97.884, -7.664, 98.666, -6.546, 95.734, -6.445)
+
+[node name="Pieza_126" type="Polygon2D" parent="Particulas" unique_id=29474187]
+color = Color(0.702, 0.439, 0.306, 1)
+antialiased = true
+polygon = PackedVector2Array(87.176, -19.31, 88.398, -21.377, 90.784, -20.757, 91.686, -18.484, 88.304, -18.277)
+
+[node name="Pieza_127" type="Polygon2D" parent="Particulas" unique_id=1770001195]
+color = Color(0.702, 0.624, 0.525, 1)
+antialiased = true
+polygon = PackedVector2Array(19.854, -8.971, 21.266, -10.486, 23.324, -10.031, 24.192, -8.365, 20.939, -8.214)
+
+[node name="Pieza_128" type="Polygon2D" parent="Particulas" unique_id=467828713]
+color = Color(0.247, 0.302, 0.329, 1)
+antialiased = true
+polygon = PackedVector2Array(-23.09, -13.345, -22.515, -14.709, -21.079, -14.3, -20.576, -12.8, -22.462, -12.663)
+
+[node name="Pieza_129" type="Polygon2D" parent="Particulas" unique_id=20185386]
+color = Color(0.702, 0.624, 0.525, 1)
+antialiased = true
+polygon = PackedVector2Array(24.899, -8.101, 26.773, -9.108, 28.704, -8.806, 29.655, -7.698, 26.088, -7.597)
+
+[node name="Pieza_130" type="Polygon2D" parent="Particulas" unique_id=1468598835]
+color = Color(0.553, 0.518, 0.486, 1)
+antialiased = true
+polygon = PackedVector2Array(163.772, -19.391, 167.085, -21.019, 170.376, -20.53, 172.027, -18.739, 165.836, -18.577)
+
+[node name="Pieza_131" type="Polygon2D" parent="Particulas" unique_id=964944712]
+color = Color(0.702, 0.439, 0.306, 1)
+antialiased = true
+polygon = PackedVector2Array(-148.252, -5.266, -147.379, -7.126, -145.368, -6.568, -144.647, -4.522, -147.351, -4.336)
+
+[node name="Pieza_132" type="Polygon2D" parent="Particulas" unique_id=1854334025]
+color = Color(0.392, 0.431, 0.443, 1)
+antialiased = true
+polygon = PackedVector2Array(-153.305, -4.719, -150.444, -5.918, -147.768, -5.558, -146.383, -4.239, -151.575, -4.12)
+
+[node name="Pieza_133" type="Polygon2D" parent="Particulas" unique_id=1950907957]
+color = Color(0.553, 0.518, 0.486, 1)
+antialiased = true
+polygon = PackedVector2Array(-153.407, -9.702, -151.231, -10.851, -149.006, -10.507, -147.905, -9.243, -152.032, -9.128)
+
+[node name="Pieza_134" type="Polygon2D" parent="Particulas" unique_id=279938886]
+color = Color(0.702, 0.624, 0.525, 1)
+antialiased = true
+polygon = PackedVector2Array(-55.436, -2.877, -52.839, -3.943, -50.428, -3.623, -49.176, -2.451, -53.871, -2.344)

@@ -8,6 +8,7 @@ extends Area2D
 @onready var timer_aviso: Timer = $TimerAviso
 @onready var timer_activo: Timer = $TimerActivo
 
+var ya_golpeo: bool = false
 
 func _ready() -> void:
 	monitoring = true
@@ -42,11 +43,12 @@ func activar_pinchos() -> void:
 
 
 func golpear_jugador(body: Node2D) -> void:
-	if not pinchos.visible:
+	if not pinchos.visible or ya_golpeo:
 		return
 
 	if body.is_in_group("player"):
 		if body.has_method("take_damage"):
+			ya_golpeo = true
 			body.take_damage(dano)
 
 

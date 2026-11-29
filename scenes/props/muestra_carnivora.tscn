@@ -754,14 +754,14 @@ position = Vector2(0, -69)
 shape = SubResource("RectangleShape2D_muestra")
 
 [node name="Aviso" type="Label" parent="." unique_id=176998517]
-offset_left = -115.0
-offset_top = -164.0
-offset_right = 115.0
-offset_bottom = -141.0
+offset_left = -281.0
+offset_top = -198.0
+offset_right = 253.0
+offset_bottom = -143.0
 theme_override_colors/font_color = Color(0.92, 1, 0.85, 1)
 theme_override_colors/font_shadow_color = Color(0, 0.09, 0.06, 0.96)
 theme_override_constants/shadow_offset_x = 1
 theme_override_constants/shadow_offset_y = 2
-theme_override_font_sizes/font_size = 14
+theme_override_font_sizes/font_size = 40
 text = "PRESIONA E PARA RECOGER"
 horizontal_alignment = 1

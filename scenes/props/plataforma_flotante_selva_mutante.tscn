@@ -1,0 +1,1623 @@
+[gd_scene format=3 uid="uid://cmyhaujbfp1ro"]
+
+[sub_resource type="RectangleShape2D" id="ShapePlataforma"]
+size = Vector2(158, 24)
+
+[node name="PlataformaFlotanteMutante" type="StaticBody2D" unique_id=1360856005]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1419736838]
+position = Vector2(1, -6)
+shape = SubResource("ShapePlataforma")
+one_way_collision = true
+one_way_collision_margin = 3.0
+debug_color = Color(0, 0.85000014, 1, 0.41960785)
+
+[node name="Visual" type="Node2D" parent="." unique_id=1180049756]
+
+[node name="SombraProfunda" type="Node2D" parent="Visual" unique_id=1030994161]
+
+[node name="SiluetaOscura_001" type="Polygon2D" parent="Visual/SombraProfunda" unique_id=1013244079]
+color = Color(0.08235, 0.17647, 0.18431, 1)
+polygon = PackedVector2Array(-148, 1, -147, 17, -134, 29, -113, 36, -102, 48, -68, 57, -42, 76, -15, 72, 0, 93, 24, 77, 47, 84, 59, 60, 90, 56, 111, 35, 136, 25, 152, 7, 145, -9, -143, -9)
+
+[node name="SombraCentral_002" type="Polygon2D" parent="Visual/SombraProfunda" unique_id=1688593332]
+color = Color(0.10588, 0.18824, 0.18824, 1)
+polygon = PackedVector2Array(-118, 23, -91, 41, -51, 61, -21, 66, 4, 89, 32, 64, 67, 68, 108, 33, 124, 18, 90, 27, 56, 42, 24, 48, -3, 52, -52, 39, -86, 26)
+
+[node name="PiedraSuspendida_344" type="Polygon2D" parent="Visual/SombraProfunda" unique_id=2090539637]
+color = Color(0.22353, 0.29804, 0.29412, 1)
+polygon = PackedVector2Array(-113, 57.5, -105, 54, -93, 58.6667, -98, 68, -108, 65.9)
+
+[node name="AristaPiedra_345" type="Line2D" parent="Visual/SombraProfunda" unique_id=213755036]
+points = PackedVector2Array(-113, 57.5, -105, 54, -93, 58.6667)
+width = 0.9
+default_color = Color(0.37647, 0.45098, 0.42353, 1)
+
+[node name="PiedraSuspendida_346" type="Polygon2D" parent="Visual/SombraProfunda" unique_id=1670184469]
+color = Color(0.22353, 0.29804, 0.29412, 1)
+polygon = PackedVector2Array(-61, 88, -49, 84, -33, 89.3333, -40, 100, -54, 97.6)
+
+[node name="AristaPiedra_347" type="Line2D" parent="Visual/SombraProfunda" unique_id=906484108]
+points = PackedVector2Array(-61, 88, -49, 84, -33, 89.3333)
+width = 0.9
+default_color = Color(0.37647, 0.45098, 0.42353, 1)
+
+[node name="PiedraSuspendida_348" type="Polygon2D" parent="Visual/SombraProfunda" unique_id=435164144]
+color = Color(0.22353, 0.29804, 0.29412, 1)
+polygon = PackedVector2Array(44, 86.5, 55, 82, 70, 88, 63.5, 100, 50.5, 97.3)
+
+[node name="AristaPiedra_349" type="Line2D" parent="Visual/SombraProfunda" unique_id=1783692827]
+points = PackedVector2Array(44, 86.5, 55, 82, 70, 88)
+width = 0.9
+default_color = Color(0.37647, 0.45098, 0.42353, 1)
+
+[node name="PiedraSuspendida_350" type="Polygon2D" parent="Visual/SombraProfunda" unique_id=1771849500]
+color = Color(0.22353, 0.29804, 0.29412, 1)
+polygon = PackedVector2Array(95, 56.5, 101, 54, 111, 57.3333, 107, 64, 99, 62.5)
+
+[node name="AristaPiedra_351" type="Line2D" parent="Visual/SombraProfunda" unique_id=1931950351]
+points = PackedVector2Array(95, 56.5, 101, 54, 111, 57.3333)
+width = 0.9
+default_color = Color(0.37647, 0.45098, 0.42353, 1)
+
+[node name="PiedraSuspendida_352" type="Polygon2D" parent="Visual/SombraProfunda" unique_id=206644478]
+color = Color(0.22353, 0.29804, 0.29412, 1)
+polygon = PackedVector2Array(-7, 106.5, -2, 104, 7, 107.333, 3.5, 114, -3.5, 112.5)
+
+[node name="AristaPiedra_353" type="Line2D" parent="Visual/SombraProfunda" unique_id=2081402635]
+points = PackedVector2Array(-7, 106.5, -2, 104, 7, 107.333)
+width = 0.9
+default_color = Color(0.37647, 0.45098, 0.42353, 1)
+
+[node name="Rocas" type="Node2D" parent="Visual" unique_id=1950062442]
+
+[node name="PiedraPrincipal_003" type="Polygon2D" parent="Visual/Rocas" unique_id=267612034]
+color = Color(0.26667, 0.33725, 0.33725, 1)
+polygon = PackedVector2Array(-148, -9, -140, -17, -122, -14, -107, -19, -91, -15, -73, -18, -58, -14, -40, -17, -18, -14, -2, -19, 17, -15, 37, -18, 56, -13, 77, -18, 96, -14, 112, -19, 134, -15, 149, -10, 151, 12, 140, 23, 125, 33, 104, 34, 88, 51, 71, 57, 45, 61, 24, 79, 10, 80, 0, 94, -18, 77, -35, 81, -51, 69, -82, 58, -98, 52, -115, 34, -133, 28, -145, 17)
+
+[node name="RocaSuperior_004" type="Polygon2D" parent="Visual/Rocas" unique_id=761138416]
+color = Color(0.40392, 0.4549, 0.44706, 1)
+polygon = PackedVector2Array(-148, -9, -140, -17, -122, -14, -107, -19, -91, -15, -73, -18, -58, -14, -40, -17, -18, -14, -2, -19, 17, -15, 37, -18, 56, -13, 77, -18, 96, -14, 112, -19, 134, -15, 149, -10, 138, 13, 108, 21, 80, 17, 55, 23, 24, 19, -4, 20, -45, 15, -80, 20, -121, 14, -147, 5)
+
+[node name="CorteDeRoca_005" type="Polygon2D" parent="Visual/Rocas" unique_id=1442902989]
+color = Color(0.14902, 0.22745, 0.23529, 1)
+polygon = PackedVector2Array(-136, 15, -104, 23, -84, 40, -66, 47, -48, 54, -19, 68, 4, 82, -3, 95, -21, 78, -49, 76, -74, 58, -109, 44)
+
+[node name="LateralDerecho_006" type="Polygon2D" parent="Visual/Rocas" unique_id=708025722]
+color = Color(0.17255, 0.26667, 0.27843, 1)
+polygon = PackedVector2Array(113, 16, 146, 5, 152, 12, 137, 26, 109, 36, 92, 54, 68, 61, 85, 42)
+
+[node name="FragmentoRoca_007" type="Polygon2D" parent="Visual/Rocas" unique_id=1768852300]
+color = Color(0.29412, 0.38431, 0.38431, 1)
+polygon = PackedVector2Array(-153, 12, -146.7, 6.4, -137, 4, -118.8, 8.5, -117, 13, -133, 13.48)
+
+[node name="GrietaFragmento_008" type="Line2D" parent="Visual/Rocas" unique_id=1847957729]
+points = PackedVector2Array(-140.4, 7.9, -135, 8, -129.6, 11.2)
+width = 1.0
+default_color = Color(0.15294, 0.24314, 0.24314, 1)
+
+[node name="FragmentoRoca_009" type="Polygon2D" parent="Visual/Rocas" unique_id=1242297194]
+color = Color(0.3451, 0.40392, 0.40392, 1)
+polygon = PackedVector2Array(-136, 12, -129.7, 6.4, -120, 4, -101.8, 8.5, -100, 13, -116, 13.48)
+
+[node name="GrietaFragmento_010" type="Line2D" parent="Visual/Rocas" unique_id=1570406199]
+points = PackedVector2Array(-123.4, 7.9, -118, 8, -112.6, 11.2)
+width = 1.0
+default_color = Color(0.15294, 0.24314, 0.24314, 1)
+
+[node name="FragmentoRoca_011" type="Polygon2D" parent="Visual/Rocas" unique_id=537289519]
+color = Color(0.31373, 0.37647, 0.36471, 1)
+polygon = PackedVector2Array(-120, 11, -113.35, 3.6, -103, 0, -83.9, 6.75, -82, 12, -99, 14.22)
+
+[node name="GrietaFragmento_012" type="Line2D" parent="Visual/Rocas" unique_id=668213328]
+points = PackedVector2Array(-106.7, 5.85, -101, 7, -95.3, 10.8)
+width = 1.0
+default_color = Color(0.15294, 0.24314, 0.24314, 1)
+
+[node name="FragmentoRoca_013" type="Polygon2D" parent="Visual/Rocas" unique_id=42013225]
+color = Color(0.38824, 0.44314, 0.42353, 1)
+polygon = PackedVector2Array(-95, 10, -91.15, 4.4, -86, 2, -74.1, 6.5, -73, 11, -82, 11.48)
+
+[node name="GrietaFragmento_014" type="Line2D" parent="Visual/Rocas" unique_id=418309859]
+points = PackedVector2Array(-87.3, 5.9, -84, 6, -80.7, 9.2)
+width = 1.0
+default_color = Color(0.15294, 0.24314, 0.24314, 1)
+
+[node name="FragmentoRoca_015" type="Polygon2D" parent="Visual/Rocas" unique_id=727465618]
+color = Color(0.29412, 0.38431, 0.38431, 1)
+polygon = PackedVector2Array(-84, 11, -78.05, 1.2, -69, -4, -51.7, 5.75, -50, 12, -65, 16.54)
+
+[node name="GrietaFragmento_016" type="Line2D" parent="Visual/Rocas" unique_id=1471750756]
+points = PackedVector2Array(-72.1, 4.45, -67, 7, -61.9, 11.6)
+width = 1.0
+default_color = Color(0.15294, 0.24314, 0.24314, 1)
+
+[node name="FragmentoRoca_017" type="Polygon2D" parent="Visual/Rocas" unique_id=2104997579]
+color = Color(0.3451, 0.40392, 0.40392, 1)
+polygon = PackedVector2Array(-48, 15, -42.75, 6.4, -35, 2, -19.5, 10.25, -18, 16, -31, 19.38)
+
+[node name="GrietaFragmento_018" type="Line2D" parent="Visual/Rocas" unique_id=1190510446]
+points = PackedVector2Array(-37.5, 9.15, -33, 11, -28.5, 15.2)
+width = 1.0
+default_color = Color(0.15294, 0.24314, 0.24314, 1)
+
+[node name="FragmentoRoca_019" type="Polygon2D" parent="Visual/Rocas" unique_id=651304265]
+color = Color(0.38824, 0.44314, 0.42353, 1)
+polygon = PackedVector2Array(-32, 14, -26.4, 6, -18, 2, -1.6, 9.5, 0, 15, -14, 17.8)
+
+[node name="GrietaFragmento_020" type="Line2D" parent="Visual/Rocas" unique_id=1953374730]
+points = PackedVector2Array(-20.8, 8.5, -16, 10, -11.2, 14)
+width = 1.0
+default_color = Color(0.15294, 0.24314, 0.24314, 1)
+
+[node name="FragmentoRoca_021" type="Polygon2D" parent="Visual/Rocas" unique_id=117622392]
+color = Color(0.31373, 0.37647, 0.36471, 1)
+polygon = PackedVector2Array(3, 10, 8.25, 2.6, 16, -1, 31.5, 5.75, 33, 11, 20, 13.22)
+
+[node name="GrietaFragmento_022" type="Line2D" parent="Visual/Rocas" unique_id=1188201880]
+points = PackedVector2Array(13.5, 4.85, 18, 6, 22.5, 9.8)
+width = 1.0
+default_color = Color(0.15294, 0.24314, 0.24314, 1)
+
+[node name="FragmentoRoca_023" type="Polygon2D" parent="Visual/Rocas" unique_id=1801607147]
+color = Color(0.38824, 0.44314, 0.42353, 1)
+polygon = PackedVector2Array(25, 8, 28.5, 0, 33, -4, 44, 3.5, 45, 9, 37, 11.8)
+
+[node name="GrietaFragmento_024" type="Line2D" parent="Visual/Rocas" unique_id=1034458510]
+points = PackedVector2Array(32, 2.5, 35, 4, 38, 8)
+width = 1.0
+default_color = Color(0.15294, 0.24314, 0.24314, 1)
+
+[node name="FragmentoRoca_025" type="Polygon2D" parent="Visual/Rocas" unique_id=1250990025]
+color = Color(0.29412, 0.38431, 0.38431, 1)
+polygon = PackedVector2Array(41, 9, 44.85, 2.8, 50, 0, 61.9, 5.25, 63, 10, 54, 11.06)
+
+[node name="GrietaFragmento_026" type="Line2D" parent="Visual/Rocas" unique_id=285421636]
+points = PackedVector2Array(48.7, 4.55, 52, 5, 55.3, 8.4)
+width = 1.0
+default_color = Color(0.15294, 0.24314, 0.24314, 1)
+
+[node name="FragmentoRoca_027" type="Polygon2D" parent="Visual/Rocas" unique_id=2056780172]
+color = Color(0.29412, 0.38431, 0.38431, 1)
+polygon = PackedVector2Array(55, 10, 59.9, 1.4, 67, -3, 81.6, 5.25, 83, 11, 71, 14.38)
+
+[node name="GrietaFragmento_028" type="Line2D" parent="Visual/Rocas" unique_id=741571925]
+points = PackedVector2Array(64.8, 4.15, 69, 6, 73.2, 10.2)
+width = 1.0
+default_color = Color(0.15294, 0.24314, 0.24314, 1)
+
+[node name="FragmentoRoca_029" type="Polygon2D" parent="Visual/Rocas" unique_id=975145889]
+color = Color(0.3451, 0.40392, 0.40392, 1)
+polygon = PackedVector2Array(84, 13, 90.65, 7.4, 101, 5, 120.1, 9.5, 122, 14, 105, 14.48)
+
+[node name="GrietaFragmento_030" type="Line2D" parent="Visual/Rocas" unique_id=1529253079]
+points = PackedVector2Array(97.3, 8.9, 103, 9, 108.7, 12.2)
+width = 1.0
+default_color = Color(0.15294, 0.24314, 0.24314, 1)
+
+[node name="FragmentoRoca_031" type="Polygon2D" parent="Visual/Rocas" unique_id=2108717785]
+color = Color(0.38824, 0.44314, 0.42353, 1)
+polygon = PackedVector2Array(105, 13, 110.25, 7.4, 118, 5, 133.5, 9.5, 135, 14, 122, 14.48)
+
+[node name="GrietaFragmento_032" type="Line2D" parent="Visual/Rocas" unique_id=1182223159]
+points = PackedVector2Array(115.5, 8.9, 120, 9, 124.5, 12.2)
+width = 1.0
+default_color = Color(0.15294, 0.24314, 0.24314, 1)
+
+[node name="FragmentoRoca_033" type="Polygon2D" parent="Visual/Rocas" unique_id=727494461]
+color = Color(0.31373, 0.37647, 0.36471, 1)
+polygon = PackedVector2Array(123, 10, 127.9, 2.6, 135, -1, 149.6, 5.75, 151, 11, 139, 13.22)
+
+[node name="GrietaFragmento_034" type="Line2D" parent="Visual/Rocas" unique_id=1504745300]
+points = PackedVector2Array(132.8, 4.85, 137, 6, 141.2, 9.8)
+width = 1.0
+default_color = Color(0.15294, 0.24314, 0.24314, 1)
+
+[node name="PanalRocoso_035" type="Polygon2D" parent="Visual/Rocas" unique_id=558377680]
+color = Color(0.21176, 0.30196, 0.31373, 1)
+polygon = PackedVector2Array(-23.8307, 45.2652, -16.8071, 38.9914, -2.75988, 45.2652, -10.6263, 57.8127, -23.5498, 52.1663)
+
+[node name="FisuraRoca_036" type="Line2D" parent="Visual/Rocas" unique_id=248293025]
+points = PackedVector2Array(-18.2118, 46.5199, -14.2786, 52.2918, -15.4024, 56.307)
+width = 1.1
+default_color = Color(0.14902, 0.23137, 0.23137, 1)
+
+[node name="PanalRocoso_037" type="Polygon2D" parent="Visual/Rocas" unique_id=1795271392]
+color = Color(0.22353, 0.2902, 0.2902, 1)
+polygon = PackedVector2Array(-41.0552, 29.8893, -35.9246, 26.5799, -25.6634, 29.8893, -31.4096, 36.5081, -40.85, 33.5297)
+
+[node name="PanalRocoso_038" type="Polygon2D" parent="Visual/Rocas" unique_id=1242102695]
+color = Color(0.36471, 0.41961, 0.40784, 1)
+polygon = PackedVector2Array(32.4114, 47.2411, 37.9596, 39.1401, 49.0559, 47.2411, 42.8419, 63.4431, 32.6333, 56.1522)
+
+[node name="PanalRocoso_039" type="Polygon2D" parent="Visual/Rocas" unique_id=1805491361]
+color = Color(0.36471, 0.41961, 0.40784, 1)
+polygon = PackedVector2Array(-53.7606, 55.9546, -44.5548, 49.9167, -26.1433, 55.9546, -36.4538, 68.0303, -53.3923, 62.5962)
+
+[node name="FisuraRoca_040" type="Line2D" parent="Visual/Rocas" unique_id=251112495]
+points = PackedVector2Array(-46.396, 57.1622, -41.2408, 62.717, -42.7137, 66.5812)
+width = 1.1
+default_color = Color(0.14902, 0.23137, 0.23137, 1)
+
+[node name="PanalRocoso_041" type="Polygon2D" parent="Visual/Rocas" unique_id=1834675705]
+color = Color(0.21176, 0.30196, 0.31373, 1)
+polygon = PackedVector2Array(-81.625, 46.1448, -72.0504, 41.4283, -52.9011, 46.1448, -63.6247, 55.5778, -81.242, 51.333)
+
+[node name="PanalRocoso_042" type="Polygon2D" parent="Visual/Rocas" unique_id=2125292552]
+color = Color(0.36471, 0.41961, 0.40784, 1)
+polygon = PackedVector2Array(-66.4143, 38.6767, -58.615, 31.4612, -43.0164, 38.6767, -51.7516, 53.1078, -66.1023, 46.6138)
+
+[node name="PanalRocoso_043" type="Polygon2D" parent="Visual/Rocas" unique_id=561010504]
+color = Color(0.21176, 0.30196, 0.31373, 1)
+polygon = PackedVector2Array(75.517, 32.1389, 86.3257, 24.5234, 107.943, 32.1389, 95.8374, 47.3698, 75.9493, 40.5159)
+
+[node name="FisuraRoca_044" type="Line2D" parent="Visual/Rocas" unique_id=265685996]
+points = PackedVector2Array(84.164, 33.662, 90.2168, 40.6682, 88.4874, 45.5421)
+width = 1.1
+default_color = Color(0.14902, 0.23137, 0.23137, 1)
+
+[node name="PanalRocoso_045" type="Polygon2D" parent="Visual/Rocas" unique_id=765658771]
+color = Color(0.32549, 0.38039, 0.36863, 1)
+polygon = PackedVector2Array(32.6671, 42.9569, 40.4295, 36.7946, 55.9545, 42.9569, 47.2605, 55.2816, 32.9776, 49.7355)
+
+[node name="PanalRocoso_046" type="Polygon2D" parent="Visual/Rocas" unique_id=1662825807]
+color = Color(0.22353, 0.2902, 0.2902, 1)
+polygon = PackedVector2Array(-23.58, 25.0407, -18.9028, 16.9883, -9.5485, 25.0407, -14.7869, 41.1453, -23.3929, 33.8982)
+
+[node name="PanalRocoso_047" type="Polygon2D" parent="Visual/Rocas" unique_id=983009681]
+color = Color(0.36471, 0.41961, 0.40784, 1)
+polygon = PackedVector2Array(88.0166, 32.6056, 93.7657, 24.3523, 105.264, 32.6056, 98.8249, 49.1123, 88.2466, 41.6843)
+
+[node name="PanalRocoso_048" type="Polygon2D" parent="Visual/Rocas" unique_id=1154863521]
+color = Color(0.39216, 0.43922, 0.41961, 1)
+polygon = PackedVector2Array(38.8338, 45.6199, 47.1921, 41.8226, 63.9087, 45.6199, 54.5474, 53.2144, 39.1682, 49.7969)
+
+[node name="FisuraRoca_049" type="Line2D" parent="Visual/Rocas" unique_id=1251876946]
+points = PackedVector2Array(45.5205, 46.3793, 50.2011, 49.8728, 48.8638, 52.3031)
+width = 1.1
+default_color = Color(0.14902, 0.23137, 0.23137, 1)
+
+[node name="PanalRocoso_050" type="Polygon2D" parent="Visual/Rocas" unique_id=400591544]
+color = Color(0.39216, 0.43922, 0.41961, 1)
+polygon = PackedVector2Array(-91.4472, 55.8227, -81.7326, 49.8436, -62.3033, 55.8227, -73.1837, 67.7809, -91.0586, 62.3997)
+
+[node name="PanalRocoso_051" type="Polygon2D" parent="Visual/Rocas" unique_id=2132679078]
+color = Color(0.39216, 0.43922, 0.41961, 1)
+polygon = PackedVector2Array(57.358, 30.4239, 61.9925, 25.1432, 71.2614, 30.4239, 66.0708, 40.9854, 57.5434, 36.2327)
+
+[node name="PanalRocoso_052" type="Polygon2D" parent="Visual/Rocas" unique_id=1205928068]
+color = Color(0.32549, 0.38039, 0.36863, 1)
+polygon = PackedVector2Array(74.0173, 35.7756, 78.7331, 28, 88.1647, 35.7756, 82.883, 51.3267, 74.2059, 44.3287)
+
+[node name="FisuraRoca_053" type="Line2D" parent="Visual/Rocas" unique_id=1790754224]
+points = PackedVector2Array(77.79, 37.3307, 80.4308, 44.4842, 79.6763, 49.4605)
+width = 1.1
+default_color = Color(0.14902, 0.23137, 0.23137, 1)
+
+[node name="PanalRocoso_054" type="Polygon2D" parent="Visual/Rocas" unique_id=1263370529]
+color = Color(0.22353, 0.2902, 0.2902, 1)
+polygon = PackedVector2Array(0.710363, 48.2779, 10.7704, 43.9377, 30.8906, 48.2779, 19.6233, 56.9583, 1.11277, 53.0521)
+
+[node name="PanalRocoso_055" type="Polygon2D" parent="Visual/Rocas" unique_id=174376792]
+color = Color(0.36471, 0.41961, 0.40784, 1)
+polygon = PackedVector2Array(-95.8731, 30.3008, -88.6203, 25.3037, -74.1147, 30.3008, -82.2378, 40.2952, -95.583, 35.7977)
+
+[node name="PanalRocoso_056" type="Polygon2D" parent="Visual/Rocas" unique_id=925116418]
+color = Color(0.32549, 0.38039, 0.36863, 1)
+polygon = PackedVector2Array(-34.9451, 31.5322, -28.2552, 24.519, -14.8753, 31.5322, -22.368, 45.5586, -34.6775, 39.2467)
+
+[node name="FisuraRoca_057" type="Line2D" parent="Visual/Rocas" unique_id=1163104534]
+points = PackedVector2Array(-29.5932, 32.9348, -25.8468, 39.387, -26.9172, 43.8754)
+width = 1.1
+default_color = Color(0.14902, 0.23137, 0.23137, 1)
+
+[node name="PanalRocoso_058" type="Polygon2D" parent="Visual/Rocas" unique_id=1549504713]
+color = Color(0.22353, 0.2902, 0.2902, 1)
+polygon = PackedVector2Array(55.6335, 35.7483, 61.2069, 31.2395, 72.3538, 35.7483, 66.1116, 44.7659, 55.8564, 40.708)
+
+[node name="PanalRocoso_059" type="Polygon2D" parent="Visual/Rocas" unique_id=1449097645]
+color = Color(0.21176, 0.30196, 0.31373, 1)
+polygon = PackedVector2Array(-5.66929, 42.7221, 0.256505, 34.9028, 12.1081, 42.7221, 5.47121, 58.3608, -5.43226, 51.3234)
+
+[node name="FisuraRoca_060" type="Line2D" parent="Visual/Rocas" unique_id=1752856749]
+points = PackedVector2Array(-0.928655, 44.286, 2.38979, 51.4798, 1.44166, 56.4841)
+width = 1.1
+default_color = Color(0.14902, 0.23137, 0.23137, 1)
+
+[node name="CortezaYTierra" type="Node2D" parent="Visual" unique_id=1405899241]
+
+[node name="TierraHumeda_061" type="Polygon2D" parent="Visual/CortezaYTierra" unique_id=2130633009]
+color = Color(0.25098, 0.23922, 0.16863, 1)
+polygon = PackedVector2Array(-146, -8, -132, -14, -107, -11, -89, -15, -67, -10, -37, -14, -15, -11, 3, -16, 27, -9, 48, -13, 80, -11, 108, -16, 143, -9, 147, 1, 122, 8, 99, 3, 75, 12, 46, 7, 20, 11, -10, 8, -44, 11, -73, 7, -106, 12, -135, 7)
+
+[node name="SeccionTierra_062" type="Line2D" parent="Visual/CortezaYTierra" unique_id=114839066]
+points = PackedVector2Array(-135, 7, -110, 12, -76, 7, -40, 12, -10, 9, 19, 12, 47, 7, 72, 11, 102, 6, 128, 10)
+width = 2.0
+default_color = Color(0.51765, 0.41176, 0.29804, 1)
+
+[node name="FibraSuelo_063" type="Line2D" parent="Visual/CortezaYTierra" unique_id=1767584160]
+points = PackedVector2Array(119.295, 0.995304, 125.172, 4.15507)
+width = 1.55
+default_color = Color(0.18039, 0.26667, 0.21961, 1)
+
+[node name="FibraSuelo_064" type="Line2D" parent="Visual/CortezaYTierra" unique_id=1962287271]
+points = PackedVector2Array(-4.59457, 5.96199, -0.535965, 8.81455)
+width = 1.0
+default_color = Color(0.43529, 0.34902, 0.23922, 1)
+
+[node name="FibraSuelo_065" type="Line2D" parent="Visual/CortezaYTierra" unique_id=1086259504]
+points = PackedVector2Array(22.1197, 9.85959, 28.0513, 14.4582)
+width = 1.65
+default_color = Color(0.43529, 0.34902, 0.23922, 1)
+
+[node name="FibraSuelo_066" type="Line2D" parent="Visual/CortezaYTierra" unique_id=513923831]
+points = PackedVector2Array(-38.0436, 1.60428, -35.4609, 3.58495)
+width = 0.95
+default_color = Color(0.18039, 0.26667, 0.21961, 1)
+
+[node name="FibraSuelo_067" type="Line2D" parent="Visual/CortezaYTierra" unique_id=104392459]
+points = PackedVector2Array(73.7022, 8.90323, 75.1499, 11.1725)
+width = 1.09
+default_color = Color(0.18039, 0.26667, 0.21961, 1)
+
+[node name="FibraSuelo_068" type="Line2D" parent="Visual/CortezaYTierra" unique_id=370735689]
+points = PackedVector2Array(-13.4551, 1.05863, -9.4507, 5.43166)
+width = 0.64
+default_color = Color(0.61176, 0.50196, 0.32941, 1)
+
+[node name="FibraSuelo_069" type="Line2D" parent="Visual/CortezaYTierra" unique_id=2117750689]
+points = PackedVector2Array(-17.3187, 2.71637, -16.089, 5.999)
+width = 0.97
+default_color = Color(0.43529, 0.34902, 0.23922, 1)
+
+[node name="FibraSuelo_070" type="Line2D" parent="Visual/CortezaYTierra" unique_id=376614199]
+points = PackedVector2Array(69.3837, 4.99802, 75.6408, 7.05571)
+width = 0.98
+default_color = Color(0.18039, 0.26667, 0.21961, 1)
+
+[node name="FibraSuelo_071" type="Line2D" parent="Visual/CortezaYTierra" unique_id=2105942938]
+points = PackedVector2Array(-66.7879, 3.9631, -63.4377, 6.90153)
+width = 1.35
+default_color = Color(0.43529, 0.34902, 0.23922, 1)
+
+[node name="FibraSuelo_072" type="Line2D" parent="Visual/CortezaYTierra" unique_id=76071740]
+points = PackedVector2Array(35.3864, 6.11399, 42.3665, 9.32586)
+width = 0.82
+default_color = Color(0.61176, 0.50196, 0.32941, 1)
+
+[node name="FibraSuelo_073" type="Line2D" parent="Visual/CortezaYTierra" unique_id=1267445899]
+points = PackedVector2Array(-40.816, 10.6964, -35.0754, 15.0896)
+width = 1.05
+default_color = Color(0.61176, 0.50196, 0.32941, 1)
+
+[node name="FibraSuelo_074" type="Line2D" parent="Visual/CortezaYTierra" unique_id=1108113932]
+points = PackedVector2Array(-0.274892, 6.30609, 0.785661, 10.6928)
+width = 0.79
+default_color = Color(0.43529, 0.34902, 0.23922, 1)
+
+[node name="FibraSuelo_075" type="Line2D" parent="Visual/CortezaYTierra" unique_id=905478563]
+points = PackedVector2Array(95.3491, 4.31174, 96.6624, 9.13725)
+width = 1.67
+default_color = Color(0.43529, 0.34902, 0.23922, 1)
+
+[node name="FibraSuelo_076" type="Line2D" parent="Visual/CortezaYTierra" unique_id=1923311896]
+points = PackedVector2Array(-69.4971, 2.91772, -63.961, 6.66136)
+width = 0.61
+default_color = Color(0.43529, 0.34902, 0.23922, 1)
+
+[node name="FibraSuelo_077" type="Line2D" parent="Visual/CortezaYTierra" unique_id=415802315]
+points = PackedVector2Array(-68.7583, 7.05964, -63.7639, 9.91345)
+width = 1.6
+default_color = Color(0.43529, 0.34902, 0.23922, 1)
+
+[node name="FibraSuelo_078" type="Line2D" parent="Visual/CortezaYTierra" unique_id=1184436523]
+points = PackedVector2Array(133.648, 3.28261, 139.217, 7.11663)
+width = 1.37
+default_color = Color(0.18039, 0.26667, 0.21961, 1)
+
+[node name="FibraSuelo_079" type="Line2D" parent="Visual/CortezaYTierra" unique_id=1848982735]
+points = PackedVector2Array(21.7839, 6.80523, 28.6644, 9.55967)
+width = 0.66
+default_color = Color(0.18039, 0.26667, 0.21961, 1)
+
+[node name="FibraSuelo_080" type="Line2D" parent="Visual/CortezaYTierra" unique_id=1276468567]
+points = PackedVector2Array(102.345, -1.96797, 104.135, 2.18844)
+width = 1.24
+default_color = Color(0.18039, 0.26667, 0.21961, 1)
+
+[node name="FibraSuelo_081" type="Line2D" parent="Visual/CortezaYTierra" unique_id=1304119329]
+points = PackedVector2Array(-8.01763, -1.00803, -4.95722, 2.82746)
+width = 1.23
+default_color = Color(0.43529, 0.34902, 0.23922, 1)
+
+[node name="FibraSuelo_082" type="Line2D" parent="Visual/CortezaYTierra" unique_id=1715438887]
+points = PackedVector2Array(103.098, 2.80891, 104.866, 6.74693)
+width = 1.04
+default_color = Color(0.18039, 0.26667, 0.21961, 1)
+
+[node name="FibraSuelo_083" type="Line2D" parent="Visual/CortezaYTierra" unique_id=947864465]
+points = PackedVector2Array(-74.7767, 0.677668, -71.553, 4.14263)
+width = 0.82
+default_color = Color(0.61176, 0.50196, 0.32941, 1)
+
+[node name="FibraSuelo_084" type="Line2D" parent="Visual/CortezaYTierra" unique_id=1084009143]
+points = PackedVector2Array(71.8821, -1.33367, 78.3313, 0.514978)
+width = 1.44
+default_color = Color(0.43529, 0.34902, 0.23922, 1)
+
+[node name="FibraSuelo_085" type="Line2D" parent="Visual/CortezaYTierra" unique_id=1414731901]
+points = PackedVector2Array(-29.7516, 10.2853, -23.6941, 11.5723)
+width = 0.95
+default_color = Color(0.43529, 0.34902, 0.23922, 1)
+
+[node name="FibraSuelo_086" type="Line2D" parent="Visual/CortezaYTierra" unique_id=1237085411]
+points = PackedVector2Array(37.296, 1.47224, 43.3111, 6.22102)
+width = 0.72
+default_color = Color(0.18039, 0.26667, 0.21961, 1)
+
+[node name="FibraSuelo_087" type="Line2D" parent="Visual/CortezaYTierra" unique_id=1736658192]
+points = PackedVector2Array(40.1429, -1.69881, 41.3455, 1.54953)
+width = 0.89
+default_color = Color(0.43529, 0.34902, 0.23922, 1)
+
+[node name="FibraSuelo_088" type="Line2D" parent="Visual/CortezaYTierra" unique_id=1281315015]
+points = PackedVector2Array(-100.176, 5.88737, -96.1943, 9.79303)
+width = 1.62
+default_color = Color(0.43529, 0.34902, 0.23922, 1)
+
+[node name="FibraSuelo_089" type="Line2D" parent="Visual/CortezaYTierra" unique_id=252955420]
+points = PackedVector2Array(101.011, 0.110421, 105.833, 1.52962)
+width = 1.53
+default_color = Color(0.61176, 0.50196, 0.32941, 1)
+
+[node name="FibraSuelo_090" type="Line2D" parent="Visual/CortezaYTierra" unique_id=2074033409]
+points = PackedVector2Array(16.9408, 4.906, 21.9839, 7.82445)
+width = 1.73
+default_color = Color(0.18039, 0.26667, 0.21961, 1)
+
+[node name="FibraSuelo_091" type="Line2D" parent="Visual/CortezaYTierra" unique_id=2074365185]
+points = PackedVector2Array(-62.8162, 1.74129, -60.1719, 3.74515)
+width = 1.36
+default_color = Color(0.61176, 0.50196, 0.32941, 1)
+
+[node name="FibraSuelo_092" type="Line2D" parent="Visual/CortezaYTierra" unique_id=387914074]
+points = PackedVector2Array(-55.2904, -2.56679, -50.6395, 0.554948)
+width = 1.78
+default_color = Color(0.43529, 0.34902, 0.23922, 1)
+
+[node name="MusgoSuperior" type="Node2D" parent="Visual" unique_id=465043757]
+
+[node name="CojinMusgo_093" type="Polygon2D" parent="Visual/MusgoSuperior" unique_id=1102685008]
+color = Color(0.17255, 0.34902, 0.22745, 1)
+polygon = PackedVector2Array(-149, -9, -144, -19, -133, -23, -126, -18, -113, -26, -100, -19, -91, -23, -77, -19, -63, -24, -49, -18, -39, -23, -23, -21, -5, -27, 12, -21, 28, -25, 45, -20, 61, -25, 80, -19, 92, -26, 110, -18, 126, -22, 142, -20, 150, -11, 147, -6, 127, -11, 104, -7, 85, -13, 60, -6, 37, -10, 12, -7, -10, -11, -40, -8, -61, -10, -86, -6, -115, -9, -140, -5)
+
+[node name="SuperficieMusgo_094" type="Polygon2D" parent="Visual/MusgoSuperior" unique_id=1610054613]
+color = Color(0.26275, 0.52941, 0.29412, 1)
+polygon = PackedVector2Array(-148, -11, -139, -25, -125, -19, -110, -26, -96, -24, -78, -21, -66, -24, -51, -22, -30, -25, -12, -23, 8, -28, 25, -25, 45, -22, 60, -25, 83, -22, 100, -27, 120, -20, 137, -25, 149, -13, 139, -12, 119, -15, 91, -12, 61, -12, 32, -14, 12, -13, -17, -16, -39, -12, -65, -15, -88, -14, -122, -15, -141, -10)
+
+[node name="ResaltosMusgo_095" type="Polygon2D" parent="Visual/MusgoSuperior" unique_id=1907647936]
+color = Color(0.34118, 0.60392, 0.34118, 1)
+polygon = PackedVector2Array(-142, -16, -133, -22, -124, -17, -113, -25, -99, -19, -81, -22, -64, -19, -41, -23, -27, -19, -9, -24, 8, -25, 24, -22, 44, -24, 64, -22, 86, -26, 106, -21, 130, -22, 143, -14, 131, -13, 106, -16, 87, -14, 61, -15, 37, -16, 15, -16, -7, -17, -39, -17, -62, -16, -85, -16, -115, -16, -134, -14)
+
+[node name="TexturaMusgo_096" type="Polygon2D" parent="Visual/MusgoSuperior" unique_id=1620440460]
+color = Color(0.23922, 0.45882, 0.29804, 1)
+polygon = PackedVector2Array(-138.549, -18.2311, -137.88, -19.4233, -137.212, -17.0388)
+
+[node name="HebraMusgo_097" type="Line2D" parent="Visual/MusgoSuperior" unique_id=1432472433]
+points = PackedVector2Array(17.6516, -15.6955, 18.2659, -18.6039)
+width = 1.0
+default_color = Color(0.48627, 0.66667, 0.34118, 1)
+
+[node name="HebraMusgo_098" type="Line2D" parent="Visual/MusgoSuperior" unique_id=724788665]
+points = PackedVector2Array(96.4125, -10.5289, 96.8167, -12.2802)
+width = 1.0
+default_color = Color(0.43137, 0.61569, 0.32941, 1)
+
+[node name="HebraMusgo_099" type="Line2D" parent="Visual/MusgoSuperior" unique_id=1345345040]
+points = PackedVector2Array(84.3052, -16.7962, 83.8642, -21.3864)
+width = 1.0
+default_color = Color(0.53333, 0.70588, 0.39608, 1)
+
+[node name="TexturaMusgo_100" type="Polygon2D" parent="Visual/MusgoSuperior" unique_id=330897445]
+color = Color(0.23922, 0.45882, 0.29804, 1)
+polygon = PackedVector2Array(48.7364, -15.9411, 49.814, -17.3685, 50.8916, -14.5137)
+
+[node name="HebraMusgo_101" type="Line2D" parent="Visual/MusgoSuperior" unique_id=784324529]
+points = PackedVector2Array(125.293, -17.7688, 125.476, -19.5303)
+width = 1.0
+default_color = Color(0.23922, 0.45882, 0.29804, 1)
+
+[node name="HebraMusgo_102" type="Line2D" parent="Visual/MusgoSuperior" unique_id=1492346125]
+points = PackedVector2Array(-79.9298, -10.6979, -80.5105, -14.6873)
+width = 1.0
+default_color = Color(0.53333, 0.70588, 0.39608, 1)
+
+[node name="HebraMusgo_103" type="Line2D" parent="Visual/MusgoSuperior" unique_id=264118821]
+points = PackedVector2Array(-66.9984, -13.0266, -67.2813, -15.9551)
+width = 1.0
+default_color = Color(0.48627, 0.66667, 0.34118, 1)
+
+[node name="TexturaMusgo_104" type="Polygon2D" parent="Visual/MusgoSuperior" unique_id=1563835667]
+color = Color(0.48627, 0.66667, 0.34118, 1)
+polygon = PackedVector2Array(138.744, -16.3627, 140.572, -17.821, 142.401, -14.9044)
+
+[node name="HebraMusgo_105" type="Line2D" parent="Visual/MusgoSuperior" unique_id=1172324466]
+points = PackedVector2Array(59.8789, -7.07888, 59.0638, -9.69238)
+width = 1.0
+default_color = Color(0.23922, 0.45882, 0.29804, 1)
+
+[node name="HebraMusgo_106" type="Line2D" parent="Visual/MusgoSuperior" unique_id=1897639051]
+points = PackedVector2Array(-8.22701, -9.32556, -8.63398, -12.3826)
+width = 1.0
+default_color = Color(0.18824, 0.36863, 0.26275, 1)
+
+[node name="HebraMusgo_107" type="Line2D" parent="Visual/MusgoSuperior" unique_id=1647344814]
+points = PackedVector2Array(-69.8831, -8.44437, -70.7497, -10.7563)
+width = 1.0
+default_color = Color(0.53333, 0.70588, 0.39608, 1)
+
+[node name="TexturaMusgo_108" type="Polygon2D" parent="Visual/MusgoSuperior" unique_id=622675350]
+color = Color(0.43137, 0.61569, 0.32941, 1)
+polygon = PackedVector2Array(-98.9852, -15.1869, -97.7982, -16.6456, -96.6112, -13.7282)
+
+[node name="HebraMusgo_109" type="Line2D" parent="Visual/MusgoSuperior" unique_id=467334696]
+points = PackedVector2Array(-72.5838, -16.6963, -71.5849, -18.7594)
+width = 1.0
+default_color = Color(0.48627, 0.66667, 0.34118, 1)
+
+[node name="HebraMusgo_110" type="Line2D" parent="Visual/MusgoSuperior" unique_id=130891689]
+points = PackedVector2Array(109.676, -19.4773, 109.744, -21.18)
+width = 1.0
+default_color = Color(0.53333, 0.70588, 0.39608, 1)
+
+[node name="HebraMusgo_111" type="Line2D" parent="Visual/MusgoSuperior" unique_id=166266697]
+points = PackedVector2Array(-70.6252, -16.8195, -71.1576, -21.5741)
+width = 1.0
+default_color = Color(0.43137, 0.61569, 0.32941, 1)
+
+[node name="TexturaMusgo_112" type="Polygon2D" parent="Visual/MusgoSuperior" unique_id=1720913741]
+color = Color(0.43137, 0.61569, 0.32941, 1)
+polygon = PackedVector2Array(-123.626, -18.1218, -121.732, -19.4443, -119.838, -16.7993)
+
+[node name="HebraMusgo_113" type="Line2D" parent="Visual/MusgoSuperior" unique_id=331500971]
+points = PackedVector2Array(124.205, -9.62727, 123.713, -14.2621)
+width = 1.0
+default_color = Color(0.53333, 0.70588, 0.39608, 1)
+
+[node name="HebraMusgo_114" type="Line2D" parent="Visual/MusgoSuperior" unique_id=1690894529]
+points = PackedVector2Array(-25.7601, -18.1189, -26.6403, -20.3027)
+width = 1.0
+default_color = Color(0.43137, 0.61569, 0.32941, 1)
+
+[node name="HebraMusgo_115" type="Line2D" parent="Visual/MusgoSuperior" unique_id=514394803]
+points = PackedVector2Array(-42.3497, -8.88794, -42.0851, -13.4721)
+width = 1.0
+default_color = Color(0.18824, 0.36863, 0.26275, 1)
+
+[node name="TexturaMusgo_116" type="Polygon2D" parent="Visual/MusgoSuperior" unique_id=423597366]
+color = Color(0.23922, 0.45882, 0.29804, 1)
+polygon = PackedVector2Array(45.8001, -10.8758, 46.543, -11.8939, 47.286, -9.85778)
+
+[node name="HebraMusgo_117" type="Line2D" parent="Visual/MusgoSuperior" unique_id=1224117676]
+points = PackedVector2Array(-123.561, -7.41897, -122.685, -11.2978)
+width = 1.0
+default_color = Color(0.18824, 0.36863, 0.26275, 1)
+
+[node name="HebraMusgo_118" type="Line2D" parent="Visual/MusgoSuperior" unique_id=1554914999]
+points = PackedVector2Array(131.423, -9.34718, 130.571, -12.4298)
+width = 1.0
+default_color = Color(0.53333, 0.70588, 0.39608, 1)
+
+[node name="HebraMusgo_119" type="Line2D" parent="Visual/MusgoSuperior" unique_id=691477058]
+points = PackedVector2Array(38.9556, -7.11664, 37.9951, -11.7277)
+width = 1.0
+default_color = Color(0.23922, 0.45882, 0.29804, 1)
+
+[node name="TexturaMusgo_120" type="Polygon2D" parent="Visual/MusgoSuperior" unique_id=1464848062]
+color = Color(0.43137, 0.61569, 0.32941, 1)
+polygon = PackedVector2Array(-117.146, -16.0047, -115.217, -17.1557, -113.288, -14.8536)
+
+[node name="HebraMusgo_121" type="Line2D" parent="Visual/MusgoSuperior" unique_id=372695520]
+points = PackedVector2Array(-28.9648, -8.01139, -29.6283, -10.9666)
+width = 1.0
+default_color = Color(0.18824, 0.36863, 0.26275, 1)
+
+[node name="HebraMusgo_122" type="Line2D" parent="Visual/MusgoSuperior" unique_id=722283442]
+points = PackedVector2Array(113.563, -16.0959, 114.388, -17.8129)
+width = 1.0
+default_color = Color(0.53333, 0.70588, 0.39608, 1)
+
+[node name="HebraMusgo_123" type="Line2D" parent="Visual/MusgoSuperior" unique_id=1611612042]
+points = PackedVector2Array(-31.1359, -17.9412, -32.0217, -22.8415)
+width = 1.0
+default_color = Color(0.43137, 0.61569, 0.32941, 1)
+
+[node name="TexturaMusgo_124" type="Polygon2D" parent="Visual/MusgoSuperior" unique_id=1978764868]
+color = Color(0.61176, 0.71765, 0.42745, 1)
+polygon = PackedVector2Array(-44.7501, -15.7496, -42.7279, -17.0228, -40.7058, -14.4765)
+
+[node name="HebraMusgo_125" type="Line2D" parent="Visual/MusgoSuperior" unique_id=558756497]
+points = PackedVector2Array(-101.853, -9.25658, -101.703, -13.8149)
+width = 1.0
+default_color = Color(0.61176, 0.71765, 0.42745, 1)
+
+[node name="HebraMusgo_126" type="Line2D" parent="Visual/MusgoSuperior" unique_id=962376906]
+points = PackedVector2Array(60.1949, -12.8964, 59.2214, -15.831)
+width = 1.0
+default_color = Color(0.23922, 0.45882, 0.29804, 1)
+
+[node name="HebraMusgo_127" type="Line2D" parent="Visual/MusgoSuperior" unique_id=1829162762]
+points = PackedVector2Array(93.521, -19.4687, 94.3934, -22.8977)
+width = 1.0
+default_color = Color(0.48627, 0.66667, 0.34118, 1)
+
+[node name="TexturaMusgo_128" type="Polygon2D" parent="Visual/MusgoSuperior" unique_id=1620861763]
+color = Color(0.23922, 0.45882, 0.29804, 1)
+polygon = PackedVector2Array(-44.4613, -15.7116, -42.5116, -17.0311, -40.5619, -14.3921)
+
+[node name="HebraMusgo_129" type="Line2D" parent="Visual/MusgoSuperior" unique_id=261578843]
+points = PackedVector2Array(27.3793, -8.49386, 28.0952, -10.8359)
+width = 1.0
+default_color = Color(0.23922, 0.45882, 0.29804, 1)
+
+[node name="HebraMusgo_130" type="Line2D" parent="Visual/MusgoSuperior" unique_id=853035374]
+points = PackedVector2Array(82.7193, -17.1553, 83.6794, -19.5926)
+width = 1.0
+default_color = Color(0.18824, 0.36863, 0.26275, 1)
+
+[node name="HebraMusgo_131" type="Line2D" parent="Visual/MusgoSuperior" unique_id=1212071491]
+points = PackedVector2Array(31.3369, -8.27072, 30.8139, -10.3322)
+width = 1.0
+default_color = Color(0.43137, 0.61569, 0.32941, 1)
+
+[node name="TexturaMusgo_132" type="Polygon2D" parent="Visual/MusgoSuperior" unique_id=766388847]
+color = Color(0.23922, 0.45882, 0.29804, 1)
+polygon = PackedVector2Array(104.691, -7.02685, 105.357, -8.36558, 106.024, -5.68812)
+
+[node name="HebraMusgo_133" type="Line2D" parent="Visual/MusgoSuperior" unique_id=2111323804]
+points = PackedVector2Array(25.3383, -9.66836, 24.988, -11.1734)
+width = 1.0
+default_color = Color(0.43137, 0.61569, 0.32941, 1)
+
+[node name="HebraMusgo_134" type="Line2D" parent="Visual/MusgoSuperior" unique_id=1699026351]
+points = PackedVector2Array(-93.1698, -21.916, -93.159, -24.2083)
+width = 1.0
+default_color = Color(0.23922, 0.45882, 0.29804, 1)
+
+[node name="HebraMusgo_135" type="Line2D" parent="Visual/MusgoSuperior" unique_id=380969904]
+points = PackedVector2Array(126.682, -8.16099, 126.93, -11.0253)
+width = 1.0
+default_color = Color(0.23922, 0.45882, 0.29804, 1)
+
+[node name="TexturaMusgo_136" type="Polygon2D" parent="Visual/MusgoSuperior" unique_id=2066634213]
+color = Color(0.61176, 0.71765, 0.42745, 1)
+polygon = PackedVector2Array(137.209, -20.0275, 138.714, -21.4409, 140.218, -18.614)
+
+[node name="HebraMusgo_137" type="Line2D" parent="Visual/MusgoSuperior" unique_id=682881701]
+points = PackedVector2Array(89.9423, -18.8411, 89.3101, -23.0946)
+width = 1.0
+default_color = Color(0.53333, 0.70588, 0.39608, 1)
+
+[node name="HebraMusgo_138" type="Line2D" parent="Visual/MusgoSuperior" unique_id=897573473]
+points = PackedVector2Array(78.1019, -20.0971, 78.8822, -22.1344)
+width = 1.0
+default_color = Color(0.61176, 0.71765, 0.42745, 1)
+
+[node name="HebraMusgo_139" type="Line2D" parent="Visual/MusgoSuperior" unique_id=1808840229]
+points = PackedVector2Array(-136.74, -19.1211, -137.458, -22.1433)
+width = 1.0
+default_color = Color(0.18824, 0.36863, 0.26275, 1)
+
+[node name="TexturaMusgo_140" type="Polygon2D" parent="Visual/MusgoSuperior" unique_id=72597232]
+color = Color(0.18824, 0.36863, 0.26275, 1)
+polygon = PackedVector2Array(64.3232, -15.1452, 65.8331, -16.292, 67.3431, -13.9984)
+
+[node name="HebraMusgo_141" type="Line2D" parent="Visual/MusgoSuperior" unique_id=1528462938]
+points = PackedVector2Array(-132.268, -21.8433, -131.968, -25.947)
+width = 1.0
+default_color = Color(0.43137, 0.61569, 0.32941, 1)
+
+[node name="HebraMusgo_142" type="Line2D" parent="Visual/MusgoSuperior" unique_id=156954926]
+points = PackedVector2Array(112.778, -21.6123, 113.235, -24.1432)
+width = 1.0
+default_color = Color(0.53333, 0.70588, 0.39608, 1)
+
+[node name="HebraMusgo_143" type="Line2D" parent="Visual/MusgoSuperior" unique_id=482764485]
+points = PackedVector2Array(-14.8661, -16.7012, -14.3497, -21.234)
+width = 1.0
+default_color = Color(0.43137, 0.61569, 0.32941, 1)
+
+[node name="TexturaMusgo_144" type="Polygon2D" parent="Visual/MusgoSuperior" unique_id=240072424]
+color = Color(0.53333, 0.70588, 0.39608, 1)
+polygon = PackedVector2Array(-41.482, -18.6062, -39.0793, -19.9529, -36.6766, -17.2594)
+
+[node name="HebraMusgo_145" type="Line2D" parent="Visual/MusgoSuperior" unique_id=2090816008]
+points = PackedVector2Array(-73.2843, -15.4467, -72.698, -18.02)
+width = 1.0
+default_color = Color(0.23922, 0.45882, 0.29804, 1)
+
+[node name="HebraMusgo_146" type="Line2D" parent="Visual/MusgoSuperior" unique_id=45045558]
+points = PackedVector2Array(84.7947, -13.4351, 85.5608, -16.7602)
+width = 1.0
+default_color = Color(0.18824, 0.36863, 0.26275, 1)
+
+[node name="HebraMusgo_147" type="Line2D" parent="Visual/MusgoSuperior" unique_id=807491232]
+points = PackedVector2Array(-82.0901, -12.064, -82.2442, -14.0292)
+width = 1.0
+default_color = Color(0.48627, 0.66667, 0.34118, 1)
+
+[node name="TexturaMusgo_148" type="Polygon2D" parent="Visual/MusgoSuperior" unique_id=928572103]
+color = Color(0.18824, 0.36863, 0.26275, 1)
+polygon = PackedVector2Array(120.093, -17.1621, 121.455, -18.217, 122.818, -16.1073)
+
+[node name="HebraMusgo_149" type="Line2D" parent="Visual/MusgoSuperior" unique_id=52317898]
+points = PackedVector2Array(39.8234, -8.75685, 39.8636, -13.656)
+width = 1.0
+default_color = Color(0.18824, 0.36863, 0.26275, 1)
+
+[node name="HebraMusgo_150" type="Line2D" parent="Visual/MusgoSuperior" unique_id=820358075]
+points = PackedVector2Array(82.6579, -21.7102, 83.4162, -26.6428)
+width = 1.0
+default_color = Color(0.53333, 0.70588, 0.39608, 1)
+
+[node name="HebraMusgo_151" type="Line2D" parent="Visual/MusgoSuperior" unique_id=954194655]
+points = PackedVector2Array(43.532, -18.1922, 43.9498, -21.2722)
+width = 1.0
+default_color = Color(0.43137, 0.61569, 0.32941, 1)
+
+[node name="TexturaMusgo_152" type="Polygon2D" parent="Visual/MusgoSuperior" unique_id=744712824]
+color = Color(0.61176, 0.71765, 0.42745, 1)
+polygon = PackedVector2Array(41.6724, -21.9815, 43.5004, -23.379, 45.3284, -20.5841)
+
+[node name="HebraMusgo_153" type="Line2D" parent="Visual/MusgoSuperior" unique_id=1009858657]
+points = PackedVector2Array(-17.473, -7.35704, -17.4389, -9.83877)
+width = 1.0
+default_color = Color(0.18824, 0.36863, 0.26275, 1)
+
+[node name="HebraMusgo_154" type="Line2D" parent="Visual/MusgoSuperior" unique_id=875718592]
+points = PackedVector2Array(62.8502, -11.5241, 62.7345, -16.4963)
+width = 1.0
+default_color = Color(0.61176, 0.71765, 0.42745, 1)
+
+[node name="HebraMusgo_155" type="Line2D" parent="Visual/MusgoSuperior" unique_id=45843656]
+points = PackedVector2Array(-53.9841, -10.2438, -54.5479, -11.9513)
+width = 1.0
+default_color = Color(0.18824, 0.36863, 0.26275, 1)
+
+[node name="TexturaMusgo_156" type="Polygon2D" parent="Visual/MusgoSuperior" unique_id=1310603944]
+color = Color(0.61176, 0.71765, 0.42745, 1)
+polygon = PackedVector2Array(-4.6552, -17.7863, -2.61207, -18.5869, -0.568943, -16.9857)
+
+[node name="HebraMusgo_157" type="Line2D" parent="Visual/MusgoSuperior" unique_id=1595427935]
+points = PackedVector2Array(12.3149, -16.3653, 11.9816, -20.8912)
+width = 1.0
+default_color = Color(0.53333, 0.70588, 0.39608, 1)
+
+[node name="HebraMusgo_158" type="Line2D" parent="Visual/MusgoSuperior" unique_id=2027341521]
+points = PackedVector2Array(62.9768, -19.2748, 62.7348, -21.9266)
+width = 1.0
+default_color = Color(0.48627, 0.66667, 0.34118, 1)
+
+[node name="HebraMusgo_159" type="Line2D" parent="Visual/MusgoSuperior" unique_id=427466739]
+points = PackedVector2Array(113.967, -14.2634, 113.742, -16.9067)
+width = 1.0
+default_color = Color(0.61176, 0.71765, 0.42745, 1)
+
+[node name="TexturaMusgo_160" type="Polygon2D" parent="Visual/MusgoSuperior" unique_id=1616986233]
+color = Color(0.43137, 0.61569, 0.32941, 1)
+polygon = PackedVector2Array(59.8485, -12.4942, 60.5297, -13.9366, 61.2108, -11.0519)
+
+[node name="RaicesColgantes" type="Node2D" parent="Visual" unique_id=1240968380]
+
+[node name="RaizColgante_sombra_161" type="Line2D" parent="Visual/RaicesColgantes" unique_id=1588198191]
+points = PackedVector2Array(-135, 4, -136, 17, -130, 28, -134, 42, -125, 51)
+width = 5.88
+default_color = Color(0.12549, 0.22745, 0.18824, 1)
+
+[node name="RaizColgante_luz_162" type="Line2D" parent="Visual/RaicesColgantes" unique_id=1465625130]
+points = PackedVector2Array(-135.8, 3.5, -136.8, 16.5, -130.8, 27.5, -134.8, 41.5, -125.8, 50.5)
+width = 1.01
+default_color = Color(0.50196, 0.38824, 0.24706, 1)
+
+[node name="Bifurcacion_sombra_163" type="Line2D" parent="Visual/RaicesColgantes" unique_id=1819896262]
+points = PackedVector2Array(-134, 42, -141, 51, -144, 60)
+width = 3.6
+default_color = Color(0.14902, 0.23529, 0.19216, 1)
+
+[node name="Bifurcacion_luz_164" type="Line2D" parent="Visual/RaicesColgantes" unique_id=1536029528]
+points = PackedVector2Array(-134.8, 41.5, -141.8, 50.5, -144.8, 59.5)
+width = 0.8
+default_color = Color(0.45882, 0.56471, 0.35294, 1)
+
+[node name="RaizColgante_sombra_165" type="Line2D" parent="Visual/RaicesColgantes" unique_id=1260308347]
+points = PackedVector2Array(-100, 8, -106, 26, -97, 34, -102, 51, -97, 60)
+width = 6.18
+default_color = Color(0.12549, 0.22745, 0.18824, 1)
+
+[node name="RaizColgante_luz_166" type="Line2D" parent="Visual/RaicesColgantes" unique_id=1894227343]
+points = PackedVector2Array(-100.8, 7.5, -106.8, 25.5, -97.8, 33.5, -102.8, 50.5, -97.8, 59.5)
+width = 1.09
+default_color = Color(0.50196, 0.38824, 0.24706, 1)
+
+[node name="RaizColgante_sombra_167" type="Line2D" parent="Visual/RaicesColgantes" unique_id=2030949178]
+points = PackedVector2Array(-74, 10, -80, 25, -69, 43, -76, 57, -69, 69)
+width = 5.89
+default_color = Color(0.12549, 0.22745, 0.18824, 1)
+
+[node name="RaizColgante_luz_168" type="Line2D" parent="Visual/RaicesColgantes" unique_id=694704665]
+points = PackedVector2Array(-74.8, 9.5, -80.8, 24.5, -69.8, 42.5, -76.8, 56.5, -69.8, 68.5)
+width = 1.01
+default_color = Color(0.50196, 0.38824, 0.24706, 1)
+
+[node name="Bifurcacion_sombra_169" type="Line2D" parent="Visual/RaicesColgantes" unique_id=322670679]
+points = PackedVector2Array(-76, 57, -83, 66, -86, 75)
+width = 3.6
+default_color = Color(0.14902, 0.23529, 0.19216, 1)
+
+[node name="Bifurcacion_luz_170" type="Line2D" parent="Visual/RaicesColgantes" unique_id=1355190204]
+points = PackedVector2Array(-76.8, 56.5, -83.8, 65.5, -86.8, 74.5)
+width = 0.8
+default_color = Color(0.45882, 0.56471, 0.35294, 1)
+
+[node name="RaizColgante_sombra_171" type="Line2D" parent="Visual/RaicesColgantes" unique_id=1361779209]
+points = PackedVector2Array(-39, 8, -33, 25, -43, 40, -38, 59, -46, 71)
+width = 5.02
+default_color = Color(0.12549, 0.22745, 0.18824, 1)
+
+[node name="RaizColgante_luz_172" type="Line2D" parent="Visual/RaicesColgantes" unique_id=287113379]
+points = PackedVector2Array(-39.8, 7.5, -33.8, 24.5, -43.8, 39.5, -38.8, 58.5, -46.8, 70.5)
+width = 0.8
+default_color = Color(0.50196, 0.38824, 0.24706, 1)
+
+[node name="RaizColgante_sombra_173" type="Line2D" parent="Visual/RaicesColgantes" unique_id=1392641723]
+points = PackedVector2Array(-11, 9, -17, 26, -6, 47, -15, 69, -12, 77)
+width = 6.65
+default_color = Color(0.12549, 0.22745, 0.18824, 1)
+
+[node name="RaizColgante_luz_174" type="Line2D" parent="Visual/RaicesColgantes" unique_id=665493687]
+points = PackedVector2Array(-11.8, 8.5, -17.8, 25.5, -6.8, 46.5, -15.8, 68.5, -12.8, 76.5)
+width = 1.21
+default_color = Color(0.50196, 0.38824, 0.24706, 1)
+
+[node name="Bifurcacion_sombra_175" type="Line2D" parent="Visual/RaicesColgantes" unique_id=1501539470]
+points = PackedVector2Array(-15, 69, -22, 78, -25, 87)
+width = 3.6
+default_color = Color(0.14902, 0.23529, 0.19216, 1)
+
+[node name="Bifurcacion_luz_176" type="Line2D" parent="Visual/RaicesColgantes" unique_id=1138379255]
+points = PackedVector2Array(-15.8, 68.5, -22.8, 77.5, -25.8, 86.5)
+width = 0.8
+default_color = Color(0.45882, 0.56471, 0.35294, 1)
+
+[node name="RaizColgante_sombra_177" type="Line2D" parent="Visual/RaicesColgantes" unique_id=61317829]
+points = PackedVector2Array(24, 9, 27, 32, 18, 51, 34, 68, 26, 85)
+width = 6.08
+default_color = Color(0.12549, 0.22745, 0.18824, 1)
+
+[node name="RaizColgante_luz_178" type="Line2D" parent="Visual/RaicesColgantes" unique_id=1558452342]
+points = PackedVector2Array(23.2, 8.5, 26.2, 31.5, 17.2, 50.5, 33.2, 67.5, 25.2, 84.5)
+width = 1.06
+default_color = Color(0.50196, 0.38824, 0.24706, 1)
+
+[node name="RaizColgante_sombra_179" type="Line2D" parent="Visual/RaicesColgantes" unique_id=371533762]
+points = PackedVector2Array(58, 7, 55, 24, 63, 43, 51, 61, 47, 71)
+width = 5.76
+default_color = Color(0.12549, 0.22745, 0.18824, 1)
+
+[node name="RaizColgante_luz_180" type="Line2D" parent="Visual/RaicesColgantes" unique_id=1311430429]
+points = PackedVector2Array(57.2, 6.5, 54.2, 23.5, 62.2, 42.5, 50.2, 60.5, 46.2, 70.5)
+width = 0.98
+default_color = Color(0.50196, 0.38824, 0.24706, 1)
+
+[node name="Bifurcacion_sombra_181" type="Line2D" parent="Visual/RaicesColgantes" unique_id=1695366525]
+points = PackedVector2Array(51, 61, 44, 70, 41, 79)
+width = 3.6
+default_color = Color(0.14902, 0.23529, 0.19216, 1)
+
+[node name="Bifurcacion_luz_182" type="Line2D" parent="Visual/RaicesColgantes" unique_id=448388089]
+points = PackedVector2Array(50.2, 60.5, 43.2, 69.5, 40.2, 78.5)
+width = 0.8
+default_color = Color(0.45882, 0.56471, 0.35294, 1)
+
+[node name="RaizColgante_sombra_183" type="Line2D" parent="Visual/RaicesColgantes" unique_id=995707816]
+points = PackedVector2Array(98, 9, 96, 28, 106, 39, 94, 50, 91, 61)
+width = 5.9
+default_color = Color(0.12549, 0.22745, 0.18824, 1)
+
+[node name="RaizColgante_luz_184" type="Line2D" parent="Visual/RaicesColgantes" unique_id=1648405440]
+points = PackedVector2Array(97.2, 8.5, 95.2, 27.5, 105.2, 38.5, 93.2, 49.5, 90.2, 60.5)
+width = 1.01
+default_color = Color(0.50196, 0.38824, 0.24706, 1)
+
+[node name="RaizColgante_sombra_185" type="Line2D" parent="Visual/RaicesColgantes" unique_id=1496754099]
+points = PackedVector2Array(136, 5, 133, 24, 144, 33, 132, 49, 139, 56)
+width = 5.81
+default_color = Color(0.12549, 0.22745, 0.18824, 1)
+
+[node name="RaizColgante_luz_186" type="Line2D" parent="Visual/RaicesColgantes" unique_id=2139552298]
+points = PackedVector2Array(135.2, 4.5, 132.2, 23.5, 143.2, 32.5, 131.2, 48.5, 138.2, 55.5)
+width = 0.99
+default_color = Color(0.50196, 0.38824, 0.24706, 1)
+
+[node name="Bifurcacion_sombra_187" type="Line2D" parent="Visual/RaicesColgantes" unique_id=1699180029]
+points = PackedVector2Array(132, 49, 125, 58, 122, 67)
+width = 3.6
+default_color = Color(0.14902, 0.23529, 0.19216, 1)
+
+[node name="Bifurcacion_luz_188" type="Line2D" parent="Visual/RaicesColgantes" unique_id=317273150]
+points = PackedVector2Array(131.2, 48.5, 124.2, 57.5, 121.2, 66.5)
+width = 0.8
+default_color = Color(0.45882, 0.56471, 0.35294, 1)
+
+[node name="MusgoColgante_189" type="Line2D" parent="Visual/RaicesColgantes" unique_id=591958248]
+points = PackedVector2Array(-138, -6, -140, 2, -139, 9, -143, 19)
+width = 3.22
+default_color = Color(0.21176, 0.42745, 0.25882, 1)
+
+[node name="MusgoColgante_190" type="Line2D" parent="Visual/RaicesColgantes" unique_id=1568970709]
+points = PackedVector2Array(-121, -6, -123, 2, -122, 9, -126, 10)
+width = 1.53
+default_color = Color(0.21176, 0.42745, 0.25882, 1)
+
+[node name="MusgoColgante_191" type="Line2D" parent="Visual/RaicesColgantes" unique_id=1511512763]
+points = PackedVector2Array(-89, -6, -91, 2, -90, 9, -94, 18)
+width = 1.48
+default_color = Color(0.21176, 0.42745, 0.25882, 1)
+
+[node name="MusgoColgante_192" type="Line2D" parent="Visual/RaicesColgantes" unique_id=1744094567]
+points = PackedVector2Array(-62, -6, -64, 2, -63, 9, -67, 19)
+width = 2.61
+default_color = Color(0.21176, 0.42745, 0.25882, 1)
+
+[node name="MusgoColgante_193" type="Line2D" parent="Visual/RaicesColgantes" unique_id=1631908377]
+points = PackedVector2Array(-30, -6, -32, 2, -31, 9, -35, 13)
+width = 3.04
+default_color = Color(0.21176, 0.42745, 0.25882, 1)
+
+[node name="MusgoColgante_194" type="Line2D" parent="Visual/RaicesColgantes" unique_id=1399054735]
+points = PackedVector2Array(1, -6, -1, 2, 0, 9, -4, 16)
+width = 2.59
+default_color = Color(0.21176, 0.42745, 0.25882, 1)
+
+[node name="MusgoColgante_195" type="Line2D" parent="Visual/RaicesColgantes" unique_id=795035194]
+points = PackedVector2Array(24, -6, 22, 2, 23, 9, 19, 10)
+width = 2.47
+default_color = Color(0.21176, 0.42745, 0.25882, 1)
+
+[node name="MusgoColgante_196" type="Line2D" parent="Visual/RaicesColgantes" unique_id=748198119]
+points = PackedVector2Array(57, -6, 55, 2, 56, 9, 52, 14)
+width = 2.7
+default_color = Color(0.21176, 0.42745, 0.25882, 1)
+
+[node name="MusgoColgante_197" type="Line2D" parent="Visual/RaicesColgantes" unique_id=1934224891]
+points = PackedVector2Array(73, -6, 71, 2, 72, 9, 68, 18)
+width = 1.45
+default_color = Color(0.21176, 0.42745, 0.25882, 1)
+
+[node name="MusgoColgante_198" type="Line2D" parent="Visual/RaicesColgantes" unique_id=81191593]
+points = PackedVector2Array(105, -6, 103, 2, 104, 9, 100, 16)
+width = 2.58
+default_color = Color(0.21176, 0.42745, 0.25882, 1)
+
+[node name="MusgoColgante_199" type="Line2D" parent="Visual/RaicesColgantes" unique_id=1772978996]
+points = PackedVector2Array(130, -6, 128, 2, 129, 9, 125, 9)
+width = 3.12
+default_color = Color(0.21176, 0.42745, 0.25882, 1)
+
+[node name="MusgoColgante_200" type="Line2D" parent="Visual/RaicesColgantes" unique_id=1996553758]
+points = PackedVector2Array(145, -6, 143, 2, 144, 9, 140, 15)
+width = 2.05
+default_color = Color(0.21176, 0.42745, 0.25882, 1)
+
+[node name="HongoLateral_315" type="Polygon2D" parent="Visual/RaicesColgantes" unique_id=1516138519]
+color = Color(0.6549, 0.55686, 0.34902, 1)
+polygon = PackedVector2Array(-132, 18, -142, 13, -149, 14, -152, 18, -145, 21)
+
+[node name="BordeHongoLateral_316" type="Line2D" parent="Visual/RaicesColgantes" unique_id=1235336091]
+points = PackedVector2Array(-143, 14, -152, 18)
+width = 1.1
+default_color = Color(0.82353, 0.71373, 0.49412, 1)
+
+[node name="HongoLateral_317" type="Polygon2D" parent="Visual/RaicesColgantes" unique_id=135857803]
+color = Color(0.6549, 0.55686, 0.34902, 1)
+polygon = PackedVector2Array(119, 25, 129, 20, 136, 21, 139, 25, 132, 28)
+
+[node name="BordeHongoLateral_318" type="Line2D" parent="Visual/RaicesColgantes" unique_id=295675167]
+points = PackedVector2Array(130, 21, 139, 25)
+width = 1.1
+default_color = Color(0.82353, 0.71373, 0.49412, 1)
+
+[node name="HongoLateral_319" type="Polygon2D" parent="Visual/RaicesColgantes" unique_id=975544365]
+color = Color(0.6549, 0.55686, 0.34902, 1)
+polygon = PackedVector2Array(-87, 39, -97, 34, -104, 35, -107, 39, -100, 42)
+
+[node name="BordeHongoLateral_320" type="Line2D" parent="Visual/RaicesColgantes" unique_id=1109049525]
+points = PackedVector2Array(-98, 35, -107, 39)
+width = 1.1
+default_color = Color(0.82353, 0.71373, 0.49412, 1)
+
+[node name="HongoLateral_321" type="Polygon2D" parent="Visual/RaicesColgantes" unique_id=1677454690]
+color = Color(0.6549, 0.55686, 0.34902, 1)
+polygon = PackedVector2Array(68, 52, 78, 47, 85, 48, 88, 52, 81, 55)
+
+[node name="BordeHongoLateral_322" type="Line2D" parent="Visual/RaicesColgantes" unique_id=375279803]
+points = PackedVector2Array(79, 48, 88, 52)
+width = 1.1
+default_color = Color(0.82353, 0.71373, 0.49412, 1)
+
+[node name="Plantas" type="Node2D" parent="Visual" unique_id=755151657]
+
+[node name="TalloHelecho_201" type="Line2D" parent="Visual/Plantas" unique_id=2101893269]
+points = PackedVector2Array(-130, -17, -134.4, -35.3, -136.6, -56.2)
+width = 1.5
+default_color = Color(0.33725, 0.47843, 0.2549, 1)
+
+[node name="Fronde_202" type="Polygon2D" parent="Visual/Plantas" unique_id=1250919934]
+color = Color(0.45882, 0.6549, 0.37647, 1)
+polygon = PackedVector2Array(-130.88, -24.7, -127.689, -19.5707, -120.911, -20.0512, -125.29, -24.7149)
+
+[node name="Fronde_203" type="Polygon2D" parent="Visual/Plantas" unique_id=800579716]
+color = Color(0.29412, 0.58039, 0.33333, 1)
+polygon = PackedVector2Array(-130.88, -24.7, -125.745, -26.6638, -125.202, -32.8096, -130.084, -29.7024)
+
+[node name="Fronde_204" type="Polygon2D" parent="Visual/Plantas" unique_id=760908114]
+color = Color(0.40392, 0.6, 0.31765, 1)
+polygon = PackedVector2Array(-131.76, -32.4, -131.793, -26.6939, -125.955, -24.1102, -127.144, -29.9495)
+
+[node name="Fronde_205" type="Polygon2D" parent="Visual/Plantas" unique_id=2025664132]
+color = Color(0.29412, 0.58039, 0.33333, 1)
+polygon = PackedVector2Array(-131.76, -32.4, -126.56, -31.4263, -123.286, -36.3515, -128.799, -36.2275)
+
+[node name="Fronde_206" type="Polygon2D" parent="Visual/Plantas" unique_id=866734240]
+color = Color(0.32549, 0.5451, 0.29412, 1)
+polygon = PackedVector2Array(-132.64, -40.1, -130.182, -35.3129, -124.266, -36.195, -127.784, -40.4571)
+
+[node name="Fronde_207" type="Polygon2D" parent="Visual/Plantas" unique_id=612946141]
+color = Color(0.29412, 0.58039, 0.33333, 1)
+polygon = PackedVector2Array(-132.64, -40.1, -127.795, -41.6493, -127.593, -47.3085, -132.135, -44.6879)
+
+[node name="TalloHelecho_208" type="Line2D" parent="Visual/Plantas" unique_id=929788730]
+points = PackedVector2Array(-122, -17, -117.6, -35.3, -115.4, -56.2)
+width = 1.5
+default_color = Color(0.33725, 0.47843, 0.2549, 1)
+
+[node name="Fronde_209" type="Polygon2D" parent="Visual/Plantas" unique_id=1048071222]
+color = Color(0.45882, 0.6549, 0.37647, 1)
+polygon = PackedVector2Array(-121.12, -24.7, -127.101, -25.5524, -131.089, -20.0512, -124.702, -20.4082)
+
+[node name="Fronde_210" type="Polygon2D" parent="Visual/Plantas" unique_id=282626281]
+color = Color(0.29412, 0.58039, 0.33333, 1)
+polygon = PackedVector2Array(-121.12, -24.7, -122.916, -19.504, -118.558, -15.1373, -117.799, -20.8751)
+
+[node name="Fronde_211" type="Polygon2D" parent="Visual/Plantas" unique_id=1196773911]
+color = Color(0.32549, 0.5451, 0.29412, 1)
+polygon = PackedVector2Array(-120.24, -32.4, -124.59, -36.0932, -130.321, -33.282, -125.085, -30.4388)
+
+[node name="Fronde_212" type="Polygon2D" parent="Visual/Plantas" unique_id=1036059474]
+color = Color(0.29412, 0.58039, 0.33333, 1)
+polygon = PackedVector2Array(-120.24, -32.4, -124.328, -29.0427, -122.66, -23.3686, -119.211, -27.6716)
+
+[node name="Fronde_213" type="Polygon2D" parent="Visual/Plantas" unique_id=741370445]
+color = Color(0.45882, 0.6549, 0.37647, 1)
+polygon = PackedVector2Array(-119.36, -40.1, -124.607, -41.2945, -127.734, -36.195, -122.208, -36.1503)
+
+[node name="Fronde_214" type="Polygon2D" parent="Visual/Plantas" unique_id=145597873]
+color = Color(0.29412, 0.58039, 0.33333, 1)
+polygon = PackedVector2Array(-119.36, -40.1, -121.287, -35.3928, -117.082, -31.5999, -116.17, -36.7639)
+
+[node name="TalloHelecho_215" type="Line2D" parent="Visual/Plantas" unique_id=92524712]
+points = PackedVector2Array(-87, -13, -89.6, -25.45, -90.9, -37.8)
+width = 1.5
+default_color = Color(0.33725, 0.47843, 0.2549, 1)
+
+[node name="Fronde_216" type="Polygon2D" parent="Visual/Plantas" unique_id=1536938012]
+color = Color(0.32549, 0.5451, 0.29412, 1)
+polygon = PackedVector2Array(-87.52, -17.55, -85.6342, -14.5191, -81.629, -14.803, -84.2168, -17.5588)
+
+[node name="Fronde_217" type="Polygon2D" parent="Visual/Plantas" unique_id=786811249]
+color = Color(0.29412, 0.58039, 0.33333, 1)
+polygon = PackedVector2Array(-87.52, -17.55, -84.4856, -18.7104, -84.1646, -22.342, -87.0499, -20.506)
+
+[node name="Fronde_218" type="Polygon2D" parent="Visual/Plantas" unique_id=1235047606]
+color = Color(0.24706, 0.52157, 0.31373, 1)
+polygon = PackedVector2Array(-88.04, -22.1, -88.0596, -18.7282, -84.61, -17.2015, -85.3121, -20.652)
+
+[node name="Fronde_219" type="Polygon2D" parent="Visual/Plantas" unique_id=1989996346]
+color = Color(0.29412, 0.58039, 0.33333, 1)
+polygon = PackedVector2Array(-88.04, -22.1, -84.9675, -21.5246, -83.0326, -24.435, -86.2904, -24.3617)
+
+[node name="Fronde_220" type="Polygon2D" parent="Visual/Plantas" unique_id=594893564]
+color = Color(0.45882, 0.6549, 0.37647, 1)
+polygon = PackedVector2Array(-88.56, -26.65, -87.1078, -23.8213, -83.6116, -24.3425, -85.6904, -26.861)
+
+[node name="Fronde_221" type="Polygon2D" parent="Visual/Plantas" unique_id=846357554]
+color = Color(0.29412, 0.58039, 0.33333, 1)
+polygon = PackedVector2Array(-88.56, -26.65, -85.6971, -27.5655, -85.5774, -30.9096, -88.2614, -29.361)
+
+[node name="TalloHelecho_222" type="Line2D" parent="Visual/Plantas" unique_id=244744445]
+points = PackedVector2Array(-79, -13, -76.4, -25.45, -75.1, -37.8)
+width = 1.5
+default_color = Color(0.33725, 0.47843, 0.2549, 1)
+
+[node name="Fronde_223" type="Polygon2D" parent="Visual/Plantas" unique_id=992624680]
+color = Color(0.40392, 0.6, 0.31765, 1)
+polygon = PackedVector2Array(-78.48, -17.55, -82.014, -18.0537, -84.371, -14.803, -80.5965, -15.0139)
+
+[node name="Fronde_224" type="Polygon2D" parent="Visual/Plantas" unique_id=1821615611]
+color = Color(0.29412, 0.58039, 0.33333, 1)
+polygon = PackedVector2Array(-78.48, -17.55, -79.5415, -14.4796, -76.9659, -11.8993, -76.5178, -15.2899)
+
+[node name="Fronde_225" type="Polygon2D" parent="Visual/Plantas" unique_id=272154936]
+color = Color(0.40392, 0.6, 0.31765, 1)
+polygon = PackedVector2Array(-77.96, -22.1, -80.5304, -24.2823, -83.9172, -22.6212, -80.8227, -20.9411)
+
+[node name="Fronde_226" type="Polygon2D" parent="Visual/Plantas" unique_id=2012762042]
+color = Color(0.29412, 0.58039, 0.33333, 1)
+polygon = PackedVector2Array(-77.96, -22.1, -80.3758, -20.1162, -79.39, -16.7633, -77.352, -19.3059)
+
+[node name="Fronde_227" type="Polygon2D" parent="Visual/Plantas" unique_id=378758989]
+color = Color(0.32549, 0.5451, 0.29412, 1)
+polygon = PackedVector2Array(-77.44, -26.65, -80.5404, -27.3559, -82.3884, -24.3425, -79.1229, -24.3161)
+
+[node name="Fronde_228" type="Polygon2D" parent="Visual/Plantas" unique_id=394022437]
+color = Color(0.29412, 0.58039, 0.33333, 1)
+polygon = PackedVector2Array(-77.44, -26.65, -78.5789, -23.8685, -76.0941, -21.6272, -75.5552, -24.6787)
+
+[node name="TalloHelecho_229" type="Line2D" parent="Visual/Plantas" unique_id=1885114985]
+points = PackedVector2Array(-27, -14, -30.6, -29.7, -32.4, -46.8)
+width = 1.5
+default_color = Color(0.33725, 0.47843, 0.2549, 1)
+
+[node name="Fronde_230" type="Polygon2D" parent="Visual/Plantas" unique_id=1575695023]
+color = Color(0.32549, 0.5451, 0.29412, 1)
+polygon = PackedVector2Array(-27.72, -20.3, -25.109, -16.1033, -19.5632, -16.4964, -23.1463, -20.3122)
+
+[node name="Fronde_231" type="Polygon2D" parent="Visual/Plantas" unique_id=1134406709]
+color = Color(0.29412, 0.58039, 0.33333, 1)
+polygon = PackedVector2Array(-27.72, -20.3, -23.5186, -21.9067, -23.074, -26.9351, -27.0691, -24.3929)
+
+[node name="Fronde_232" type="Polygon2D" parent="Visual/Plantas" unique_id=1874408749]
+color = Color(0.40392, 0.6, 0.31765, 1)
+polygon = PackedVector2Array(-28.44, -26.6, -28.4671, -21.9314, -23.6908, -19.8174, -24.6629, -24.595)
+
+[node name="Fronde_233" type="Polygon2D" parent="Visual/Plantas" unique_id=1772176935]
+color = Color(0.29412, 0.58039, 0.33333, 1)
+polygon = PackedVector2Array(-28.44, -26.6, -24.1857, -25.8033, -21.5067, -29.833, -26.0175, -29.7316)
+
+[node name="Fronde_234" type="Polygon2D" parent="Visual/Plantas" unique_id=904840180]
+color = Color(0.40392, 0.6, 0.31765, 1)
+polygon = PackedVector2Array(-29.16, -32.9, -27.1493, -28.9833, -22.3083, -29.705, -25.1867, -33.1922)
+
+[node name="Fronde_235" type="Polygon2D" parent="Visual/Plantas" unique_id=1337159083]
+color = Color(0.29412, 0.58039, 0.33333, 1)
+polygon = PackedVector2Array(-29.16, -32.9, -25.1961, -34.1676, -25.0302, -38.7979, -28.7466, -36.6537)
+
+[node name="TalloHelecho_236" type="Line2D" parent="Visual/Plantas" unique_id=1111232616]
+points = PackedVector2Array(-19, -14, -15.4, -29.7, -13.6, -46.8)
+width = 1.5
+default_color = Color(0.33725, 0.47843, 0.2549, 1)
+
+[node name="Fronde_237" type="Polygon2D" parent="Visual/Plantas" unique_id=1616958202]
+color = Color(0.32549, 0.5451, 0.29412, 1)
+polygon = PackedVector2Array(-18.28, -20.3, -23.1732, -20.9974, -26.4368, -16.4964, -21.2105, -16.7885)
+
+[node name="Fronde_238" type="Polygon2D" parent="Visual/Plantas" unique_id=1297182830]
+color = Color(0.29412, 0.58039, 0.33333, 1)
+polygon = PackedVector2Array(-18.28, -20.3, -19.7498, -16.0487, -16.1836, -12.476, -15.5631, -17.1706)
+
+[node name="Fronde_239" type="Polygon2D" parent="Visual/Plantas" unique_id=1083822731]
+color = Color(0.40392, 0.6, 0.31765, 1)
+polygon = PackedVector2Array(-17.56, -26.6, -21.119, -29.6217, -25.8085, -27.3216, -21.5237, -24.9954)
+
+[node name="Fronde_240" type="Polygon2D" parent="Visual/Plantas" unique_id=1626494737]
+color = Color(0.29412, 0.58039, 0.33333, 1)
+polygon = PackedVector2Array(-17.56, -26.6, -20.9049, -23.8531, -19.54, -19.2107, -16.7182, -22.7313)
+
+[node name="Fronde_241" type="Polygon2D" parent="Visual/Plantas" unique_id=2095790076]
+color = Color(0.32549, 0.5451, 0.29412, 1)
+polygon = PackedVector2Array(-16.84, -32.9, -21.1328, -33.8773, -23.6917, -29.705, -19.1702, -29.6684)
+
+[node name="Fronde_242" type="Polygon2D" parent="Visual/Plantas" unique_id=2143171865]
+color = Color(0.29412, 0.58039, 0.33333, 1)
+polygon = PackedVector2Array(-16.84, -32.9, -18.4169, -29.0486, -14.9765, -25.9453, -14.2302, -30.1705)
+
+[node name="TalloHelecho_243" type="Line2D" parent="Visual/Plantas" unique_id=698055670]
+points = PackedVector2Array(39, -17, 36.28, -29.84, 34.92, -42.76)
+width = 1.5
+default_color = Color(0.33725, 0.47843, 0.2549, 1)
+
+[node name="Fronde_244" type="Polygon2D" parent="Visual/Plantas" unique_id=1271789350]
+color = Color(0.24706, 0.52157, 0.31373, 1)
+polygon = PackedVector2Array(38.456, -21.76, 40.4288, -18.5892, 44.6189, -18.8862, 41.9117, -21.7692)
+
+[node name="Fronde_245" type="Polygon2D" parent="Visual/Plantas" unique_id=2012008795]
+color = Color(0.29412, 0.58039, 0.33333, 1)
+polygon = PackedVector2Array(38.456, -21.76, 41.6304, -22.974, 41.9663, -26.7732, 38.9478, -24.8524)
+
+[node name="Fronde_246" type="Polygon2D" parent="Visual/Plantas" unique_id=1532252282]
+color = Color(0.45882, 0.6549, 0.37647, 1)
+polygon = PackedVector2Array(37.912, -26.52, 37.8915, -22.9926, 41.5003, -21.3954, 40.7658, -25.0051)
+
+[node name="Fronde_247" type="Polygon2D" parent="Visual/Plantas" unique_id=765496499]
+color = Color(0.29412, 0.58039, 0.33333, 1)
+polygon = PackedVector2Array(37.912, -26.52, 41.1264, -25.918, 43.1505, -28.9627, 39.7423, -28.8861)
+
+[node name="Fronde_248" type="Polygon2D" parent="Visual/Plantas" unique_id=341757906]
+color = Color(0.32549, 0.5451, 0.29412, 1)
+polygon = PackedVector2Array(37.368, -31.28, 38.8872, -28.3207, 42.5448, -28.866, 40.3701, -31.5007)
+
+[node name="Fronde_249" type="Polygon2D" parent="Visual/Plantas" unique_id=1887163497]
+color = Color(0.29412, 0.58039, 0.33333, 1)
+polygon = PackedVector2Array(37.368, -31.28, 40.363, -32.2378, 40.4883, -35.7362, 37.6804, -34.1162)
+
+[node name="TalloHelecho_250" type="Line2D" parent="Visual/Plantas" unique_id=127887829]
+points = PackedVector2Array(47, -17, 49.72, -29.84, 51.08, -42.76)
+width = 1.5
+default_color = Color(0.33725, 0.47843, 0.2549, 1)
+
+[node name="Fronde_251" type="Polygon2D" parent="Visual/Plantas" unique_id=191630378]
+color = Color(0.45882, 0.6549, 0.37647, 1)
+polygon = PackedVector2Array(47.544, -21.76, 43.8469, -22.2869, 41.3811, -18.8862, 45.3298, -19.1069)
+
+[node name="Fronde_252" type="Polygon2D" parent="Visual/Plantas" unique_id=1875333260]
+color = Color(0.29412, 0.58039, 0.33333, 1)
+polygon = PackedVector2Array(47.544, -21.76, 46.4335, -18.5479, 49.128, -15.8485, 49.5968, -19.3955)
+
+[node name="Fronde_253" type="Polygon2D" parent="Visual/Plantas" unique_id=1820379887]
+color = Color(0.24706, 0.52157, 0.31373, 1)
+polygon = PackedVector2Array(48.088, -26.52, 45.399, -28.8031, 41.8558, -27.0652, 45.0932, -25.3076)
+
+[node name="Fronde_254" type="Polygon2D" parent="Visual/Plantas" unique_id=1491412205]
+color = Color(0.29412, 0.58039, 0.33333, 1)
+polygon = PackedVector2Array(48.088, -26.52, 45.5607, -24.4446, 46.592, -20.9369, 48.724, -23.597)
+
+[node name="Fronde_255" type="Polygon2D" parent="Visual/Plantas" unique_id=1977047475]
+color = Color(0.32549, 0.5451, 0.29412, 1)
+polygon = PackedVector2Array(48.632, -31.28, 45.3885, -32.0184, 43.4552, -28.866, 46.8714, -28.8384)
+
+[node name="Fronde_256" type="Polygon2D" parent="Visual/Plantas" unique_id=174145150]
+color = Color(0.29412, 0.58039, 0.33333, 1)
+polygon = PackedVector2Array(48.632, -31.28, 47.4405, -28.3701, 50.04, -26.0254, 50.6038, -29.2177)
+
+[node name="TalloHelecho_257" type="Line2D" parent="Visual/Plantas" unique_id=1092704015]
+points = PackedVector2Array(99, -17, 95.28, -33.09, 93.42, -50.76)
+width = 1.5
+default_color = Color(0.33725, 0.47843, 0.2549, 1)
+
+[node name="Fronde_258" type="Polygon2D" parent="Visual/Plantas" unique_id=204557249]
+color = Color(0.24706, 0.52157, 0.31373, 1)
+polygon = PackedVector2Array(98.256, -23.51, 100.954, -19.1734, 106.685, -19.5797, 102.982, -23.5226)
+
+[node name="Fronde_259" type="Polygon2D" parent="Visual/Plantas" unique_id=1064161735]
+color = Color(0.29412, 0.58039, 0.33333, 1)
+polygon = PackedVector2Array(98.256, -23.51, 102.597, -25.1703, 103.057, -30.3663, 98.9286, -27.7393)
+
+[node name="Fronde_260" type="Polygon2D" parent="Visual/Plantas" unique_id=189617019]
+color = Color(0.24706, 0.52157, 0.31373, 1)
+polygon = PackedVector2Array(97.512, -30.02, 97.484, -25.1957, 102.42, -23.0113, 101.415, -27.9482)
+
+[node name="Fronde_261" type="Polygon2D" parent="Visual/Plantas" unique_id=338444516]
+color = Color(0.29412, 0.58039, 0.33333, 1)
+polygon = PackedVector2Array(97.512, -30.02, 101.908, -29.1967, 104.676, -33.3608, 100.015, -33.256)
+
+[node name="Fronde_262" type="Polygon2D" parent="Visual/Plantas" unique_id=86565858]
+color = Color(0.40392, 0.6, 0.31765, 1)
+polygon = PackedVector2Array(96.768, -36.53, 98.8457, -32.4827, 103.848, -33.2285, 100.874, -36.8319)
+
+[node name="Fronde_263" type="Polygon2D" parent="Visual/Plantas" unique_id=1924129326]
+color = Color(0.29412, 0.58039, 0.33333, 1)
+polygon = PackedVector2Array(96.768, -36.53, 100.864, -37.8399, 101.035, -42.6245, 97.1952, -40.4089)
+
+[node name="TalloHelecho_264" type="Line2D" parent="Visual/Plantas" unique_id=1615506896]
+points = PackedVector2Array(107, -17, 110.72, -33.09, 112.58, -50.76)
+width = 1.5
+default_color = Color(0.33725, 0.47843, 0.2549, 1)
+
+[node name="Fronde_265" type="Polygon2D" parent="Visual/Plantas" unique_id=3414959]
+color = Color(0.32549, 0.5451, 0.29412, 1)
+polygon = PackedVector2Array(107.744, -23.51, 102.688, -24.2306, 99.3153, -19.5797, 104.716, -19.8814)
+
+[node name="Fronde_266" type="Polygon2D" parent="Visual/Plantas" unique_id=1060328795]
+color = Color(0.29412, 0.58039, 0.33333, 1)
+polygon = PackedVector2Array(107.744, -23.51, 106.225, -19.117, 109.91, -15.4252, 110.552, -20.2762)
+
+[node name="Fronde_267" type="Polygon2D" parent="Visual/Plantas" unique_id=187179653]
+color = Color(0.45882, 0.6549, 0.37647, 1)
+polygon = PackedVector2Array(108.488, -30.02, 104.81, -33.1424, 99.9646, -30.7657, 104.392, -28.3619)
+
+[node name="Fronde_268" type="Polygon2D" parent="Visual/Plantas" unique_id=1003503963]
+color = Color(0.29412, 0.58039, 0.33333, 1)
+polygon = PackedVector2Array(108.488, -30.02, 105.032, -27.1816, 106.442, -22.3844, 109.358, -26.0223)
+
+[node name="Fronde_269" type="Polygon2D" parent="Visual/Plantas" unique_id=498632432]
+color = Color(0.45882, 0.6549, 0.37647, 1)
+polygon = PackedVector2Array(109.232, -36.53, 104.796, -37.5399, 102.152, -33.2285, 106.824, -33.1907)
+
+[node name="Fronde_270" type="Polygon2D" parent="Visual/Plantas" unique_id=1094829999]
+color = Color(0.29412, 0.58039, 0.33333, 1)
+polygon = PackedVector2Array(109.232, -36.53, 107.603, -32.5503, 111.158, -29.3435, 111.929, -33.7095)
+
+[node name="TalloHelecho_271" type="Line2D" parent="Visual/Plantas" unique_id=343954884]
+points = PackedVector2Array(127, -18, 123.64, -32.92, 121.96, -48.88)
+width = 1.5
+default_color = Color(0.33725, 0.47843, 0.2549, 1)
+
+[node name="Fronde_272" type="Polygon2D" parent="Visual/Plantas" unique_id=1781419986]
+color = Color(0.40392, 0.6, 0.31765, 1)
+polygon = PackedVector2Array(126.328, -23.88, 128.765, -19.9631, 133.941, -20.33, 130.597, -23.8914)
+
+[node name="Fronde_273" type="Polygon2D" parent="Visual/Plantas" unique_id=472861709]
+color = Color(0.29412, 0.58039, 0.33333, 1)
+polygon = PackedVector2Array(126.328, -23.88, 130.249, -25.3796, 130.664, -30.0728, 126.935, -27.7)
+
+[node name="Fronde_274" type="Polygon2D" parent="Visual/Plantas" unique_id=1312033449]
+color = Color(0.32549, 0.5451, 0.29412, 1)
+polygon = PackedVector2Array(125.656, -29.76, 125.631, -25.4026, 130.089, -23.4296, 129.181, -27.8887)
+
+[node name="Fronde_275" type="Polygon2D" parent="Visual/Plantas" unique_id=924909189]
+color = Color(0.29412, 0.58039, 0.33333, 1)
+polygon = PackedVector2Array(125.656, -29.76, 129.627, -29.0164, 132.127, -32.7775, 127.917, -32.6828)
+
+[node name="Fronde_276" type="Polygon2D" parent="Visual/Plantas" unique_id=1936404554]
+color = Color(0.24706, 0.52157, 0.31373, 1)
+polygon = PackedVector2Array(124.984, -35.64, 126.861, -31.9844, 131.379, -32.658, 128.692, -35.9127)
+
+[node name="Fronde_277" type="Polygon2D" parent="Visual/Plantas" unique_id=1483838005]
+color = Color(0.29412, 0.58039, 0.33333, 1)
+polygon = PackedVector2Array(124.984, -35.64, 128.684, -36.8231, 128.838, -41.1447, 125.37, -39.1435)
+
+[node name="TalloHelecho_278" type="Line2D" parent="Visual/Plantas" unique_id=1159811370]
+points = PackedVector2Array(135, -18, 138.36, -32.92, 140.04, -48.88)
+width = 1.5
+default_color = Color(0.33725, 0.47843, 0.2549, 1)
+
+[node name="Fronde_279" type="Polygon2D" parent="Visual/Plantas" unique_id=1008190401]
+color = Color(0.32549, 0.5451, 0.29412, 1)
+polygon = PackedVector2Array(135.672, -23.88, 131.105, -24.5309, 128.059, -20.33, 132.937, -20.6026)
+
+[node name="Fronde_280" type="Polygon2D" parent="Visual/Plantas" unique_id=1571868511]
+color = Color(0.29412, 0.58039, 0.33333, 1)
+polygon = PackedVector2Array(135.672, -23.88, 134.3, -19.9122, 137.629, -16.5776, 138.208, -20.9592)
+
+[node name="Fronde_281" type="Polygon2D" parent="Visual/Plantas" unique_id=428824513]
+color = Color(0.32549, 0.5451, 0.29412, 1)
+polygon = PackedVector2Array(136.344, -29.76, 133.022, -32.5802, 128.645, -30.4335, 132.645, -28.2623)
+
+[node name="Fronde_282" type="Polygon2D" parent="Visual/Plantas" unique_id=1765964468]
+color = Color(0.29412, 0.58039, 0.33333, 1)
+polygon = PackedVector2Array(136.344, -29.76, 133.222, -27.1963, 134.496, -22.8633, 137.13, -26.1492)
+
+[node name="Fronde_283" type="Polygon2D" parent="Visual/Plantas" unique_id=252782021]
+color = Color(0.32549, 0.5451, 0.29412, 1)
+polygon = PackedVector2Array(137.016, -35.64, 133.009, -36.5522, 130.621, -32.658, 134.841, -32.6239)
+
+[node name="Fronde_284" type="Polygon2D" parent="Visual/Plantas" unique_id=1954899284]
+color = Color(0.29412, 0.58039, 0.33333, 1)
+polygon = PackedVector2Array(137.016, -35.64, 135.544, -32.0454, 138.755, -29.149, 139.452, -33.0924)
+
+[node name="HojaTropical_285" type="Polygon2D" parent="Visual/Plantas" unique_id=1453423684]
+color = Color(0.31765, 0.55686, 0.28235, 1)
+polygon = PackedVector2Array(-145, -19, -149.652, -30.8025, -163.84, -32.1923, -156.557, -20.9399)
+
+[node name="Nervadura_286" type="Line2D" parent="Visual/Plantas" unique_id=921529682]
+points = PackedVector2Array(-145, -19, -161.014, -30.2134)
+width = 0.75
+default_color = Color(0.39216, 0.55294, 0.33333, 1)
+
+[node name="HojaTropical_287" type="Polygon2D" parent="Visual/Plantas" unique_id=1435324062]
+color = Color(0.40784, 0.60784, 0.34118, 1)
+polygon = PackedVector2Array(-120, -17, -112.573, -24.5653, -116.701, -35.7113, -122.737, -26.3574)
+
+[node name="Nervadura_288" type="Line2D" parent="Visual/Plantas" unique_id=1496557755]
+points = PackedVector2Array(-120, -17, -117.196, -32.9046)
+width = 0.75
+default_color = Color(0.39216, 0.55294, 0.33333, 1)
+
+[node name="HojaTropical_289" type="Polygon2D" parent="Visual/Plantas" unique_id=1443965166]
+color = Color(0.29412, 0.49804, 0.3098, 1)
+polygon = PackedVector2Array(-67, -21, -55.8423, -22.7088, -48.9787, -33.6187, -60.7751, -29.7535)
+
+[node name="Nervadura_290" type="Line2D" parent="Visual/Plantas" unique_id=1493532852]
+points = PackedVector2Array(-67, -21, -51.6819, -31.7259)
+width = 0.75
+default_color = Color(0.39216, 0.55294, 0.33333, 1)
+
+[node name="HojaTropical_291" type="Polygon2D" parent="Visual/Plantas" unique_id=1309715506]
+color = Color(0.54118, 0.69804, 0.40392, 1)
+polygon = PackedVector2Array(-16, -23, -10.7445, -31.7714, -17.5688, -40.9315, -21.0252, -30.872)
+
+[node name="Nervadura_292" type="Line2D" parent="Visual/Plantas" unique_id=1015722707]
+points = PackedVector2Array(-16, -23, -17.3335, -38.2418)
+width = 0.75
+default_color = Color(0.39216, 0.55294, 0.33333, 1)
+
+[node name="HojaTropical_293" type="Polygon2D" parent="Visual/Plantas" unique_id=1931638187]
+color = Color(0.26275, 0.49804, 0.29804, 1)
+polygon = PackedVector2Array(34, -25, 34.1362, -36.7642, 23, -44.0526, 25.1988, -31.6042)
+
+[node name="Nervadura_294" type="Line2D" parent="Visual/Plantas" unique_id=842597512]
+points = PackedVector2Array(34, -25, 24.65, -41.1947)
+width = 0.75
+default_color = Color(0.39216, 0.55294, 0.33333, 1)
+
+[node name="HojaTropical_295" type="Polygon2D" parent="Visual/Plantas" unique_id=1699278805]
+color = Color(0.38039, 0.60784, 0.34902, 1)
+polygon = PackedVector2Array(83, -20, 94.5429, -25.2629, 95.1881, -39.5051, 84.3324, -31.6431)
+
+[node name="Nervadura_296" type="Line2D" parent="Visual/Plantas" unique_id=432118842]
+points = PackedVector2Array(83, -20, 93.3599, -36.5793)
+width = 0.75
+default_color = Color(0.39216, 0.55294, 0.33333, 1)
+
+[node name="HojaTropical_297" type="Polygon2D" parent="Visual/Plantas" unique_id=1709333281]
+color = Color(0.32157, 0.53725, 0.31765, 1)
+polygon = PackedVector2Array(137, -21, 150.803, -18.6096, 159.658, -31.5655, 144.988, -31.0804)
+
+[node name="Nervadura_298" type="Line2D" parent="Visual/Plantas" unique_id=368939300]
+points = PackedVector2Array(137, -21, 156.259, -29.9806)
+width = 0.75
+default_color = Color(0.39216, 0.55294, 0.33333, 1)
+
+[node name="TalloHongo_299" type="Line2D" parent="Visual/Plantas" unique_id=325540120]
+points = PackedVector2Array(-113, -21, -113, -31.4)
+width = 2.99
+default_color = Color(0.6902, 0.67059, 0.47451, 1)
+
+[node name="SombreroHongo_300" type="Polygon2D" parent="Visual/Plantas" unique_id=376234395]
+color = Color(0.61176, 0.46275, 0.31373, 1)
+polygon = PackedVector2Array(-124.7, -30.1, -120.8, -35.3, -114.3, -37.9, -106.5, -35.3, -101.3, -30.1)
+
+[node name="BordeHongo_301" type="Line2D" parent="Visual/Plantas" unique_id=1747092807]
+points = PackedVector2Array(-123.4, -30.1, -102.6, -30.1)
+width = 1.2
+default_color = Color(0.76078, 0.65098, 0.42353, 1)
+
+[node name="LuzHongo_302" type="Polygon2D" parent="Visual/Plantas" unique_id=1961831639]
+color = Color(0.81176, 0.73333, 0.46667, 1)
+polygon = PackedVector2Array(-110.14, -32.7, -110.523, -32.18, -111.57, -31.7993, -113, -31.66, -114.43, -31.7993, -115.477, -32.18, -115.86, -32.7, -115.477, -33.22, -114.43, -33.6007, -113, -33.74, -111.57, -33.6007, -110.523, -33.22)
+
+[node name="TalloHongo_303" type="Line2D" parent="Visual/Plantas" unique_id=2066912363]
+points = PackedVector2Array(-50, -21, -50, -27.96)
+width = 2.0
+default_color = Color(0.6902, 0.67059, 0.47451, 1)
+
+[node name="SombreroHongo_304" type="Polygon2D" parent="Visual/Plantas" unique_id=20677347]
+color = Color(0.61176, 0.46275, 0.31373, 1)
+polygon = PackedVector2Array(-57.83, -27.09, -55.22, -30.57, -50.87, -32.31, -45.65, -30.57, -42.17, -27.09)
+
+[node name="BordeHongo_305" type="Line2D" parent="Visual/Plantas" unique_id=1779598041]
+points = PackedVector2Array(-56.96, -27.09, -43.04, -27.09)
+width = 1.2
+default_color = Color(0.76078, 0.65098, 0.42353, 1)
+
+[node name="LuzHongo_306" type="Polygon2D" parent="Visual/Plantas" unique_id=807991454]
+color = Color(0.81176, 0.73333, 0.46667, 1)
+polygon = PackedVector2Array(-48.086, -28.83, -48.3424, -28.482, -49.043, -28.2272, -50, -28.134, -50.957, -28.2272, -51.6576, -28.482, -51.914, -28.83, -51.6576, -29.178, -50.957, -29.4328, -50, -29.526, -49.043, -29.4328, -48.3424, -29.178)
+
+[node name="TalloHongo_307" type="Line2D" parent="Visual/Plantas" unique_id=591254826]
+points = PackedVector2Array(55, -23, 55, -31.96)
+width = 2.58
+default_color = Color(0.6902, 0.67059, 0.47451, 1)
+
+[node name="SombreroHongo_308" type="Polygon2D" parent="Visual/Plantas" unique_id=472768423]
+color = Color(0.61176, 0.46275, 0.31373, 1)
+polygon = PackedVector2Array(44.92, -30.84, 48.28, -35.32, 53.88, -37.56, 60.6, -35.32, 65.08, -30.84)
+
+[node name="BordeHongo_309" type="Line2D" parent="Visual/Plantas" unique_id=1586499014]
+points = PackedVector2Array(46.04, -30.84, 63.96, -30.84)
+width = 1.2
+default_color = Color(0.76078, 0.65098, 0.42353, 1)
+
+[node name="LuzHongo_310" type="Polygon2D" parent="Visual/Plantas" unique_id=336782044]
+color = Color(0.81176, 0.73333, 0.46667, 1)
+polygon = PackedVector2Array(57.464, -33.08, 57.1339, -32.632, 56.232, -32.304, 55, -32.184, 53.768, -32.304, 52.8661, -32.632, 52.536, -33.08, 52.8661, -33.528, 53.768, -33.856, 55, -33.976, 56.232, -33.856, 57.1339, -33.528)
+
+[node name="TalloHongo_311" type="Line2D" parent="Visual/Plantas" unique_id=1906751991]
+points = PackedVector2Array(121, -20, 121, -27.52)
+width = 2.16
+default_color = Color(0.6902, 0.67059, 0.47451, 1)
+
+[node name="SombreroHongo_312" type="Polygon2D" parent="Visual/Plantas" unique_id=434727504]
+color = Color(0.61176, 0.46275, 0.31373, 1)
+polygon = PackedVector2Array(112.54, -26.58, 115.36, -30.34, 120.06, -32.22, 125.7, -30.34, 129.46, -26.58)
+
+[node name="BordeHongo_313" type="Line2D" parent="Visual/Plantas" unique_id=1522474174]
+points = PackedVector2Array(113.48, -26.58, 128.52, -26.58)
+width = 1.2
+default_color = Color(0.76078, 0.65098, 0.42353, 1)
+
+[node name="LuzHongo_314" type="Polygon2D" parent="Visual/Plantas" unique_id=1226688916]
+color = Color(0.81176, 0.73333, 0.46667, 1)
+polygon = PackedVector2Array(123.068, -28.46, 122.791, -28.084, 122.034, -27.8087, 121, -27.708, 119.966, -27.8087, 119.209, -28.084, 118.932, -28.46, 119.209, -28.836, 119.966, -29.1113, 121, -29.212, 122.034, -29.1113, 122.791, -28.836)
+
+[node name="BrilloMutante" type="Node2D" parent="Visual" unique_id=1175843320]
+
+[node name="GrietaMutanteProfunda_323" type="Line2D" parent="Visual/BrilloMutante" unique_id=1112449222]
+points = PackedVector2Array(-78, -12, -70, 4, -78, 18, -73, 31, -82, 45)
+width = 4.5
+default_color = Color(0.12941, 0.29412, 0.25882, 1)
+
+[node name="SaviaLuminescente_324" type="Line2D" parent="Visual/BrilloMutante" unique_id=1927793185]
+points = PackedVector2Array(-78, -12, -70, 4, -78, 18, -73, 31, -82, 45)
+width = 1.5
+default_color = Color(0.29412, 0.73725, 0.58824, 1)
+
+[node name="GrietaMutanteProfunda_325" type="Line2D" parent="Visual/BrilloMutante" unique_id=687136825]
+points = PackedVector2Array(40, -12, 33, 7, 43, 23, 31, 41, 40, 56)
+width = 4.5
+default_color = Color(0.12941, 0.29412, 0.25882, 1)
+
+[node name="SaviaLuminescente_326" type="Line2D" parent="Visual/BrilloMutante" unique_id=110220728]
+points = PackedVector2Array(40, -12, 33, 7, 43, 23, 31, 41, 40, 56)
+width = 1.5
+default_color = Color(0.29412, 0.73725, 0.58824, 1)
+
+[node name="GrietaMutanteProfunda_327" type="Line2D" parent="Visual/BrilloMutante" unique_id=156773788]
+points = PackedVector2Array(10, -7, 4, 15, -6, 32, 0, 45, 6, 62)
+width = 4.5
+default_color = Color(0.12941, 0.29412, 0.25882, 1)
+
+[node name="SaviaLuminescente_328" type="Line2D" parent="Visual/BrilloMutante" unique_id=1251530142]
+points = PackedVector2Array(10, -7, 4, 15, -6, 32, 0, 45, 6, 62)
+width = 1.5
+default_color = Color(0.29412, 0.73725, 0.58824, 1)
+
+[node name="QuisteExterior_329" type="Polygon2D" parent="Visual/BrilloMutante" unique_id=1190389654]
+color = Color(0.18824, 0.43529, 0.38431, 1)
+polygon = PackedVector2Array(-73, 25, -73.5359, 26.56, -75, 27.702, -77, 28.12, -79, 27.702, -80.4641, 26.56, -81, 25, -80.4641, 23.44, -79, 22.298, -77, 21.88, -75, 22.298, -73.5359, 23.44)
+
+[node name="QuisteCentro_330" type="Polygon2D" parent="Visual/BrilloMutante" unique_id=1751108723]
+color = Color(0.62745, 0.87059, 0.52157, 1)
+polygon = PackedVector2Array(-75.1, 24.5, -75.3947, 25.54, -76.2, 26.3013, -77.3, 26.58, -78.4, 26.3013, -79.2053, 25.54, -79.5, 24.5, -79.2053, 23.46, -78.4, 22.6987, -77.3, 22.42, -76.2, 22.6987, -75.3947, 23.46)
+
+[node name="QuisteBrillo_331" type="Polygon2D" parent="Visual/BrilloMutante" unique_id=1228561714]
+color = Color(0.84314, 0.93725, 0.73725, 1)
+polygon = PackedVector2Array(-77.28, 24, -77.4909, 24.5091, -78, 24.72, -78.5091, 24.5091, -78.72, 24, -78.5091, 23.4909, -78, 23.28, -77.4909, 23.4909)
+
+[node name="QuisteExterior_332" type="Polygon2D" parent="Visual/BrilloMutante" unique_id=219143574]
+color = Color(0.18824, 0.43529, 0.38431, 1)
+polygon = PackedVector2Array(45, 31, 44.3301, 32.95, 42.5, 34.3775, 40, 34.9, 37.5, 34.3775, 35.6699, 32.95, 35, 31, 35.6699, 29.05, 37.5, 27.6225, 40, 27.1, 42.5, 27.6225, 44.3301, 29.05)
+
+[node name="QuisteCentro_333" type="Polygon2D" parent="Visual/BrilloMutante" unique_id=1385307722]
+color = Color(0.62745, 0.87059, 0.52157, 1)
+polygon = PackedVector2Array(42.45, 30.5, 42.0816, 31.8, 41.075, 32.7517, 39.7, 33.1, 38.325, 32.7517, 37.3184, 31.8, 36.95, 30.5, 37.3184, 29.2, 38.325, 28.2483, 39.7, 27.9, 41.075, 28.2483, 42.0816, 29.2)
+
+[node name="QuisteBrillo_334" type="Polygon2D" parent="Visual/BrilloMutante" unique_id=1984840559]
+color = Color(0.84314, 0.93725, 0.73725, 1)
+polygon = PackedVector2Array(39.9, 30, 39.6364, 30.6364, 39, 30.9, 38.3636, 30.6364, 38.1, 30, 38.3636, 29.3636, 39, 29.1, 39.6364, 29.3636)
+
+[node name="QuisteExterior_335" type="Polygon2D" parent="Visual/BrilloMutante" unique_id=565569093]
+color = Color(0.18824, 0.43529, 0.38431, 1)
+polygon = PackedVector2Array(11, 49, 10.3301, 50.95, 8.5, 52.3775, 6, 52.9, 3.5, 52.3775, 1.66987, 50.95, 1, 49, 1.66987, 47.05, 3.5, 45.6225, 6, 45.1, 8.5, 45.6225, 10.3301, 47.05)
+
+[node name="QuisteCentro_336" type="Polygon2D" parent="Visual/BrilloMutante" unique_id=516724743]
+color = Color(0.62745, 0.87059, 0.52157, 1)
+polygon = PackedVector2Array(8.45, 48.5, 8.08157, 49.8, 7.075, 50.7517, 5.7, 51.1, 4.325, 50.7517, 3.31843, 49.8, 2.95, 48.5, 3.31843, 47.2, 4.325, 46.2483, 5.7, 45.9, 7.075, 46.2483, 8.08157, 47.2)
+
+[node name="QuisteBrillo_337" type="Polygon2D" parent="Visual/BrilloMutante" unique_id=1955371931]
+color = Color(0.84314, 0.93725, 0.73725, 1)
+polygon = PackedVector2Array(5.9, 48, 5.6364, 48.6364, 5, 48.9, 4.3636, 48.6364, 4.1, 48, 4.3636, 47.3636, 5, 47.1, 5.6364, 47.3636)
+
+[node name="QuisteExterior_338" type="Polygon2D" parent="Visual/BrilloMutante" unique_id=1965528524]
+color = Color(0.18824, 0.43529, 0.38431, 1)
+polygon = PackedVector2Array(-113, 21, -113.402, 22.17, -114.5, 23.0265, -116, 23.34, -117.5, 23.0265, -118.598, 22.17, -119, 21, -118.598, 19.83, -117.5, 18.9735, -116, 18.66, -114.5, 18.9735, -113.402, 19.83)
+
+[node name="QuisteCentro_339" type="Polygon2D" parent="Visual/BrilloMutante" unique_id=448074480]
+color = Color(0.62745, 0.87059, 0.52157, 1)
+polygon = PackedVector2Array(-114.65, 20.5, -114.871, 21.28, -115.475, 21.851, -116.3, 22.06, -117.125, 21.851, -117.729, 21.28, -117.95, 20.5, -117.729, 19.72, -117.125, 19.149, -116.3, 18.94, -115.475, 19.149, -114.871, 19.72)
+
+[node name="QuisteBrillo_340" type="Polygon2D" parent="Visual/BrilloMutante" unique_id=1767765243]
+color = Color(0.84314, 0.93725, 0.73725, 1)
+polygon = PackedVector2Array(-116.46, 20, -116.618, 20.3818, -117, 20.54, -117.382, 20.3818, -117.54, 20, -117.382, 19.6182, -117, 19.46, -116.618, 19.6182)
+
+[node name="QuisteExterior_341" type="Polygon2D" parent="Visual/BrilloMutante" unique_id=2110797519]
+color = Color(0.18824, 0.43529, 0.38431, 1)
+polygon = PackedVector2Array(102, 20, 101.598, 21.17, 100.5, 22.0265, 99, 22.34, 97.5, 22.0265, 96.4019, 21.17, 96, 20, 96.4019, 18.83, 97.5, 17.9735, 99, 17.66, 100.5, 17.9735, 101.598, 18.83)
+
+[node name="QuisteCentro_342" type="Polygon2D" parent="Visual/BrilloMutante" unique_id=1413076661]
+color = Color(0.62745, 0.87059, 0.52157, 1)
+polygon = PackedVector2Array(100.35, 19.5, 100.129, 20.28, 99.525, 20.851, 98.7, 21.06, 97.875, 20.851, 97.2711, 20.28, 97.05, 19.5, 97.2711, 18.72, 97.875, 18.149, 98.7, 17.94, 99.525, 18.149, 100.129, 18.72)
+
+[node name="QuisteBrillo_343" type="Polygon2D" parent="Visual/BrilloMutante" unique_id=1126098821]
+color = Color(0.84314, 0.93725, 0.73725, 1)
+polygon = PackedVector2Array(98.54, 19, 98.3818, 19.3818, 98, 19.54, 97.6182, 19.3818, 97.46, 19, 97.6182, 18.6182, 98, 18.46, 98.3818, 18.6182)

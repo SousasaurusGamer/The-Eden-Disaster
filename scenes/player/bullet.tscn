@@ -1,15 +1,75 @@
 [gd_scene format=3 uid="uid://cew10xtxy3lqk"]
 
 [ext_resource type="Script" uid="uid://deyb3iw0yokol" path="res://scripts/bullet.gd" id="1_2as5g"]
+[ext_resource type="Texture2D" uid="uid://djqb3ev0ervox" path="res://assets/weapons/bala_steve.png" id="2_j5eos"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_kmatr"]
 radius = 4.0
 
+[sub_resource type="AtlasTexture" id="AtlasTexture_0td6m"]
+atlas = ExtResource("2_j5eos")
+region = Rect2(0, 0, 362, 362)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_oklhc"]
+atlas = ExtResource("2_j5eos")
+region = Rect2(362, 0, 362, 362)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xfqhp"]
+atlas = ExtResource("2_j5eos")
+region = Rect2(724, 0, 362, 362)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sboi5"]
+atlas = ExtResource("2_j5eos")
+region = Rect2(1086, 0, 362, 362)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_in74g"]
+atlas = ExtResource("2_j5eos")
+region = Rect2(0, 362, 362, 362)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bwk2q"]
+atlas = ExtResource("2_j5eos")
+region = Rect2(362, 362, 362, 362)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ki8ho"]
+atlas = ExtResource("2_j5eos")
+region = Rect2(724, 362, 362, 362)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_op1xx"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0td6m")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_oklhc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xfqhp")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_sboi5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_in74g")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bwk2q")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ki8ho")
+}],
+"loop": 1,
+"name": &"volar",
+"speed": 8.0
+}]
+
 [node name="Bullet" type="Area2D" unique_id=664791649]
+scale = Vector2(4, 4)
 collision_layer = 8
 script = ExtResource("1_2as5g")
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=660640526]
+visible = false
 offset_left = -5.0
 offset_top = -2.0
 offset_right = 5.0
@@ -19,3 +79,10 @@ color = Color(1, 1, 0, 1)
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1879412975]
 position = Vector2(-1, 0)
 shape = SubResource("CircleShape2D_kmatr")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=768178358]
+position = Vector2(-3, 0)
+scale = Vector2(0.047651935, 0.037292816)
+sprite_frames = SubResource("SpriteFrames_op1xx")
+animation = &"volar"
+frame_progress = 0.84012395

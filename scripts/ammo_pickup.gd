@@ -1,6 +1,7 @@
 extends Area2D
 
-@export var ammo_amount: int = 5
+@export var ammo_amount: int = 12
+
 
 func _ready() -> void:
 	body_entered.connect(_on_body_entered)

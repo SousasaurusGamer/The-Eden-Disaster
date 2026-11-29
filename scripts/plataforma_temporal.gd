@@ -15,6 +15,7 @@ var activada: bool = false
 
 func _ready() -> void:
 	add_to_group("plataformas_temporales")
+
 	timer_desaparicion.one_shot = true
 	timer_regreso.one_shot = true
 
@@ -22,8 +23,21 @@ func _ready() -> void:
 	timer_desaparicion.timeout.connect(desaparecer)
 	timer_regreso.timeout.connect(reaparecer)
 
-	if jefe == null:
-		jefe = get_parent().get_node_or_null("JefePlanta")
+	# Buscar al jefe en la escena Invernadero
+	if not is_instance_valid(jefe):
+		jefe = get_tree().current_scene.get_node_or_null(
+			"JefePlanta"
+		) as Node2D
+
+	if is_instance_valid(jefe):
+		print(name, ": conectado con JefePlanta")
+	else:
+		push_warning(name + ": no se encontro JefePlanta")
+
+	# Comenzar con la plataforma oculta
+	activada = false
+	desaparecida = false
+	cuenta_iniciada = false
 
 	visual.hide()
 	colision.set_deferred("disabled", true)

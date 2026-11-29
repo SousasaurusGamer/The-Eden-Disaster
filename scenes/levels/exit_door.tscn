@@ -1,21 +1,24 @@
 [gd_scene format=3 uid="uid://bbko7wv2to7tu"]
 
 [ext_resource type="Script" uid="uid://c6o6gf83qeuih" path="res://scripts/exit_door.gd" id="1_xxsxy"]
+[ext_resource type="PackedScene" path="res://scenes/props/puerta_laboratorio.tscn" id="2_42gsp"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_op1xx"]
-size = Vector2(53, 77)
+size = Vector2(66, 90)
 
 [node name="ExitDoor" type="Area2D" unique_id=759371311]
 position = Vector2(2, -4)
 script = ExtResource("1_xxsxy")
 
 [node name="MarcoExterior" type="ColorRect" parent="." unique_id=962889139]
+visible = false
 offset_right = 46.0
 offset_bottom = 72.0
 color = Color(0.29411766, 0.33333334, 0.3882353, 1)
 metadata/_edit_use_anchors_ = true
 
 [node name="Puerta" type="ColorRect" parent="." unique_id=379233074]
+visible = false
 offset_left = 6.0
 offset_top = 6.0
 offset_right = 40.0
@@ -23,6 +26,7 @@ offset_bottom = 66.0
 color = Color(0.6039216, 0.6392157, 0.6784314, 1)
 
 [node name="MarcoInterior" type="ColorRect" parent="." unique_id=112759458]
+visible = false
 offset_left = 13.0
 offset_top = 12.0
 offset_right = 31.0
@@ -30,12 +34,23 @@ offset_bottom = 48.0
 color = Color(0.78039217, 0.80784315, 0.8392157, 1)
 
 [node name="Manija" type="ColorRect" parent="." unique_id=131351697]
+visible = false
 offset_left = 28.0
 offset_top = 28.0
 offset_right = 32.0
 offset_bottom = 36.0
 color = Color(0.8980392, 0.90588236, 0.92156863, 1)
 
+[node name="PuertaLaboratorioEdenVisual" parent="." unique_id=937307980 instance=ExtResource("2_42gsp")]
+
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1458168970]
-position = Vector2(21, 34)
+position = Vector2(22, 29)
 shape = SubResource("RectangleShape2D_op1xx")
+
+[node name="Aviso" type="Label" parent="." unique_id=1809389209]
+z_index = 2
+offset_left = -44.0
+offset_top = -49.0
+offset_right = 96.0
+offset_bottom = -26.0
+text = "PRESS E TO ENTER"

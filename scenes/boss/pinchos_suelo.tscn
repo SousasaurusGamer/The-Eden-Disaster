@@ -2,24 +2,25 @@
 
 [ext_resource type="Script" uid="uid://jdlqr1yavw18" path="res://scripts/pinchos_suelo.gd" id="1_asjew"]
 [ext_resource type="PackedScene" uid="uid://d07h7vpyduxvn" path="res://scenes/props/brote_aviso_visual.tscn" id="2_rrhb5"]
-[ext_resource type="PackedScene" path="res://scenes/props/pinchos_mutantes.tscn" id="3_enm1m"]
+[ext_resource type="PackedScene" uid="uid://c3xsybwn2jf5p" path="res://scenes/props/pinchos_mutantes.tscn" id="3_enm1m"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_op1xx"]
 size = Vector2(100, 55)
 
 [node name="PinchosSuelo" type="Area2D" unique_id=1066293805]
+scale = Vector2(1.5, 1.5)
 script = ExtResource("1_asjew")
 
 [node name="AvisoVisual" parent="." unique_id=1985422945 instance=ExtResource("2_rrhb5")]
-modulate = Color(1, 0, 0, 1)
-position = Vector2(4, -2)
+modulate = Color(0.9907828, 0.4054815, 0.3732426, 1)
+position = Vector2(4, 4)
 scale = Vector2(0.9999999, 0.99999994)
 
 [node name="PinchosVisual" parent="." unique_id=517954978 instance=ExtResource("3_enm1m")]
-position = Vector2(2, -3)
+position = Vector2(-6, -1)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1627310918]
-position = Vector2(0, -27.5)
+position = Vector2(0, -28)
 shape = SubResource("RectangleShape2D_op1xx")
 
 [node name="TimerAviso" type="Timer" parent="." unique_id=587189221]

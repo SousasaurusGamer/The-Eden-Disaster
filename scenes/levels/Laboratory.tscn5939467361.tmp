@@ -1,0 +1,138 @@
+[gd_scene format=3 uid="uid://cap31o2f8dawg"]
+
+[ext_resource type="PackedScene" path="res://scenes/props/fondo_laboratorio_ruinas.tscn" id="1_5y7tf"]
+[ext_resource type="PackedScene" uid="uid://dxbq7pncklnoo" path="res://scenes/ui/hud.tscn" id="1_xbuhi"]
+[ext_resource type="PackedScene" uid="uid://bs4wjh4g2wxnf" path="res://scenes/player/steve.tscn" id="2_gkwyn"]
+[ext_resource type="PackedScene" uid="uid://bhjhv3042iaxg" path="res://scenes/enemies/plant_enemy.tscn" id="3_drsfp"]
+[ext_resource type="PackedScene" uid="uid://6y3s3ddlm6sa" path="res://scenes/enemies/spore_shooter.tscn" id="5_2nl3w"]
+[ext_resource type="PackedScene" uid="uid://bbko7wv2to7tu" path="res://scenes/levels/exit_door.tscn" id="6_gkwyn"]
+[ext_resource type="PackedScene" uid="uid://bffoaeocc6kpn" path="res://scenes/props/camilla_laboratorio_rota.tscn" id="9_ckqjx"]
+[ext_resource type="PackedScene" uid="uid://csy2mliopspmu" path="res://scenes/props/camilla_laboratorio.tscn" id="10_14581"]
+[ext_resource type="PackedScene" uid="uid://7ylw67e5mkw3" path="res://scenes/props/nota_recuerdo.tscn" id="10_a668s"]
+[ext_resource type="PackedScene" uid="uid://cwjydd362vkl2" path="res://scenes/props/mesa_laboratorio.tscn" id="11_5y7tf"]
+[ext_resource type="Texture2D" uid="uid://bsh08deoeyxnh" path="res://assets/recuerdos/Experimento botánico sin control.png" id="11_avfp2"]
+[ext_resource type="PackedScene" path="res://scenes/props/capsula_intacta.tscn" id="12_14581"]
+[ext_resource type="PackedScene" uid="uid://glt7w38ue7kc" path="res://scenes/props/panel_emergencia_laboratorio.tscn" id="12_ni5ti"]
+[ext_resource type="PackedScene" path="res://scenes/props/capsula_destrozada.tscn" id="13_5y7tf"]
+
+[sub_resource type="Gradient" id="Gradient_i88o1"]
+offsets = PackedFloat32Array(0, 0.5, 1)
+colors = PackedColorArray(0, 0, 0, 0.87058824, 0, 0, 0, 0.5921569, 0, 0, 0, 0.18039216)
+metadata/_snap_enabled = true
+metadata/_snap_count = 2
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_op1xx"]
+gradient = SubResource("Gradient_i88o1")
+fill_from = Vector2(0.5, 0)
+fill_to = Vector2(0.5, 1)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_op1xx"]
+size = Vector2(1635, 66)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_kmatr"]
+size = Vector2(41, 658.5)
+
+[node name="Laboratory" type="Node2D" unique_id=901466039]
+
+[node name="FondoTemporal" type="TextureRect" parent="." unique_id=1582712196]
+z_index = -1
+offset_right = 1634.0
+offset_bottom = 582.0
+texture = SubResource("GradientTexture2D_op1xx")
+
+[node name="FondoLaboratorioEdenRuinasEncajado" parent="." unique_id=995034691 instance=ExtResource("1_5y7tf")]
+position = Vector2(-21, 55)
+
+[node name="Suelo" type="StaticBody2D" parent="." unique_id=1815186442]
+z_index = -1
+
+[node name="ColorRect" type="ColorRect" parent="Suelo" unique_id=463342805]
+visible = false
+offset_left = -1.0
+offset_top = 577.0
+offset_right = 1632.0
+offset_bottom = 644.0
+color = Color(0.3764706, 0.41960785, 0.4627451, 1)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Suelo" unique_id=1159307698]
+position = Vector2(816.5, 619)
+shape = SubResource("RectangleShape2D_op1xx")
+debug_color = Color(0, 0.6, 0.69803923, 0)
+
+[node name="Steve" parent="." unique_id=1515212709 instance=ExtResource("2_gkwyn")]
+position = Vector2(51, 576)
+
+[node name="Camera2D" parent="Steve" index="3" unique_id=1693207895]
+limit_top = 38
+limit_right = 1640
+limit_bottom = 648
+
+[node name="HUD" parent="." unique_id=265695125 instance=ExtResource("1_xbuhi")]
+
+[node name="ExitDoor" parent="." unique_id=759371311 instance=ExtResource("6_gkwyn")]
+z_index = -1
+position = Vector2(1533, 511)
+
+[node name="enemigos" type="Node2D" parent="." unique_id=715574795]
+
+[node name="SporeShooter" parent="enemigos" unique_id=428102256 instance=ExtResource("5_2nl3w")]
+position = Vector2(774, 344)
+
+[node name="PlantEnemy" parent="enemigos" unique_id=530101187 instance=ExtResource("3_drsfp")]
+position = Vector2(359, 582)
+
+[node name="PlantEnemy2" parent="enemigos" unique_id=1034947106 instance=ExtResource("3_drsfp")]
+position = Vector2(613, 583)
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=431270852]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=1413769293]
+position = Vector2(-23, 318.75)
+shape = SubResource("RectangleShape2D_kmatr")
+
+[node name="StaticBody2D2" type="StaticBody2D" parent="." unique_id=626406333]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D2" unique_id=1441967770]
+position = Vector2(1648, 319)
+shape = SubResource("RectangleShape2D_kmatr")
+
+[node name="NotaRecuerdo" parent="." unique_id=875965010 instance=ExtResource("10_a668s")]
+position = Vector2(1241.0001, 518)
+contenido = "Registro de investigación 001.
+
+Elena y yo comenzamos el Proyecto Edén con un solo objetivo: restaurar la naturaleza.
+
+Las primeras pruebas fueron un éxito.
+
+Pero durante el experimento final, algo salió mal.
+
+Las plantas comenzaron a crecer sin control.
+
+"
+imagen_recuerdo = ExtResource("11_avfp2")
+pensamiento_steve = "Recuerdo las alarmas, los gritos y una luz verde...
+Después de eso, todo está borroso.
+¿Por qué no puedo recordar qué ocurrió?"
+
+[node name="Decoracion" type="Node2D" parent="." unique_id=1368775906]
+z_index = -3
+
+[node name="CamillaMedicaIntacta" parent="Decoracion" unique_id=2097073910 instance=ExtResource("10_14581")]
+position = Vector2(248, 574)
+
+[node name="MesaLaboratorioEden" parent="Decoracion" unique_id=1128567653 instance=ExtResource("11_5y7tf")]
+position = Vector2(1198, 573)
+
+[node name="PanelControlEmergencia" parent="Decoracion" unique_id=1445839721 instance=ExtResource("12_ni5ti")]
+position = Vector2(1392, 576)
+
+[node name="CapsulaEdenIntacta" parent="Decoracion" unique_id=652586514 instance=ExtResource("12_14581")]
+position = Vector2(731, 573)
+
+[node name="CapsulaEdenDestrozada" parent="Decoracion" unique_id=2075780518 instance=ExtResource("13_5y7tf")]
+position = Vector2(960, 573)
+
+[node name="CamillaMedicaRotaCaida" parent="Decoracion" unique_id=1280016186 instance=ExtResource("9_ckqjx")]
+position = Vector2(473, 575)
+
+[editable path="Steve"]

@@ -1,37 +1,37 @@
 [gd_scene format=3 uid="uid://couffylpjkfwp"]
 
 [ext_resource type="PackedScene" uid="uid://bs4wjh4g2wxnf" path="res://scenes/player/steve.tscn" id="1_ikrkf"]
-[ext_resource type="PackedScene" uid="uid://dhkkv4u73likl" path="res://scenes/props/fondo_invernadero.tscn" id="1_rffpa"]
 [ext_resource type="PackedScene" uid="uid://dxbq7pncklnoo" path="res://scenes/ui/hud.tscn" id="2_71ufu"]
 [ext_resource type="PackedScene" uid="uid://b44n2ouuaimgu" path="res://scenes/boss/jefe_planta.tscn" id="3_71ufu"]
 [ext_resource type="Script" uid="uid://c4q4bpdwpo4ei" path="res://scripts/hud_jefe.gd" id="3_pidvd"]
 [ext_resource type="Script" uid="uid://bblh0xhpdxu4c" path="res://scripts/control_pinchos_aleatorios.gd" id="6_dkjeq"]
 [ext_resource type="Script" uid="uid://d15ile5ww0a2c" path="res://scripts/control_pinchos.gd" id="6_vutt5"]
-[ext_resource type="PackedScene" uid="uid://b5vt0rcocx6g3" path="res://scenes/boss/plataforma_temporal.tscn" id="7_dkjeq"]
 [ext_resource type="Script" uid="uid://viquf2saa5ht" path="res://scripts/control_pinchos_permanentes.gd" id="7_pidvd"]
+[ext_resource type="PackedScene" path="res://scenes/props/fondo_invernadero_oscuro.tscn" id="8_pidvd"]
+[ext_resource type="PackedScene" uid="uid://b5vt0rcocx6g3" path="res://scenes/boss/plataforma_temporal.tscn" id="9_rffpa"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_op1xx"]
-size = Vector2(1448, 67)
+size = Vector2(2125, 67)
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_kmatr"]
 bg_color = Color(0.9, 0.24299997, 0.24299997, 1)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_kmatr"]
-size = Vector2(35, 646)
+size = Vector2(99.5, 900)
 
 [node name="Invernadero" type="Node2D" unique_id=901466039]
 
-[node name="FondoTemporal" type="ColorRect" parent="." unique_id=1084933701]
-z_index = -11
-offset_left = -5.0
-offset_top = -7.0
-offset_right = 1459.0
-offset_bottom = 659.0
-color = Color(0.25065672, 0.3163744, 0.38215223, 1)
+[node name="FondoInvernadero" parent="." unique_id=1586798096 instance=ExtResource("8_pidvd")]
+position = Vector2(14, -7)
 
-[node name="FondoInvernadero1464" parent="." unique_id=1291646712 instance=ExtResource("1_rffpa")]
-z_index = -10
-position = Vector2(1, 0)
+[node name="FondoTemporal" type="ColorRect" parent="." unique_id=1084933701]
+visible = false
+z_index = -11
+offset_left = 12.0
+offset_top = -378.0
+offset_right = 2217.0
+offset_bottom = 652.0
+color = Color(0.25065672, 0.3163744, 0.38215223, 1)
 
 [node name="Suelo" type="StaticBody2D" parent="." unique_id=1815186442]
 
@@ -44,7 +44,7 @@ offset_bottom = 633.0
 color = Color(0.3764706, 0.41960785, 0.4627451, 1)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Suelo" unique_id=1159307698]
-position = Vector2(714, 619)
+position = Vector2(1052.5, 619)
 shape = SubResource("RectangleShape2D_op1xx")
 debug_color = Color(0, 0.6, 0.69803923, 0)
 
@@ -52,9 +52,11 @@ debug_color = Color(0, 0.6, 0.69803923, 0)
 position = Vector2(91, 565)
 
 [node name="Camera2D" parent="Steve" index="3" unique_id=1693207895]
-limit_left = -3
-limit_right = 1453
-limit_bottom = 652
+zoom = Vector2(0.8, 0.7)
+limit_left = 8
+limit_top = -467
+limit_right = 2124
+limit_bottom = 637
 
 [node name="HUD" parent="." unique_id=265695125 instance=ExtResource("2_71ufu")]
 
@@ -88,77 +90,84 @@ value = 200.0
 show_percentage = false
 
 [node name="JefePlanta" parent="." unique_id=1188613141 instance=ExtResource("3_71ufu")]
-position = Vector2(996, 563)
+position = Vector2(1296, 606)
+vida_maxima = 200
 
 [node name="ControlPinchos" type="Node2D" parent="." unique_id=1885701288 node_paths=PackedStringArray("jefe")]
+scale = Vector2(1.5, 1.5)
 script = ExtResource("6_vutt5")
 jefe = NodePath("../JefePlanta")
 
 [node name="TimerAtaques" type="Timer" parent="ControlPinchos" unique_id=1103027472]
 
 [node name="PinchosAleatoriso" type="Node2D" parent="." unique_id=486391857]
+scale = Vector2(1.5, 1.5)
 
-[node name="ControlPinchosAleatorios2" type="Node2D" parent="PinchosAleatoriso" unique_id=1566690672 node_paths=PackedStringArray("jefe")]
+[node name="ControlPinchosAleatorios2" type="Node2D" parent="PinchosAleatoriso" unique_id=1566690672]
 script = ExtResource("6_dkjeq")
-jefe = NodePath("../../JefePlanta")
 
 [node name="TimerAleatorio" type="Timer" parent="PinchosAleatoriso/ControlPinchosAleatorios2" unique_id=495706388]
 wait_time = 4.0
 one_shot = true
 
-[node name="ControlPinchosAleatorios3" type="Node2D" parent="PinchosAleatoriso" unique_id=599913570 node_paths=PackedStringArray("jefe")]
+[node name="ControlPinchosAleatorios6" type="Node2D" parent="PinchosAleatoriso" unique_id=518136596]
 script = ExtResource("6_dkjeq")
-jefe = NodePath("../../JefePlanta")
+
+[node name="TimerAleatorio" type="Timer" parent="PinchosAleatoriso/ControlPinchosAleatorios6" unique_id=1866851588]
+wait_time = 4.0
+one_shot = true
+
+[node name="ControlPinchosAleatorios3" type="Node2D" parent="PinchosAleatoriso" unique_id=599913570]
+script = ExtResource("6_dkjeq")
 
 [node name="TimerAleatorio" type="Timer" parent="PinchosAleatoriso/ControlPinchosAleatorios3" unique_id=1038866505]
 wait_time = 4.0
 one_shot = true
 
-[node name="ControlPinchosAleatorios4" type="Node2D" parent="PinchosAleatoriso" unique_id=394941868 node_paths=PackedStringArray("jefe")]
+[node name="ControlPinchosAleatorios4" type="Node2D" parent="PinchosAleatoriso" unique_id=394941868]
 script = ExtResource("6_dkjeq")
-jefe = NodePath("../../JefePlanta")
 
 [node name="TimerAleatorio" type="Timer" parent="PinchosAleatoriso/ControlPinchosAleatorios4" unique_id=76759350]
 wait_time = 4.0
 one_shot = true
 
-[node name="ControlPinchosAleatorios5" type="Node2D" parent="PinchosAleatoriso" unique_id=1556556023 node_paths=PackedStringArray("jefe")]
+[node name="ControlPinchosAleatorios5" type="Node2D" parent="PinchosAleatoriso" unique_id=1556556023]
 script = ExtResource("6_dkjeq")
-jefe = NodePath("../../JefePlanta")
 
 [node name="TimerAleatorio" type="Timer" parent="PinchosAleatoriso/ControlPinchosAleatorios5" unique_id=35481286]
 wait_time = 4.0
 one_shot = true
 
-[node name="PlataformaTemporal" parent="." unique_id=1748668339 node_paths=PackedStringArray("jefe") instance=ExtResource("7_dkjeq")]
-position = Vector2(288, 474)
-jefe = NodePath("../JefePlanta")
-
-[node name="PlataformaTemporal2" parent="." unique_id=939206833 node_paths=PackedStringArray("jefe") instance=ExtResource("7_dkjeq")]
-position = Vector2(475, 478)
-jefe = NodePath("../JefePlanta")
-
-[node name="PlataformaTemporal3" parent="." unique_id=680056963 node_paths=PackedStringArray("jefe") instance=ExtResource("7_dkjeq")]
-position = Vector2(655, 476)
+[node name="ControlPinchosPermanentes" type="Node2D" parent="." unique_id=966751319 node_paths=PackedStringArray("jefe")]
+rotation = 0.0004783503
+script = ExtResource("7_pidvd")
 jefe = NodePath("../JefePlanta")
 
 [node name="StaticBody2D2" type="StaticBody2D" parent="." unique_id=1770278595]
-position = Vector2(1469, 306)
+position = Vector2(1994, 303)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D2" unique_id=600735044]
-position = Vector2(5, 23)
+position = Vector2(154.25, -98)
 shape = SubResource("RectangleShape2D_kmatr")
 
 [node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=2073522055]
 position = Vector2(-21, 300)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=1992225443]
-position = Vector2(4, 19)
+position = Vector2(-26, -114)
 shape = SubResource("RectangleShape2D_kmatr")
 
-[node name="ControlPinchosPermanentes" type="Node2D" parent="." unique_id=966751319 node_paths=PackedStringArray("jefe")]
-rotation = 0.0004783503
-script = ExtResource("7_pidvd")
-jefe = NodePath("../JefePlanta")
+[node name="plataformas" type="Node2D" parent="." unique_id=1130287712]
+position = Vector2(871, 382)
+scale = Vector2(1.5, 1.5)
+
+[node name="PlataformaTemporal2" parent="plataformas" unique_id=1748668339 instance=ExtResource("9_rffpa")]
+position = Vector2(-213.33333, 28.666668)
+
+[node name="PlataformaTemporal" parent="plataformas" unique_id=2078031122 instance=ExtResource("9_rffpa")]
+position = Vector2(-396, 27.333332)
+
+[node name="PlataformaTemporal3" parent="plataformas" unique_id=543793076 instance=ExtResource("9_rffpa")]
+position = Vector2(-18, 30)
 
 [editable path="Steve"]
