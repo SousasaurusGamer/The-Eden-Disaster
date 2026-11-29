@@ -1,63 +1,86 @@
-[gd_scene format=3]
+[gd_scene format=3 uid="uid://bk4yo6shv8440"]
 
-[node name="GridControles" type="GridContainer"]
-columns = 2
+[node name="GridControles" type="GridContainer" unique_id=2130884556]
 theme_override_constants/h_separation = 55
 theme_override_constants/v_separation = 14
+columns = 2
 
-[node name="Move" type="Label" parent="."]
+[node name="Move" type="Label" parent="." unique_id=851573735]
 custom_minimum_size = Vector2(160, 0)
+layout_mode = 2
 theme_override_font_sizes/font_size = 18
 text = "Move"
 
-[node name="TeclaMove" type="Label" parent="."]
+[node name="TeclaMove" type="Label" parent="." unique_id=1378953986]
+layout_mode = 2
 theme_override_font_sizes/font_size = 18
 text = "A / D"
 
-[node name="Jump" type="Label" parent="."]
+[node name="Jump" type="Label" parent="." unique_id=1673189551]
+layout_mode = 2
 theme_override_font_sizes/font_size = 18
 text = "Jump"
 
-[node name="TeclaJump" type="Label" parent="."]
+[node name="TeclaJump" type="Label" parent="." unique_id=1543739383]
+layout_mode = 2
 theme_override_font_sizes/font_size = 18
 text = "Space"
 
-[node name="Aim" type="Label" parent="."]
+[node name="Aim" type="Label" parent="." unique_id=1259738675]
+layout_mode = 2
 theme_override_font_sizes/font_size = 18
 text = "Aim"
 
-[node name="TeclaAim" type="Label" parent="."]
+[node name="TeclaAim" type="Label" parent="." unique_id=970115104]
+layout_mode = 2
 theme_override_font_sizes/font_size = 18
 text = "Mouse"
 
-[node name="Shoot" type="Label" parent="."]
+[node name="Shoot" type="Label" parent="." unique_id=707648632]
+layout_mode = 2
 theme_override_font_sizes/font_size = 18
 text = "Shoot / Charge"
 
-[node name="TeclaShoot" type="Label" parent="."]
+[node name="TeclaShoot" type="Label" parent="." unique_id=652697058]
+layout_mode = 2
 theme_override_font_sizes/font_size = 18
 text = "Left Click / Hold"
 
-[node name="Melee" type="Label" parent="."]
+[node name="Melee" type="Label" parent="." unique_id=2047161286]
+layout_mode = 2
 theme_override_font_sizes/font_size = 18
 text = "Melee"
 
-[node name="TeclaMelee" type="Label" parent="."]
+[node name="TeclaMelee" type="Label" parent="." unique_id=133853821]
+layout_mode = 2
 theme_override_font_sizes/font_size = 18
 text = "J"
 
-[node name="Roll" type="Label" parent="."]
+[node name="Roll" type="Label" parent="." unique_id=2083681336]
+layout_mode = 2
 theme_override_font_sizes/font_size = 18
 text = "Roll"
 
-[node name="TeclaRoll" type="Label" parent="."]
+[node name="TeclaRoll" type="Label" parent="." unique_id=1077362705]
+layout_mode = 2
 theme_override_font_sizes/font_size = 18
 text = "Q"
 
-[node name="Interact" type="Label" parent="."]
+[node name="Interact" type="Label" parent="." unique_id=1987091093]
+layout_mode = 2
 theme_override_font_sizes/font_size = 18
 text = "Interact"
 
-[node name="TeclaInteract" type="Label" parent="."]
+[node name="TeclaInteract" type="Label" parent="." unique_id=228251597]
+layout_mode = 2
 theme_override_font_sizes/font_size = 18
 text = "E"
+
+[node name="Diario" type="Label" parent="." unique_id=10829939]
+layout_mode = 2
+text = "Diario	"
+
+[node name="Label" type="Label" parent="." unique_id=439686260]
+layout_mode = 2
+text = "TAB
+"

@@ -1,16 +1,113 @@
 [gd_scene format=3 uid="uid://dry5yli5mborl"]
 
 [ext_resource type="Script" uid="uid://byav6mcdyw16b" path="res://scripts/proyectil_venenoso.gd" id="1_7yap0"]
-[ext_resource type="PackedScene" uid="uid://3hdiwntp1d1a" path="res://scenes/props/veneno_mutante.tscn" id="2_sqp6w"]
+[ext_resource type="Texture2D" uid="uid://cn0g4d6kuegci" path="res://assets/enemies/jefe planta/baba_morada_12frames_horizontal.png" id="2_sqp6w"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ap86d"]
+atlas = ExtResource("2_sqp6w")
+region = Rect2(0, 0, 342, 260)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_k1uut"]
+atlas = ExtResource("2_sqp6w")
+region = Rect2(342, 0, 342, 260)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dkebo"]
+atlas = ExtResource("2_sqp6w")
+region = Rect2(684, 0, 342, 260)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1s1ec"]
+atlas = ExtResource("2_sqp6w")
+region = Rect2(1026, 0, 342, 260)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_we5nl"]
+atlas = ExtResource("2_sqp6w")
+region = Rect2(1368, 0, 342, 260)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7g6rq"]
+atlas = ExtResource("2_sqp6w")
+region = Rect2(1710, 0, 342, 260)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_16eg3"]
+atlas = ExtResource("2_sqp6w")
+region = Rect2(2052, 0, 342, 260)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_scetq"]
+atlas = ExtResource("2_sqp6w")
+region = Rect2(2394, 0, 342, 260)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8qgr8"]
+atlas = ExtResource("2_sqp6w")
+region = Rect2(2736, 0, 342, 260)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gad0n"]
+atlas = ExtResource("2_sqp6w")
+region = Rect2(3078, 0, 342, 260)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ieyhr"]
+atlas = ExtResource("2_sqp6w")
+region = Rect2(3420, 0, 342, 260)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ngv8c"]
+atlas = ExtResource("2_sqp6w")
+region = Rect2(3762, 0, 342, 260)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_op1xx"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ap86d")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_k1uut")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dkebo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1s1ec")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_we5nl")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7g6rq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_16eg3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_scetq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8qgr8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gad0n")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ieyhr")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ngv8c")
+}],
+"loop": 1,
+"name": &"volar",
+"speed": 12.0
+}]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_kmatr"]
 radius = 15.0
 
 [node name="ProyectilVenenoso" type="Area2D" unique_id=1731804709]
+scale = Vector2(1.5, 1.5)
 script = ExtResource("1_7yap0")
 
-[node name="VenenoMutanteVisual" parent="." unique_id=1641069126 instance=ExtResource("2_sqp6w")]
-position = Vector2(0, 1)
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1520829254]
+position = Vector2(-2.3749995, -1.3750024)
+scale = Vector2(0.1381579, 0.17403844)
+sprite_frames = SubResource("SpriteFrames_op1xx")
+animation = &"volar"
+frame_progress = 0.38176483
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1649989969]
 shape = SubResource("CircleShape2D_kmatr")

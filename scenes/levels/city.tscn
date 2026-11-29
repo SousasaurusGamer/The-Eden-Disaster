@@ -5,7 +5,8 @@
 [ext_resource type="Script" uid="uid://fhsnhe1y21om" path="res://scripts/scene_door.gd" id="3_3lt63"]
 [ext_resource type="PackedScene" uid="uid://bhjhv3042iaxg" path="res://scenes/enemies/plant_enemy.tscn" id="3_wyqnf"]
 [ext_resource type="PackedScene" uid="uid://6y3s3ddlm6sa" path="res://scenes/enemies/spore_shooter.tscn" id="5_pksu5"]
-[ext_resource type="PackedScene" uid="uid://buydtrgbk2doq" path="res://scenes/props/escombro_salto.tscn" id="7_dx8ow"]
+[ext_resource type="PackedScene" uid="uid://cedy8ndflg20y" path="res://scenes/props/escombros_hormigon.tscn" id="6_0hjwn"]
+[ext_resource type="PackedScene" uid="uid://dfernaf54tomh" path="res://scenes/props/escombros_ciudad.tscn" id="7_wyqnf"]
 [ext_resource type="PackedScene" uid="uid://cigku6wmymj6e" path="res://scenes/ui/cartel_eden.tscn" id="10_pksu5"]
 [ext_resource type="PackedScene" path="res://scenes/props/fondo_ciudad.tscn" id="11_rbmub"]
 
@@ -21,26 +22,26 @@ fill_from = Vector2(0.5, 0)
 fill_to = Vector2(0.5, 1)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_op1xx"]
-size = Vector2(2302, 70)
+size = Vector2(4759, 154)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_i88o1"]
-size = Vector2(60, 80)
+size = Vector2(90.666626, 129.33333)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_nqxve"]
-size = Vector2(41, 658.5)
+size = Vector2(159.5, 1174)
 
 [node name="City" type="Node2D" unique_id=901466039]
 
 [node name="FondoCiudadPostapocaliptica2304" parent="." unique_id=590784455 instance=ExtResource("11_rbmub")]
 z_index = -35
-position = Vector2(2, 14)
+position = Vector2(-7.6293945e-06, -594)
+scale = Vector2(2.075, 2.075)
 
-[node name="NieblaLejana" type="TextureRect" parent="." unique_id=772296074]
-z_index = -9
-offset_left = -9.0
-offset_top = 1.0
-offset_right = 2304.0
-offset_bottom = 460.0
+[node name="NieblaLejana" type="TextureRect" parent="FondoCiudadPostapocaliptica2304" unique_id=772296074]
+offset_left = -13.012085
+offset_top = 3.0517578e-05
+offset_right = 2299.9878
+offset_bottom = 459.00003
 mouse_filter = 2
 texture = SubResource("GradientTexture2D_op1xx")
 metadata/_edit_use_anchors_ = true
@@ -57,7 +58,7 @@ offset_bottom = 480.0
 color = Color(0.3764706, 0.41960785, 0.4627451, 1)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Suelo" unique_id=1159307698]
-position = Vector2(1015, 453)
+position = Vector2(2243.5, 495)
 shape = SubResource("RectangleShape2D_op1xx")
 debug_color = Color(0, 0.6, 0.69803923, 0)
 
@@ -71,77 +72,111 @@ metadata/_edit_use_anchors_ = true
 metadata/_edit_use_anchors_ = true
 
 [node name="Camera2D" parent="Steve" index="3" unique_id=1693207895]
-limit_right = 2300
+zoom = Vector2(0.6, 0.6)
+limit_top = -567
+limit_right = 4786
 limit_bottom = 649
 
-[node name="ColorRect" parent="Steve/WeaponPivot" parent_id_path=PackedInt32Array(1515212709, 25195597) index="0" unique_id=374874563]
+[node name="ColorRect" parent="Steve/WeaponPivot" parent_id_path=PackedInt32Array(1515212709, 25195597) index="1" unique_id=374874563]
 metadata/_edit_use_anchors_ = true
 
 [node name="HUD" parent="." unique_id=265695125 instance=ExtResource("1_3lt63")]
 
 [node name="EntradaRefugio" type="Area2D" parent="." unique_id=959917742]
-z_index = -36
-position = Vector2(2243, 576)
+z_index = -35
+position = Vector2(4662, 560)
+scale = Vector2(1.5, 1.5)
 script = ExtResource("3_3lt63")
 destination_scene = "uid://c0cwv64jhygkr"
 
 [node name="ColorRect" type="ColorRect" parent="EntradaRefugio" unique_id=1797088521]
-offset_left = -20.0
-offset_top = -70.0
-offset_right = 20.0
+visible = false
+offset_left = 191.33334
+offset_top = 18.0
+offset_right = 231.33334
+offset_bottom = 88.0
 color = Color(0.0028182059, 0.23702261, 0.00089795137, 1)
 metadata/_edit_use_anchors_ = true
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="EntradaRefugio" unique_id=1505481626]
-position = Vector2(0, -40)
+position = Vector2(-9.333334, -53.999992)
 shape = SubResource("RectangleShape2D_i88o1")
 
+[node name="Aviso" type="Label" parent="EntradaRefugio" unique_id=1859831869]
+z_index = 1
+offset_left = -78.666664
+offset_top = -119.333336
+offset_right = 61.333336
+offset_bottom = -96.333336
+text = "PRESS E TO ENTER"
+
 [node name="Escombros" type="Node2D" parent="." unique_id=887269407]
-
-[node name="EscombroSalto" parent="Escombros" unique_id=1359279060 instance=ExtResource("7_dx8ow")]
-position = Vector2(1520, 598)
-
-[node name="EscombroSalto2" parent="Escombros" unique_id=106716191 instance=ExtResource("7_dx8ow")]
-position = Vector2(733, 595)
-
-[node name="enemigos" type="Node2D" parent="." unique_id=923571011]
-
-[node name="SporeShooter" parent="enemigos" unique_id=428102256 instance=ExtResource("5_pksu5")]
-position = Vector2(1458, 215)
-
-[node name="SporeShooter2" parent="enemigos" unique_id=1053611135 instance=ExtResource("5_pksu5")]
-position = Vector2(953, 258)
-
-[node name="SporeShooter3" parent="enemigos" unique_id=453722410 instance=ExtResource("5_pksu5")]
-position = Vector2(560, 295)
-
-[node name="PlantEnemy" parent="enemigos" unique_id=530101187 instance=ExtResource("3_wyqnf")]
-position = Vector2(900, 584)
-
-[node name="PlantEnemy2" parent="enemigos" unique_id=1715398859 instance=ExtResource("3_wyqnf")]
-position = Vector2(1381, 578)
-
-[node name="PlantEnemy3" parent="enemigos" unique_id=967748294 instance=ExtResource("3_wyqnf")]
-position = Vector2(542, 598)
-
-[node name="PlantEnemy4" parent="enemigos" unique_id=146919103 instance=ExtResource("3_wyqnf")]
-position = Vector2(371, 588)
 
 [node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1018631420]
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=32298147]
-position = Vector2(-23, 318.75)
+position = Vector2(-112, 0)
 shape = SubResource("RectangleShape2D_nqxve")
 
 [node name="StaticBody2D2" type="StaticBody2D" parent="." unique_id=1338414597]
+position = Vector2(352, 546)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D2" unique_id=920103346]
-position = Vector2(2325, 338)
+position = Vector2(4510, -539)
 shape = SubResource("RectangleShape2D_nqxve")
 
 [node name="CartelEden" parent="." unique_id=521385092 instance=ExtResource("10_pksu5")]
 z_index = -2
-position = Vector2(1568, 600.00006)
-rotation = 0.31241393
+position = Vector2(3902, 485.00003)
+rotation = 0.19198622
+scale = Vector2(1.8, 1.8)
+
+[node name="EscombrosHormigonRealista" parent="." unique_id=2043593179 instance=ExtResource("6_0hjwn")]
+z_index = -1
+position = Vector2(1066, 604)
+scale = Vector2(1.5, 1.5)
+
+[node name="EscombrosCiudad" parent="." unique_id=1554020712 instance=ExtResource("7_wyqnf")]
+z_index = -1
+position = Vector2(3494, 624)
+scale = Vector2(1.5, 1.5)
+
+[node name="EscombrosHormigonRealista2" parent="." unique_id=714630809 instance=ExtResource("6_0hjwn")]
+z_index = -1
+position = Vector2(2256, 644)
+scale = Vector2(1.5, 1.5)
+
+[node name="enemigos" type="Node2D" parent="." unique_id=729669076]
+scale = Vector2(1.5, 1.5)
+
+[node name="SporeShooter4" parent="enemigos" unique_id=1111440388 instance=ExtResource("5_pksu5")]
+position = Vector2(2292.6667, -17.333344)
+
+[node name="SporeShooter3" parent="enemigos" unique_id=821515555 instance=ExtResource("5_pksu5")]
+position = Vector2(1767.3334, 106.666664)
+
+[node name="SporeShooter2" parent="enemigos" unique_id=103427737 instance=ExtResource("5_pksu5")]
+position = Vector2(581.3333, 56.666664)
+
+[node name="SporeShooter" parent="enemigos" unique_id=428102256 instance=ExtResource("5_pksu5")]
+position = Vector2(1366.6666, 74)
+
+[node name="PlantEnemy6" parent="enemigos" unique_id=1167385387 instance=ExtResource("3_wyqnf")]
+position = Vector2(2806.6665, 394)
+
+[node name="PlantEnemy5" parent="enemigos" unique_id=1342477935 instance=ExtResource("3_wyqnf")]
+position = Vector2(2070.6665, 402.66666)
+
+[node name="PlantEnemy4" parent="enemigos" unique_id=107788124 instance=ExtResource("3_wyqnf")]
+position = Vector2(1868.6666, 403.3333)
+
+[node name="PlantEnemy3" parent="enemigos" unique_id=1279047319 instance=ExtResource("3_wyqnf")]
+position = Vector2(1248.6666, 394)
+
+[node name="PlantEnemy2" parent="enemigos" unique_id=962046772 instance=ExtResource("3_wyqnf")]
+position = Vector2(1026.6666, 413.3333)
+
+[node name="PlantEnemy" parent="enemigos" unique_id=530101187 instance=ExtResource("3_wyqnf")]
+position = Vector2(444, 399.3333)
 
 [editable path="Steve"]

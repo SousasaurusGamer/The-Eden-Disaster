@@ -1,0 +1,474 @@
+[gd_scene format=3]
+
+[node name="CapsulaEdenDestrozada" type="Node2D"]
+
+[node name="Sombra" type="Node2D" parent="."]
+
+[node name="Sombra" type="Polygon2D" parent="Sombra"]
+color = Color(0.078431, 0.160784, 0.196078, 1)
+polygon = PackedVector2Array(-99, 1, -76, -7, 77, -7, 105, 1, 80, 7, -89, 7)
+
+[node name="Derrame" type="Node2D" parent="."]
+
+[node name="CharcoVerdeOscuro" type="Polygon2D" parent="Derrame"]
+color = Color(0.141176, 0.368627, 0.325490, 1)
+polygon = PackedVector2Array(-48, -19, -27, -24, -2, -18, 20, -24, 51, -17, 79, -9, 49, -2, -65, -3)
+
+[node name="CharcoVerdeBrillo" type="Polygon2D" parent="Derrame"]
+color = Color(0.176471, 0.670588, 0.470588, 1)
+polygon = PackedVector2Array(-32, -18, -1, -15, 19, -20, 45, -12, 62, -9, 36, -8, -35, -10)
+
+[node name="BordeLiquido" type="Line2D" parent="Derrame"]
+points = PackedVector2Array(-48, -11, -20, -14, 6, -11, 24, -16, 52, -10)
+width = 2
+default_color = Color(0.380392, 0.858824, 0.603922, 1)
+joint_mode = 2
+begin_cap_mode = 2
+end_cap_mode = 2
+
+[node name="BurbujaCharco0" type="Polygon2D" parent="Derrame"]
+color = Color(0.698039, 0.941176, 0.678431, 1)
+polygon = PackedVector2Array(-27.6, -11, -27.71, -10.46, -28.01, -10.01, -28.46, -9.71, -29, -9.6, -29.54, -9.71, -29.99, -10.01, -30.29, -10.46, -30.4, -11, -30.29, -11.54, -29.99, -11.99, -29.54, -12.29, -29, -12.4, -28.46, -12.29, -28.01, -11.99, -27.71, -11.54)
+
+[node name="BurbujaCharco1" type="Polygon2D" parent="Derrame"]
+color = Color(0.698039, 0.941176, 0.678431, 1)
+polygon = PackedVector2Array(5.4, -10, 5.29, -9.46, 4.99, -9.01, 4.54, -8.71, 4, -8.6, 3.46, -8.71, 3.01, -9.01, 2.71, -9.46, 2.6, -10, 2.71, -10.54, 3.01, -10.99, 3.46, -11.29, 4, -11.4, 4.54, -11.29, 4.99, -10.99, 5.29, -10.54)
+
+[node name="BurbujaCharco2" type="Polygon2D" parent="Derrame"]
+color = Color(0.698039, 0.941176, 0.678431, 1)
+polygon = PackedVector2Array(22.4, -12, 22.29, -11.46, 21.99, -11.01, 21.54, -10.71, 21, -10.6, 20.46, -10.71, 20.01, -11.01, 19.71, -11.46, 19.6, -12, 19.71, -12.54, 20.01, -12.99, 20.46, -13.29, 21, -13.4, 21.54, -13.29, 21.99, -12.99, 22.29, -12.54)
+
+[node name="BurbujaCharco3" type="Polygon2D" parent="Derrame"]
+color = Color(0.698039, 0.941176, 0.678431, 1)
+polygon = PackedVector2Array(48.4, -9, 48.29, -8.46, 47.99, -8.01, 47.54, -7.71, 47, -7.6, 46.46, -7.71, 46.01, -8.01, 45.71, -8.46, 45.6, -9, 45.71, -9.54, 46.01, -9.99, 46.46, -10.29, 47, -10.4, 47.54, -10.29, 47.99, -9.99, 48.29, -9.54)
+
+[node name="Estructura" type="Node2D" parent="."]
+
+[node name="CableFondo" type="Line2D" parent="Estructura"]
+points = PackedVector2Array(-60, -159, -75, -150, -72, -115, -83, -103, -89, -80)
+width = 5
+default_color = Color(0.109804, 0.192157, 0.227451, 1)
+joint_mode = 2
+begin_cap_mode = 2
+end_cap_mode = 2
+
+[node name="CableConductor" type="Line2D" parent="Estructura"]
+points = PackedVector2Array(-60, -159, -74, -151, -72, -121)
+width = 1.5
+default_color = Color(0.341176, 0.494118, 0.474510, 1)
+joint_mode = 2
+begin_cap_mode = 2
+end_cap_mode = 2
+
+[node name="TravesanoInclinado" type="Polygon2D" parent="Estructura"]
+color = Color(0.345098, 0.431373, 0.439216, 1)
+polygon = PackedVector2Array(-60, -203, -56, -208, 50, -194, 69, -186, 68, -176, -61, -195)
+
+[node name="BrilloTravesano" type="Line2D" parent="Estructura"]
+points = PackedVector2Array(-56, -203, 50, -190)
+width = 2
+default_color = Color(0.647059, 0.705882, 0.690196, 1)
+joint_mode = 2
+begin_cap_mode = 2
+end_cap_mode = 2
+
+[node name="PosteIzq" type="Polygon2D" parent="Estructura"]
+color = Color(0.239216, 0.345098, 0.376471, 1)
+polygon = PackedVector2Array(-69, -192, -54, -192, -54, -39, -69, -39)
+
+[node name="PosteDerechoTorcido" type="Polygon2D" parent="Estructura"]
+color = Color(0.270588, 0.376471, 0.419608, 1)
+polygon = PackedVector2Array(54, -188, 70, -190, 67, -96, 73, -79, 61, -39, 49, -44, 53, -81)
+
+[node name="FisuraPoste" type="Line2D" parent="Estructura"]
+points = PackedVector2Array(66, -138, 60, -116, 68, -103)
+width = 2
+default_color = Color(0.105882, 0.200000, 0.227451, 1)
+joint_mode = 2
+begin_cap_mode = 2
+end_cap_mode = 2
+
+[node name="MarcoPosterior" type="Polygon2D" parent="Estructura"]
+color = Color(0.180392, 0.341176, 0.333333, 1)
+polygon = PackedVector2Array(-52, -190, 55, -190, 55, -48, -52, -48)
+
+[node name="CavidadAbierta" type="Polygon2D" parent="Estructura"]
+color = Color(0.090196, 0.231373, 0.223529, 1)
+polygon = PackedVector2Array(-45, -176, 46, -176, 46, -49, -45, -49)
+
+[node name="Vidrios" type="Node2D" parent="."]
+
+[node name="CristalPanelIzq" type="Polygon2D" parent="Vidrios"]
+color = Color(0.462745, 0.643137, 0.619608, 1)
+polygon = PackedVector2Array(-51, -188, -31, -186, -26, -157, -34, -138, -22, -127, -31, -104, -16, -88, -26, -70, -48, -71)
+
+[node name="InteriorVidrioIzq" type="Polygon2D" parent="Vidrios"]
+color = Color(0.203922, 0.435294, 0.439216, 1)
+polygon = PackedVector2Array(-43, -182, -33, -181, -28, -159, -37, -139, -27, -127, -37, -105, -24, -87, -35, -74, -43, -74)
+
+[node name="BordeCristalIzq" type="Line2D" parent="Vidrios"]
+points = PackedVector2Array(-50, -187, -48, -72)
+width = 2
+default_color = Color(0.701961, 0.847059, 0.768627, 1)
+joint_mode = 2
+begin_cap_mode = 2
+end_cap_mode = 2
+
+[node name="FragmentoSuperior" type="Polygon2D" parent="Vidrios"]
+color = Color(0.270588, 0.478431, 0.474510, 1)
+polygon = PackedVector2Array(-28, -183, 5, -184, 16, -152, 4, -138, 27, -125, 19, -109, 46, -100, 44, -183)
+
+[node name="CristalParteLuz" type="Polygon2D" parent="Vidrios"]
+color = Color(0.509804, 0.701961, 0.647059, 1)
+polygon = PackedVector2Array(-18, -178, 1, -176, 14, -154, 3, -137, -3, -141)
+
+[node name="CristalBordeDer" type="Polygon2D" parent="Vidrios"]
+color = Color(0.443137, 0.670588, 0.627451, 1)
+polygon = PackedVector2Array(44, -182, 47, -182, 47, -102, 31, -106, 23, -121, 38, -130, 26, -148, 42, -162)
+
+[node name="CristalLuzDer" type="Polygon2D" parent="Vidrios"]
+color = Color(0.701961, 0.843137, 0.737255, 1)
+polygon = PackedVector2Array(42, -172, 42, -114, 34, -127)
+
+[node name="GrietaA" type="Line2D" parent="Vidrios"]
+points = PackedVector2Array(-39, -177, -22, -151, -31, -136, -14, -118, -23, -108)
+width = 1.4
+default_color = Color(0.784314, 0.874510, 0.776471, 1)
+joint_mode = 2
+begin_cap_mode = 2
+end_cap_mode = 2
+
+[node name="GrietaB" type="Line2D" parent="Vidrios"]
+points = PackedVector2Array(36, -178, 16, -156, 35, -139, 15, -121)
+width = 1.4
+default_color = Color(0.725490, 0.854902, 0.764706, 1)
+joint_mode = 2
+begin_cap_mode = 2
+end_cap_mode = 2
+
+[node name="GrietaC" type="Line2D" parent="Vidrios"]
+points = PackedVector2Array(-9, -174, 1, -151, -4, -144, 12, -129)
+width = 1.1
+default_color = Color(0.666667, 0.788235, 0.701961, 1)
+joint_mode = 2
+begin_cap_mode = 2
+end_cap_mode = 2
+
+[node name="RestosPlanta" type="Node2D" parent="."]
+
+[node name="RaizEscapada" type="Line2D" parent="RestosPlanta"]
+points = PackedVector2Array(-4, -62, 12, -87, 32, -94, 51, -85)
+width = 8
+default_color = Color(0.200000, 0.360784, 0.223529, 1)
+joint_mode = 2
+begin_cap_mode = 2
+end_cap_mode = 2
+
+[node name="TroncoPartido" type="Line2D" parent="RestosPlanta"]
+points = PackedVector2Array(-4, -62, 12, -87, 32, -94)
+width = 4
+default_color = Color(0.400000, 0.607843, 0.317647, 1)
+joint_mode = 2
+begin_cap_mode = 2
+end_cap_mode = 2
+
+[node name="HojaEnVidrio" type="Polygon2D" parent="RestosPlanta"]
+color = Color(0.349020, 0.533333, 0.329412, 1)
+polygon = PackedVector2Array(25, -96, 15, -113, 35, -121, 38, -109, 25, -96)
+
+[node name="HojaEnVidrioVein" type="Line2D" parent="RestosPlanta"]
+points = PackedVector2Array(25, -96, 35, -121)
+width = 1.7
+default_color = Color(0.725490, 0.764706, 0.513725, 1)
+joint_mode = 2
+begin_cap_mode = 2
+end_cap_mode = 2
+
+[node name="HojaCaida" type="Polygon2D" parent="RestosPlanta"]
+color = Color(0.286275, 0.474510, 0.325490, 1)
+polygon = PackedVector2Array(-39, -29, -57, -42, -72, -35, -62, -22, -39, -29)
+
+[node name="HojaCaidaVein" type="Line2D" parent="RestosPlanta"]
+points = PackedVector2Array(-39, -29, -72, -35)
+width = 1.7
+default_color = Color(0.611765, 0.709804, 0.498039, 1)
+joint_mode = 2
+begin_cap_mode = 2
+end_cap_mode = 2
+
+[node name="HojaFuga" type="Polygon2D" parent="RestosPlanta"]
+color = Color(0.396078, 0.607843, 0.368627, 1)
+polygon = PackedVector2Array(37, -93, 47, -124, 61, -115, 57, -98, 37, -93)
+
+[node name="HojaFugaVein" type="Line2D" parent="RestosPlanta"]
+points = PackedVector2Array(37, -93, 61, -115)
+width = 1.7
+default_color = Color(0.670588, 0.823529, 0.541176, 1)
+joint_mode = 2
+begin_cap_mode = 2
+end_cap_mode = 2
+
+[node name="RestosBio0" type="Polygon2D" parent="RestosPlanta"]
+color = Color(0.564706, 0.776471, 0.486275, 1)
+polygon = PackedVector2Array(-11.5, -47, -11.69, -46.04, -12.23, -45.23, -13.04, -44.69, -14, -44.5, -14.96, -44.69, -15.77, -45.23, -16.31, -46.04, -16.5, -47, -16.31, -47.96, -15.77, -48.77, -14.96, -49.31, -14, -49.5, -13.04, -49.31, -12.23, -48.77, -11.69, -47.96)
+
+[node name="RestosBio1" type="Polygon2D" parent="RestosPlanta"]
+color = Color(0.564706, 0.776471, 0.486275, 1)
+polygon = PackedVector2Array(3.5, -55, 3.31, -54.04, 2.77, -53.23, 1.96, -52.69, 1, -52.5, 0.04, -52.69, -0.77, -53.23, -1.31, -54.04, -1.5, -55, -1.31, -55.96, -0.77, -56.77, 0.04, -57.31, 1, -57.5, 1.96, -57.31, 2.77, -56.77, 3.31, -55.96)
+
+[node name="RestosBio2" type="Polygon2D" parent="RestosPlanta"]
+color = Color(0.564706, 0.776471, 0.486275, 1)
+polygon = PackedVector2Array(37.5, -58, 37.31, -57.04, 36.77, -56.23, 35.96, -55.69, 35, -55.5, 34.04, -55.69, 33.23, -56.23, 32.69, -57.04, 32.5, -58, 32.69, -58.96, 33.23, -59.77, 34.04, -60.31, 35, -60.5, 35.96, -60.31, 36.77, -59.77, 37.31, -58.96)
+
+[node name="PiezasRotas" type="Node2D" parent="."]
+
+[node name="MarcoDerechoDobladoShadow" type="Polygon2D" parent="PiezasRotas"]
+color = Color(0.082353, 0.168627, 0.207843, 1)
+polygon = PackedVector2Array(56, -83, 71, -83, 71, -40, 56, -40)
+
+[node name="MarcoDerechoDobladoMetal" type="Polygon2D" parent="PiezasRotas"]
+color = Color(0.364706, 0.474510, 0.478431, 1)
+polygon = PackedVector2Array(54, -86, 69, -86, 69, -43, 54, -43)
+
+[node name="MarcoDerechoDobladoLight" type="Polygon2D" parent="PiezasRotas"]
+color = Color(0.568627, 0.662745, 0.682353, 1)
+polygon = PackedVector2Array(56, -85, 67, -85, 67, -83, 56, -83)
+
+[node name="MarcoDerechoDobladoBottom" type="Polygon2D" parent="PiezasRotas"]
+color = Color(0.141176, 0.243137, 0.290196, 1)
+polygon = PackedVector2Array(54, -46, 69, -46, 69, -44, 54, -44)
+
+[node name="CubiertaSuperiorRota" type="Polygon2D" parent="PiezasRotas"]
+color = Color(0.447059, 0.552941, 0.552941, 1)
+polygon = PackedVector2Array(-74, -214, -68, -226, -35, -226, -19, -215, -3, -228, 18, -220, 44, -228, 68, -215, 72, -200, 41, -203, 19, -204, 0, -193, -27, -201, -57, -203)
+
+[node name="AberturaTapa" type="Polygon2D" parent="PiezasRotas"]
+color = Color(0.117647, 0.227451, 0.239216, 1)
+polygon = PackedVector2Array(-28, -215, -2, -206, 18, -210, 38, -212, 24, -201, 0, -194, -18, -205)
+
+[node name="LaminaTapaSuelo" type="Line2D" parent="PiezasRotas"]
+points = PackedVector2Array(70, -71, 86, -60, 91, -46)
+width = 7
+default_color = Color(0.517647, 0.588235, 0.572549, 1)
+joint_mode = 2
+begin_cap_mode = 2
+end_cap_mode = 2
+
+[node name="BaseDestrozada" type="Polygon2D" parent="PiezasRotas"]
+color = Color(0.270588, 0.364706, 0.388235, 1)
+polygon = PackedVector2Array(-76, -44, 76, -44, 76, -10, -76, -10)
+
+[node name="BaseAbollada" type="Polygon2D" parent="PiezasRotas"]
+color = Color(0.517647, 0.607843, 0.600000, 1)
+polygon = PackedVector2Array(-77, -45, -40, -48, 10, -45, 42, -47, 77, -43, 72, -36, -74, -35)
+
+[node name="OrillaInferior" type="Polygon2D" parent="PiezasRotas"]
+color = Color(0.160784, 0.239216, 0.282353, 1)
+polygon = PackedVector2Array(-80, -13, 79, -13, 79, -4, -80, -4)
+
+[node name="PatinIzq" type="Polygon2D" parent="PiezasRotas"]
+color = Color(0.411765, 0.490196, 0.494118, 1)
+polygon = PackedVector2Array(-82, -9, -43, -10, -38, 1, -80, 1)
+
+[node name="PatinDer" type="Polygon2D" parent="PiezasRotas"]
+color = Color(0.392157, 0.478431, 0.494118, 1)
+polygon = PackedVector2Array(42, -10, 80, -13, 90, -2, 45, 2)
+
+[node name="PantallaEstado" type="Polygon2D" parent="PiezasRotas"]
+color = Color(0.094118, 0.227451, 0.258824, 1)
+polygon = PackedVector2Array(-34, -32, 33, -32, 33, -16, -34, -16)
+
+[node name="BarraError" type="Polygon2D" parent="PiezasRotas"]
+color = Color(0.866667, 0.423529, 0.349020, 1)
+polygon = PackedVector2Array(-29, -27, 25, -27, 25, -22, -29, -22)
+
+[node name="Parpadeo" type="Polygon2D" parent="PiezasRotas"]
+color = Color(1.000000, 0.756863, 0.588235, 1)
+polygon = PackedVector2Array(-26, -25, -13, -25, -13, -23, -26, -23)
+
+[node name="TornilloBase0Outer" type="Polygon2D" parent="PiezasRotas"]
+color = Color(0.125490, 0.192157, 0.231373, 1)
+polygon = PackedVector2Array(-62.4, -24, -62.9, -22.47, -64.2, -21.53, -65.8, -21.53, -67.1, -22.47, -67.6, -24, -67.1, -25.53, -65.8, -26.47, -64.2, -26.47, -62.9, -25.53)
+
+[node name="TornilloBase0Head" type="Polygon2D" parent="PiezasRotas"]
+color = Color(0.698039, 0.760784, 0.729412, 1)
+polygon = PackedVector2Array(-63.5, -24.4, -63.84, -23.34, -64.74, -22.69, -65.86, -22.69, -66.76, -23.34, -67.1, -24.4, -66.76, -25.46, -65.86, -26.11, -64.74, -26.11, -63.84, -25.46)
+
+[node name="TornilloBase0Line" type="Line2D" parent="PiezasRotas"]
+points = PackedVector2Array(-66, -24, -64, -24)
+width = 0.8
+default_color = Color(0.207843, 0.325490, 0.400000, 1)
+joint_mode = 2
+begin_cap_mode = 2
+end_cap_mode = 2
+
+[node name="TornilloBase1Outer" type="Polygon2D" parent="PiezasRotas"]
+color = Color(0.125490, 0.192157, 0.231373, 1)
+polygon = PackedVector2Array(67.6, -24, 67.1, -22.47, 65.8, -21.53, 64.2, -21.53, 62.9, -22.47, 62.4, -24, 62.9, -25.53, 64.2, -26.47, 65.8, -26.47, 67.1, -25.53)
+
+[node name="TornilloBase1Head" type="Polygon2D" parent="PiezasRotas"]
+color = Color(0.698039, 0.760784, 0.729412, 1)
+polygon = PackedVector2Array(66.5, -24.4, 66.16, -23.34, 65.26, -22.69, 64.14, -22.69, 63.24, -23.34, 62.9, -24.4, 63.24, -25.46, 64.14, -26.11, 65.26, -26.11, 66.16, -25.46)
+
+[node name="TornilloBase1Line" type="Line2D" parent="PiezasRotas"]
+points = PackedVector2Array(64, -24, 66, -24)
+width = 0.8
+default_color = Color(0.207843, 0.325490, 0.400000, 1)
+joint_mode = 2
+begin_cap_mode = 2
+end_cap_mode = 2
+
+[node name="Esquirlas" type="Node2D" parent="."]
+
+[node name="FragmentoCristal0" type="Polygon2D" parent="Esquirlas"]
+color = Color(0.647059, 0.792157, 0.752941, 1)
+polygon = PackedVector2Array(-50, -53, -41, -61, -35, -51, -45, -48)
+
+[node name="BrilloFragmento0" type="Line2D" parent="Esquirlas"]
+points = PackedVector2Array(-47, -53, -41, -59)
+width = 1.3
+default_color = Color(0.882353, 0.909804, 0.800000, 1)
+joint_mode = 2
+begin_cap_mode = 2
+end_cap_mode = 2
+
+[node name="FragmentoCristal1" type="Polygon2D" parent="Esquirlas"]
+color = Color(0.647059, 0.792157, 0.752941, 1)
+polygon = PackedVector2Array(35, -55, 44, -63, 50, -53, 40, -50)
+
+[node name="BrilloFragmento1" type="Line2D" parent="Esquirlas"]
+points = PackedVector2Array(38, -55, 44, -61)
+width = 1.3
+default_color = Color(0.882353, 0.909804, 0.800000, 1)
+joint_mode = 2
+begin_cap_mode = 2
+end_cap_mode = 2
+
+[node name="FragmentoCristal2" type="Polygon2D" parent="Esquirlas"]
+color = Color(0.647059, 0.792157, 0.752941, 1)
+polygon = PackedVector2Array(-67, -101, -58, -109, -52, -99, -62, -96)
+
+[node name="BrilloFragmento2" type="Line2D" parent="Esquirlas"]
+points = PackedVector2Array(-64, -101, -58, -107)
+width = 1.3
+default_color = Color(0.882353, 0.909804, 0.800000, 1)
+joint_mode = 2
+begin_cap_mode = 2
+end_cap_mode = 2
+
+[node name="FragmentoCristal3" type="Polygon2D" parent="Esquirlas"]
+color = Color(0.647059, 0.792157, 0.752941, 1)
+polygon = PackedVector2Array(55, -127, 64, -135, 70, -125, 60, -122)
+
+[node name="BrilloFragmento3" type="Line2D" parent="Esquirlas"]
+points = PackedVector2Array(58, -127, 64, -133)
+width = 1.3
+default_color = Color(0.882353, 0.909804, 0.800000, 1)
+joint_mode = 2
+begin_cap_mode = 2
+end_cap_mode = 2
+
+[node name="EsquirlaSuelo0" type="Polygon2D" parent="Esquirlas"]
+color = Color(0.537255, 0.717647, 0.701961, 1)
+polygon = PackedVector2Array(-80, -9, -71, -14, -73, -8)
+
+[node name="EsquirlaSuelo1" type="Polygon2D" parent="Esquirlas"]
+color = Color(0.537255, 0.717647, 0.701961, 1)
+polygon = PackedVector2Array(88, -7, 97, -12, 95, -6)
+
+[node name="EsquirlaSuelo2" type="Polygon2D" parent="Esquirlas"]
+color = Color(0.537255, 0.717647, 0.701961, 1)
+polygon = PackedVector2Array(-23, -2, -14, -7, -16, -1)
+
+[node name="EsquirlaSuelo3" type="Polygon2D" parent="Esquirlas"]
+color = Color(0.537255, 0.717647, 0.701961, 1)
+polygon = PackedVector2Array(48, 0, 57, -5, 55, 1)
+
+[node name="EsquirlaSuelo4" type="Polygon2D" parent="Esquirlas"]
+color = Color(0.537255, 0.717647, 0.701961, 1)
+polygon = PackedVector2Array(-95, -1, -86, -6, -88, 0)
+
+[node name="Alertas" type="Node2D" parent="."]
+
+[node name="AlarmaBase" type="Polygon2D" parent="Alertas"]
+color = Color(0.196078, 0.298039, 0.333333, 1)
+polygon = PackedVector2Array(-69, -218, -49, -218, -49, -207, -69, -207)
+
+[node name="LuzRoja" type="Polygon2D" parent="Alertas"]
+color = Color(0.929412, 0.419608, 0.337255, 1)
+polygon = PackedVector2Array(-65, -224, -53, -224, -53, -214, -65, -214)
+
+[node name="BrilloLuzRoja" type="Polygon2D" parent="Alertas"]
+color = Color(1.000000, 0.764706, 0.603922, 1)
+polygon = PackedVector2Array(-61, -222, -56, -222, -56, -217, -61, -217)
+
+[node name="TaponRoto" type="Polygon2D" parent="Alertas"]
+color = Color(0.101961, 0.188235, 0.227451, 1)
+polygon = PackedVector2Array(54, -183, 65, -183, 65, -174, 54, -174)
+
+[node name="CableRoto" type="Line2D" parent="Alertas"]
+points = PackedVector2Array(59, -178, 81, -166, 77, -151, 88, -145)
+width = 4
+default_color = Color(0.149020, 0.227451, 0.262745, 1)
+joint_mode = 2
+begin_cap_mode = 2
+end_cap_mode = 2
+
+[node name="ChispaA" type="Line2D" parent="Alertas"]
+points = PackedVector2Array(87, -146, 94, -150)
+width = 1.6
+default_color = Color(0.949020, 0.760784, 0.407843, 1)
+joint_mode = 2
+begin_cap_mode = 2
+end_cap_mode = 2
+
+[node name="ChispaB" type="Line2D" parent="Alertas"]
+points = PackedVector2Array(87, -146, 95, -141)
+width = 1.6
+default_color = Color(0.949020, 0.760784, 0.407843, 1)
+joint_mode = 2
+begin_cap_mode = 2
+end_cap_mode = 2
+
+[node name="ChispaC" type="Line2D" parent="Alertas"]
+points = PackedVector2Array(87, -146, 87, -136)
+width = 1.6
+default_color = Color(0.949020, 0.760784, 0.407843, 1)
+joint_mode = 2
+begin_cap_mode = 2
+end_cap_mode = 2
+
+[node name="EstadoCritico" type="Label" parent="Alertas"]
+offset_left = -26
+offset_top = -34
+offset_right = 26
+offset_bottom = -21
+text = "FAIL"
+horizontal_alignment = 1
+theme_override_colors/font_color = Color(0.952941, 0.831373, 0.650980, 1)
+theme_override_font_sizes/font_size = 10
+mouse_filter = 2
+
+[node name="BandaPeligro0" type="Polygon2D" parent="Alertas"]
+color = Color(0.843137, 0.713725, 0.419608, 1)
+polygon = PackedVector2Array(-51, -220, -44, -220, -48, -214, -55, -214)
+
+[node name="BandaPeligro1" type="Polygon2D" parent="Alertas"]
+color = Color(0.843137, 0.713725, 0.419608, 1)
+polygon = PackedVector2Array(-40, -220, -33, -220, -37, -214, -44, -214)
+
+[node name="BandaPeligro2" type="Polygon2D" parent="Alertas"]
+color = Color(0.843137, 0.713725, 0.419608, 1)
+polygon = PackedVector2Array(30, -220, 37, -220, 33, -214, 26, -214)
+
+[node name="BandaPeligro3" type="Polygon2D" parent="Alertas"]
+color = Color(0.843137, 0.713725, 0.419608, 1)
+polygon = PackedVector2Array(41, -220, 48, -220, 44, -214, 37, -214)
+
+[node name="ManchaOxidoIzq" type="Polygon2D" parent="Alertas"]
+color = Color(0.478431, 0.341176, 0.301961, 1)
+polygon = PackedVector2Array(-68, -72, -59, -73, -62, -69, -56, -67, -66, -67)
+
+[node name="ManchaOxidoDer" type="Polygon2D" parent="Alertas"]
+color = Color(0.478431, 0.341176, 0.301961, 1)
+polygon = PackedVector2Array(60, -44, 69, -45, 66, -41, 72, -39, 62, -39)

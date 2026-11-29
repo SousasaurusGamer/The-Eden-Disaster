@@ -1,0 +1,1672 @@
+[gd_scene format=3]
+
+[node name="ArbustoEspinosoVisual" type="Node2D"]
+
+[node name="SombraProyectada" type="Polygon2D" parent="."]
+color = Color(0.105882, 0.149020, 0.129412, 1)
+polygon = PackedVector2Array(78.5, -4, 74.9, -1.3, 62.9, 1.2, 40.6, 2.9, 13.8, 3.3, -13.4, 4.2, -42.8, 3.6, -56.6, 0.8, -71.7, -1.4, -73, -4, -71.9, -6.7, -59.7, -9.1, -38.8, -10.9, -12.8, -11.8, 15.7, -12.3, 41.6, -11, 62.5, -9.2, 74, -6.7)
+antialiased = true
+
+[node name="RaizExterior00" type="Line2D" parent="."]
+points = PackedVector2Array(-8, -11, -40, -7, -72, -1)
+width = 7
+default_color = Color(0.149020, 0.200000, 0.156863, 1)
+joint_mode = 2
+begin_cap_mode = 2
+end_cap_mode = 2
+antialiased = true
+
+[node name="RaizExterior01" type="Line2D" parent="."]
+points = PackedVector2Array(-1, -9, -24.5, -7, -48, -2)
+width = 7
+default_color = Color(0.149020, 0.200000, 0.156863, 1)
+joint_mode = 2
+begin_cap_mode = 2
+end_cap_mode = 2
+antialiased = true
+
+[node name="RaizExterior02" type="Line2D" parent="."]
+points = PackedVector2Array(12, -11, 41, -7, 70, -2)
+width = 7
+default_color = Color(0.149020, 0.200000, 0.156863, 1)
+joint_mode = 2
+begin_cap_mode = 2
+end_cap_mode = 2
+antialiased = true
+
+[node name="RaizExterior03" type="Line2D" parent="."]
+points = PackedVector2Array(20, -8, 34, -7, 48, -3)
+width = 7
+default_color = Color(0.149020, 0.200000, 0.156863, 1)
+joint_mode = 2
+begin_cap_mode = 2
+end_cap_mode = 2
+antialiased = true
+
+[node name="FollajePosterior00Borde" type="Polygon2D" parent="."]
+color = Color(0.094118, 0.172549, 0.145098, 1)
+polygon = PackedVector2Array(-50, -27, -51.1, -35.9, -55, -46.3, -62, -52.8, -71.1, -51.7, -81, -49, -81, -49, -78, -42.1, -74.2, -35.6, -65.4, -31.5, -56.6, -28.2, -50, -27)
+antialiased = true
+
+[node name="FollajePosterior00Hoja" type="Polygon2D" parent="."]
+color = Color(0.176471, 0.282353, 0.188235, 1)
+polygon = PackedVector2Array(-52, -28, -53.1, -36.9, -57, -47.3, -64, -53.8, -73.1, -52.7, -83, -50, -83, -50, -80, -43.1, -76.2, -36.6, -67.4, -32.5, -58.6, -29.2, -52, -28)
+antialiased = true
+
+[node name="FollajePosterior00Nervio" type="Line2D" parent="."]
+points = PackedVector2Array(-52, -28, -55.8, -33.1, -62.2, -39.9, -70.1, -45.2, -76.6, -47.9, -83, -50)
+width = 1.3
+default_color = Color(0.396078, 0.501961, 0.290196, 1)
+joint_mode = 2
+begin_cap_mode = 2
+end_cap_mode = 2
+antialiased = true
+
+[node name="FollajePosterior01Borde" type="Polygon2D" parent="."]
+color = Color(0.094118, 0.172549, 0.145098, 1)
+polygon = PackedVector2Array(-56, -33, -52.1, -42.6, -50.3, -54.6, -53.9, -64, -64.1, -66.2, -76, -67, -76, -67, -77.6, -58.3, -78, -49.8, -71.1, -42.4, -63, -36.2, -56, -33)
+antialiased = true
+
+[node name="FollajePosterior01Hoja" type="Polygon2D" parent="."]
+color = Color(0.203922, 0.301961, 0.196078, 1)
+polygon = PackedVector2Array(-58, -34, -54.1, -43.6, -52.3, -55.6, -55.9, -65, -66.1, -67.2, -78, -68, -78, -68, -79.6, -59.3, -80, -50.8, -73.1, -43.4, -65, -37.2, -58, -34)
+antialiased = true
+
+[node name="FollajePosterior01Nervio" type="Line2D" parent="."]
+points = PackedVector2Array(-58, -34, -59.5, -40.4, -62.7, -49.5, -67.9, -57.9, -72.8, -63.3, -78, -68)
+width = 1.3
+default_color = Color(0.396078, 0.501961, 0.290196, 1)
+joint_mode = 2
+begin_cap_mode = 2
+end_cap_mode = 2
+antialiased = true
+
+[node name="FollajePosterior02Borde" type="Polygon2D" parent="."]
+color = Color(0.094118, 0.172549, 0.145098, 1)
+polygon = PackedVector2Array(-43, -38, -39.1, -48.5, -37.5, -61.8, -41.5, -72.7, -52.4, -76.1, -65, -78, -65, -78, -66.6, -68.3, -66.9, -58.7, -59.4, -49.8, -50.5, -42.2, -43, -38)
+antialiased = true
+
+[node name="FollajePosterior02Hoja" type="Polygon2D" parent="."]
+color = Color(0.227451, 0.341176, 0.211765, 1)
+polygon = PackedVector2Array(-45, -39, -41.1, -49.5, -39.5, -62.8, -43.5, -73.7, -54.4, -77.1, -67, -79, -67, -79, -68.6, -69.3, -68.9, -59.7, -61.4, -50.8, -52.5, -43.2, -45, -39)
+antialiased = true
+
+[node name="FollajePosterior02Nervio" type="Line2D" parent="."]
+points = PackedVector2Array(-45, -39, -46.8, -46.3, -50.5, -56.8, -56.2, -66.7, -61.5, -73.2, -67, -79)
+width = 1.3
+default_color = Color(0.396078, 0.501961, 0.290196, 1)
+joint_mode = 2
+begin_cap_mode = 2
+end_cap_mode = 2
+antialiased = true
+
+[node name="FollajePosterior03Borde" type="Polygon2D" parent="."]
+color = Color(0.094118, 0.172549, 0.145098, 1)
+polygon = PackedVector2Array(-23, -48, -17, -57.2, -12.7, -69.6, -14.2, -80.6, -24.1, -85.9, -36, -90, -36, -90, -39.6, -81.1, -41.9, -72.1, -36.5, -62.2, -29.5, -53.4, -23, -48)
+antialiased = true
+
+[node name="FollajePosterior03Hoja" type="Polygon2D" parent="."]
+color = Color(0.200000, 0.313725, 0.215686, 1)
+polygon = PackedVector2Array(-25, -49, -19, -58.2, -14.7, -70.6, -16.2, -81.6, -26.1, -86.9, -38, -91, -38, -91, -41.6, -82.1, -43.9, -73.1, -38.5, -63.2, -31.5, -54.4, -25, -49)
+antialiased = true
+
+[node name="FollajePosterior03Nervio" type="Line2D" parent="."]
+points = PackedVector2Array(-25, -49, -25.2, -56.3, -26.6, -66.9, -30, -77.4, -33.8, -84.5, -38, -91)
+width = 1.3
+default_color = Color(0.396078, 0.501961, 0.290196, 1)
+joint_mode = 2
+begin_cap_mode = 2
+end_cap_mode = 2
+antialiased = true
+
+[node name="FollajePosterior04Borde" type="Polygon2D" parent="."]
+color = Color(0.094118, 0.172549, 0.145098, 1)
+polygon = PackedVector2Array(6, -57, 15.5, -64.6, 24, -75.8, 25.7, -87.2, 16.2, -94.9, 4, -102, 4, -102, -0.4, -94, -6.2, -85.6, -3, -74.5, -0.3, -63.9, 6, -57)
+antialiased = true
+
+[node name="FollajePosterior04Hoja" type="Polygon2D" parent="."]
+color = Color(0.239216, 0.360784, 0.215686, 1)
+polygon = PackedVector2Array(7, -58, 16.5, -65.6, 25, -76.8, 26.7, -88.2, 17.2, -95.9, 5, -103, 5, -103, -2.4, -95, -8.2, -86.6, -5, -75.5, 0.7, -64.9, 7, -58)
+antialiased = true
+
+[node name="FollajePosterior04Nervio" type="Line2D" parent="."]
+points = PackedVector2Array(7, -58, 8.6, -65.3, 10, -76.2, 9.3, -87.4, 7.4, -95.4, 5, -103)
+width = 1.3
+default_color = Color(0.396078, 0.501961, 0.290196, 1)
+joint_mode = 2
+begin_cap_mode = 2
+end_cap_mode = 2
+antialiased = true
+
+[node name="FollajePosterior05Borde" type="Polygon2D" parent="."]
+color = Color(0.094118, 0.172549, 0.145098, 1)
+polygon = PackedVector2Array(28, -48, 38.5, -49.8, 50.5, -55, 58.1, -63.6, 56.5, -74.4, 53, -86, 53, -86, 44.4, -82.4, 36.4, -77.9, 31.8, -67.3, 28.7, -56.2, 28, -48)
+antialiased = true
+
+[node name="FollajePosterior05Hoja" type="Polygon2D" parent="."]
+color = Color(0.203922, 0.290196, 0.196078, 1)
+polygon = PackedVector2Array(29, -49, 39.5, -50.8, 51.5, -56, 59.1, -64.6, 57.5, -75.4, 54, -87, 54, -87, 45.4, -83.4, 37.4, -78.9, 32.8, -68.3, 29.7, -57.2, 29, -49)
+antialiased = true
+
+[node name="FollajePosterior05Nervio" type="Line2D" parent="."]
+points = PackedVector2Array(29, -49, 34.6, -54, 42.2, -62.1, 48.2, -71.7, 51.5, -79.4, 54, -87)
+width = 1.3
+default_color = Color(0.396078, 0.501961, 0.290196, 1)
+joint_mode = 2
+begin_cap_mode = 2
+end_cap_mode = 2
+antialiased = true
+
+[node name="FollajePosterior06Borde" type="Polygon2D" parent="."]
+color = Color(0.094118, 0.172549, 0.145098, 1)
+polygon = PackedVector2Array(47, -37, 56.8, -35.7, 68.9, -37, 77.8, -42.7, 79.2, -52.7, 79, -64, 79, -64, 70.5, -63, 62.4, -61, 55.6, -52.8, 49.9, -44, 47, -37)
+antialiased = true
+
+[node name="FollajePosterior06Hoja" type="Polygon2D" parent="."]
+color = Color(0.239216, 0.349020, 0.200000, 1)
+polygon = PackedVector2Array(48, -38, 57.8, -36.7, 69.9, -38, 78.8, -43.7, 80.2, -53.7, 80, -65, 80, -65, 71.5, -64, 63.4, -62, 56.6, -53.8, 50.9, -45, 48, -38)
+antialiased = true
+
+[node name="FollajePosterior06Nervio" type="Line2D" parent="."]
+points = PackedVector2Array(48, -38, 54.4, -40.8, 63.3, -45.9, 71.1, -52.8, 75.9, -58.9, 80, -65)
+width = 1.3
+default_color = Color(0.396078, 0.501961, 0.290196, 1)
+joint_mode = 2
+begin_cap_mode = 2
+end_cap_mode = 2
+antialiased = true
+
+[node name="FollajePosterior07Borde" type="Polygon2D" parent="."]
+color = Color(0.094118, 0.172549, 0.145098, 1)
+polygon = PackedVector2Array(47, -21, 55.8, -17.6, 67.6, -15.9, 78, -18.8, 83, -27.2, 87, -37, 87, -37, 78.9, -37.6, 70.6, -37.4, 61.2, -31.9, 52.4, -25.9, 47, -21)
+antialiased = true
+
+[node name="FollajePosterior07Hoja" type="Polygon2D" parent="."]
+color = Color(0.250980, 0.364706, 0.215686, 1)
+polygon = PackedVector2Array(48, -22, 56.8, -18.6, 68.6, -16.9, 79, -19.8, 84, -28.2, 88, -38, 88, -38, 79.9, -38.6, 71.6, -38.4, 62.2, -32.9, 53.4, -26.9, 48, -22)
+antialiased = true
+
+[node name="FollajePosterior07Nervio" type="Line2D" parent="."]
+points = PackedVector2Array(48, -22, 55.1, -22.8, 65.4, -24.9, 75.3, -29.1, 82, -33.4, 88, -38)
+width = 1.3
+default_color = Color(0.396078, 0.501961, 0.290196, 1)
+joint_mode = 2
+begin_cap_mode = 2
+end_cap_mode = 2
+antialiased = true
+
+[node name="FollajePosterior08Borde" type="Polygon2D" parent="."]
+color = Color(0.094118, 0.172549, 0.145098, 1)
+polygon = PackedVector2Array(19, -19, 27, -14.8, 38.2, -11.9, 48.5, -13.6, 54.2, -21, 59, -30, 59, -30, 51.3, -31.3, 43.4, -31.9, 33.8, -27.6, 24.8, -23, 19, -19)
+antialiased = true
+
+[node name="FollajePosterior08Hoja" type="Polygon2D" parent="."]
+color = Color(0.176471, 0.282353, 0.188235, 1)
+polygon = PackedVector2Array(20, -20, 28, -15.8, 39.2, -12.9, 49.5, -14.6, 55.2, -22, 60, -31, 60, -31, 52.3, -32.3, 44.4, -32.9, 34.8, -28.6, 25.8, -24, 20, -20)
+antialiased = true
+
+[node name="FollajePosterior08Nervio" type="Line2D" parent="."]
+points = PackedVector2Array(20, -20, 26.9, -19.9, 37, -20.7, 46.9, -23.7, 53.7, -27.2, 60, -31)
+width = 1.3
+default_color = Color(0.396078, 0.501961, 0.290196, 1)
+joint_mode = 2
+begin_cap_mode = 2
+end_cap_mode = 2
+antialiased = true
+
+[node name="FollajePosterior09Borde" type="Polygon2D" parent="."]
+color = Color(0.094118, 0.172549, 0.145098, 1)
+polygon = PackedVector2Array(-18, -27, -25.3, -35.5, -37, -44.4, -50.2, -48.4, -61.2, -44.2, -72, -38, -72, -38, -63.6, -32.1, -54.6, -26.9, -40.7, -25.9, -27.2, -25.8, -18, -27)
+antialiased = true
+
+[node name="FollajePosterior09Hoja" type="Polygon2D" parent="."]
+color = Color(0.203922, 0.301961, 0.196078, 1)
+polygon = PackedVector2Array(-20, -28, -27.3, -36.5, -39, -45.4, -52.2, -49.4, -63.2, -45.2, -74, -39, -74, -39, -65.6, -33.1, -56.6, -27.9, -42.7, -26.9, -29.2, -26.8, -20, -28)
+antialiased = true
+
+[node name="FollajePosterior09Nervio" type="Line2D" parent="."]
+points = PackedVector2Array(-20, -28, -28.3, -31.6, -40.8, -36.1, -54.4, -38.6, -64.4, -39.1, -74, -39)
+width = 1.3
+default_color = Color(0.396078, 0.501961, 0.290196, 1)
+joint_mode = 2
+begin_cap_mode = 2
+end_cap_mode = 2
+antialiased = true
+
+[node name="EspinalTraseroIzquierdoSombra" type="Line2D" parent="."]
+points = PackedVector2Array(-43, -9, -44.6, -10.3, -46.8, -12, -49.5, -14, -52.5, -16.3, -55.6, -18.7, -58.7, -21.3, -61.5, -23.9, -64, -26.6, -65.9, -29.4, -67, -32, -67.4, -34.7, -67.4, -37.6, -66.9, -40.7, -66.1, -43.8, -64.9, -46.9, -63.6, -50, -62, -53.1, -60.4, -55.9, -58.7, -58.6, -57, -61, -55.2, -63.2, -53.3, -65.2, -51.2, -67, -48.9, -68.8, -46.6, -70.4, -44.1, -71.9, -41.6, -73.3, -39.1, -74.6, -36.5, -75.8, -34, -77, -31.3, -78.1, -28.4, -79.1, -25.3, -80, -22.2, -80.8, -19.1, -81.5, -16, -82.1, -13.2, -82.7, -10.7, -83.2, -8.6, -83.6, -7, -84)
+width = 14
+default_color = Color(0.223529, 0.145098, 0.164706, 1)
+joint_mode = 2
+begin_cap_mode = 2
+end_cap_mode = 2
+antialiased = true
+
+[node name="EspinalTraseroIzquierdoCorteza" type="Line2D" parent="."]
+points = PackedVector2Array(-43, -9, -44.6, -10.3, -46.8, -12, -49.5, -14, -52.5, -16.3, -55.6, -18.7, -58.7, -21.3, -61.5, -23.9, -64, -26.6, -65.9, -29.4, -67, -32, -67.4, -34.7, -67.4, -37.6, -66.9, -40.7, -66.1, -43.8, -64.9, -46.9, -63.6, -50, -62, -53.1, -60.4, -55.9, -58.7, -58.6, -57, -61, -55.2, -63.2, -53.3, -65.2, -51.2, -67, -48.9, -68.8, -46.6, -70.4, -44.1, -71.9, -41.6, -73.3, -39.1, -74.6, -36.5, -75.8, -34, -77, -31.3, -78.1, -28.4, -79.1, -25.3, -80, -22.2, -80.8, -19.1, -81.5, -16, -82.1, -13.2, -82.7, -10.7, -83.2, -8.6, -83.6, -7, -84)
+width = 10
+default_color = Color(0.454902, 0.274510, 0.247059, 1)
+joint_mode = 2
+begin_cap_mode = 2
+end_cap_mode = 2
+antialiased = true
+
+[node name="EspinalTraseroIzquierdoReflejo" type="Line2D" parent="."]
+points = PackedVector2Array(-44.8, -10.8, -46.4, -12.1, -48.6, -13.8, -51.3, -15.8, -54.3, -18.1, -57.4, -20.5, -60.5, -23.1, -63.3, -25.7, -65.8, -28.4, -67.7, -31.2, -68.8, -33.8, -69.2, -36.5, -69.2, -39.4, -68.7, -42.5, -67.9, -45.6, -66.7, -48.7, -65.4, -51.8, -63.8, -54.9, -62.2, -57.7, -60.5, -60.4, -58.8, -62.8, -57, -65, -55.1, -67, -53, -68.8, -50.7, -70.6, -48.4, -72.2, -45.9, -73.7, -43.4, -75.1, -40.9, -76.4, -38.3, -77.6, -35.8, -78.8, -33.1, -79.9, -30.2, -80.9, -27.1, -81.8, -24, -82.6, -20.9, -83.3, -17.8, -83.9, -15, -84.5, -12.5, -85, -10.4, -85.4, -8.8, -85.8)
+width = 2
+default_color = Color(0.537255, 0.317647, 0.278431, 1)
+joint_mode = 2
+begin_cap_mode = 2
+end_cap_mode = 2
+antialiased = true
+
+[node name="EspinalTraseroIzquierdoEspina05Borde" type="Polygon2D" parent="."]
+color = Color(0.200000, 0.168627, 0.160784, 1)
+polygon = PackedVector2Array(-52.5, -16.2, -50.3, -25.2, -58.7, -21.2)
+antialiased = true
+
+[node name="EspinalTraseroIzquierdoEspina05Marfil" type="Polygon2D" parent="."]
+color = Color(0.878431, 0.811765, 0.666667, 1)
+polygon = PackedVector2Array(-53.4, -16.9, -51.1, -24.2, -57.8, -20.4)
+antialiased = true
+
+[node name="EspinalTraseroIzquierdoEspina14Borde" type="Polygon2D" parent="."]
+color = Color(0.200000, 0.168627, 0.160784, 1)
+polygon = PackedVector2Array(-67.3, -40, -53.8, -39.9, -64.9, -47.6)
+antialiased = true
+
+[node name="EspinalTraseroIzquierdoEspina14Marfil" type="Polygon2D" parent="."]
+color = Color(0.878431, 0.811765, 0.666667, 1)
+polygon = PackedVector2Array(-66.9, -41.1, -55.7, -40.5, -65.2, -46.5)
+antialiased = true
+
+[node name="EspinalTraseroIzquierdoEspina23Borde" type="Polygon2D" parent="."]
+color = Color(0.200000, 0.168627, 0.160784, 1)
+polygon = PackedVector2Array(-54.3, -64.5, -43.8, -58.1, -48.1, -69.6)
+antialiased = true
+
+[node name="EspinalTraseroIzquierdoEspina23Marfil" type="Polygon2D" parent="."]
+color = Color(0.878431, 0.811765, 0.666667, 1)
+polygon = PackedVector2Array(-53.3, -65.3, -44.9, -59.4, -49, -68.8)
+antialiased = true
+
+[node name="EspinalTraseroIzquierdoEspina32Borde" type="Polygon2D" parent="."]
+color = Color(0.200000, 0.168627, 0.160784, 1)
+polygon = PackedVector2Array(-32.2, -77.9, -24.6, -66.8, -24.6, -80.3)
+antialiased = true
+
+[node name="EspinalTraseroIzquierdoEspina32Marfil" type="Polygon2D" parent="."]
+color = Color(0.878431, 0.811765, 0.666667, 1)
+polygon = PackedVector2Array(-31.1, -78.2, -25.1, -68.6, -25.8, -79.9)
+antialiased = true
+
+[node name="EspinalTraseroDerechoSombra" type="Line2D" parent="."]
+points = PackedVector2Array(39, -10, 40.9, -11.4, 43.5, -13.1, 46.6, -15.2, 50, -17.5, 53.7, -20.1, 57.3, -22.7, 60.7, -25.4, 63.8, -28, 66.3, -30.6, 68, -33, 69.1, -35.3, 69.7, -37.6, 70, -39.9, 69.9, -42.2, 69.6, -44.6, 69, -46.9, 68.2, -49.2, 67.2, -51.5, 66.1, -53.7, 65, -56, 63.7, -58.3, 62.2, -60.7, 60.4, -63.1, 58.5, -65.5, 56.4, -67.9, 54.2, -70.2, 51.9, -72.4, 49.6, -74.4, 47.3, -76.3, 45, -78, 42.6, -79.5, 39.9, -80.8, 37.1, -81.9, 34.2, -83, 31.2, -83.9, 28.4, -84.7, 25.8, -85.4, 23.5, -86, 21.5, -86.5, 20, -87)
+width = 15
+default_color = Color(0.223529, 0.145098, 0.164706, 1)
+joint_mode = 2
+begin_cap_mode = 2
+end_cap_mode = 2
+antialiased = true
+
+[node name="EspinalTraseroDerechoCorteza" type="Line2D" parent="."]
+points = PackedVector2Array(39, -10, 40.9, -11.4, 43.5, -13.1, 46.6, -15.2, 50, -17.5, 53.7, -20.1, 57.3, -22.7, 60.7, -25.4, 63.8, -28, 66.3, -30.6, 68, -33, 69.1, -35.3, 69.7, -37.6, 70, -39.9, 69.9, -42.2, 69.6, -44.6, 69, -46.9, 68.2, -49.2, 67.2, -51.5, 66.1, -53.7, 65, -56, 63.7, -58.3, 62.2, -60.7, 60.4, -63.1, 58.5, -65.5, 56.4, -67.9, 54.2, -70.2, 51.9, -72.4, 49.6, -74.4, 47.3, -76.3, 45, -78, 42.6, -79.5, 39.9, -80.8, 37.1, -81.9, 34.2, -83, 31.2, -83.9, 28.4, -84.7, 25.8, -85.4, 23.5, -86, 21.5, -86.5, 20, -87)
+width = 11
+default_color = Color(0.454902, 0.274510, 0.247059, 1)
+joint_mode = 2
+begin_cap_mode = 2
+end_cap_mode = 2
+antialiased = true
+
+[node name="EspinalTraseroDerechoReflejo" type="Line2D" parent="."]
+points = PackedVector2Array(37.2, -11.8, 39.1, -13.2, 41.7, -14.9, 44.8, -17, 48.2, -19.3, 51.9, -21.9, 55.5, -24.5, 58.9, -27.2, 62, -29.8, 64.5, -32.4, 66.2, -34.8, 67.3, -37.1, 67.9, -39.4, 68.2, -41.7, 68.1, -44, 67.8, -46.4, 67.2, -48.7, 66.4, -51, 65.4, -53.3, 64.3, -55.5, 63.2, -57.8, 61.9, -60.1, 60.4, -62.5, 58.6, -64.9, 56.7, -67.3, 54.6, -69.7, 52.4, -72, 50.1, -74.2, 47.8, -76.2, 45.5, -78.1, 43.2, -79.8, 40.8, -81.3, 38.1, -82.6, 35.3, -83.7, 32.4, -84.8, 29.4, -85.7, 26.6, -86.5, 24, -87.2, 21.7, -87.8, 19.7, -88.3, 18.2, -88.8)
+width = 2.2
+default_color = Color(0.537255, 0.317647, 0.278431, 1)
+joint_mode = 2
+begin_cap_mode = 2
+end_cap_mode = 2
+antialiased = true
+
+[node name="EspinalTraseroDerechoEspina05Borde" type="Polygon2D" parent="."]
+color = Color(0.200000, 0.168627, 0.160784, 1)
+polygon = PackedVector2Array(57, -22.4, 47.6, -28.6, 50.4, -17.7)
+antialiased = true
+
+[node name="EspinalTraseroDerechoEspina05Marfil" type="Polygon2D" parent="."]
+color = Color(0.878431, 0.811765, 0.666667, 1)
+polygon = PackedVector2Array(56, -21.7, 48.5, -27.3, 51.4, -18.4)
+antialiased = true
+
+[node name="EspinalTraseroDerechoEspina14Borde" type="Polygon2D" parent="."]
+color = Color(0.200000, 0.168627, 0.160784, 1)
+polygon = PackedVector2Array(69.6, -46.2, 58.8, -41.2, 70.3, -38.3)
+antialiased = true
+
+[node name="EspinalTraseroDerechoEspina14Marfil" type="Polygon2D" parent="."]
+color = Color(0.878431, 0.811765, 0.666667, 1)
+polygon = PackedVector2Array(69.7, -45, 60.4, -41.4, 70.2, -39.5)
+antialiased = true
+
+[node name="EspinalTraseroDerechoEspina23Borde" type="Polygon2D" parent="."]
+color = Color(0.200000, 0.168627, 0.160784, 1)
+polygon = PackedVector2Array(58, -66.3, 53.1, -57.5, 62.8, -59.9)
+antialiased = true
+
+[node name="EspinalTraseroDerechoEspina23Marfil" type="Polygon2D" parent="."]
+color = Color(0.878431, 0.811765, 0.666667, 1)
+polygon = PackedVector2Array(58.7, -65.3, 54.2, -58.3, 62.1, -60.9)
+antialiased = true
+
+[node name="EspinalTraseroDerechoEspina32Borde" type="Polygon2D" parent="."]
+color = Color(0.200000, 0.168627, 0.160784, 1)
+polygon = PackedVector2Array(36.3, -82.4, 36.6, -73.3, 43.6, -79.1)
+antialiased = true
+
+[node name="EspinalTraseroDerechoEspina32Marfil" type="Polygon2D" parent="."]
+color = Color(0.878431, 0.811765, 0.666667, 1)
+polygon = PackedVector2Array(37.4, -81.9, 37.1, -74.4, 42.5, -79.6)
+antialiased = true
+
+[node name="EspinalSuperiorSombra" type="Line2D" parent="."]
+points = PackedVector2Array(-56, -44, -54.6, -46.1, -52.9, -49, -50.9, -52.5, -48.6, -56.4, -46.1, -60.4, -43.5, -64.6, -40.7, -68.6, -37.8, -72.3, -34.9, -75.5, -32, -78, -29, -80, -25.8, -81.7, -22.4, -83, -19, -84.2, -15.4, -85.1, -11.9, -85.8, -8.3, -86.3, -4.8, -86.6, -1.3, -86.9, 2, -87, 5.3, -87.1, 8.5, -87, 11.7, -86.8, 15, -86.5, 18.1, -85.9, 21.2, -85.2, 24.3, -84.3, 27.3, -83.1, 30.2, -81.7, 33, -80, 35.8, -77.8, 38.6, -75, 41.5, -71.7, 44.3, -68.2, 46.9, -64.6, 49.5, -60.9, 51.8, -57.5, 53.8, -54.4, 55.6, -51.9, 57, -50)
+width = 13
+default_color = Color(0.223529, 0.145098, 0.164706, 1)
+joint_mode = 2
+begin_cap_mode = 2
+end_cap_mode = 2
+antialiased = true
+
+[node name="EspinalSuperiorCorteza" type="Line2D" parent="."]
+points = PackedVector2Array(-56, -44, -54.6, -46.1, -52.9, -49, -50.9, -52.5, -48.6, -56.4, -46.1, -60.4, -43.5, -64.6, -40.7, -68.6, -37.8, -72.3, -34.9, -75.5, -32, -78, -29, -80, -25.8, -81.7, -22.4, -83, -19, -84.2, -15.4, -85.1, -11.9, -85.8, -8.3, -86.3, -4.8, -86.6, -1.3, -86.9, 2, -87, 5.3, -87.1, 8.5, -87, 11.7, -86.8, 15, -86.5, 18.1, -85.9, 21.2, -85.2, 24.3, -84.3, 27.3, -83.1, 30.2, -81.7, 33, -80, 35.8, -77.8, 38.6, -75, 41.5, -71.7, 44.3, -68.2, 46.9, -64.6, 49.5, -60.9, 51.8, -57.5, 53.8, -54.4, 55.6, -51.9, 57, -50)
+width = 9
+default_color = Color(0.454902, 0.274510, 0.247059, 1)
+joint_mode = 2
+begin_cap_mode = 2
+end_cap_mode = 2
+antialiased = true
+
+[node name="EspinalSuperiorReflejo" type="Line2D" parent="."]
+points = PackedVector2Array(-57.8, -45.8, -56.4, -47.9, -54.7, -50.8, -52.7, -54.3, -50.4, -58.2, -47.9, -62.2, -45.3, -66.4, -42.5, -70.4, -39.6, -74.1, -36.7, -77.3, -33.8, -79.8, -30.8, -81.8, -27.6, -83.5, -24.2, -84.8, -20.8, -86, -17.2, -86.9, -13.7, -87.6, -10.1, -88.1, -6.6, -88.4, -3.1, -88.7, 0.2, -88.8, 3.5, -88.9, 6.7, -88.8, 9.9, -88.6, 13.2, -88.3, 16.3, -87.7, 19.4, -87, 22.5, -86.1, 25.5, -84.9, 28.4, -83.5, 31.2, -81.8, 34, -79.6, 36.8, -76.8, 39.7, -73.5, 42.5, -70, 45.1, -66.4, 47.7, -62.7, 50, -59.3, 52, -56.2, 53.8, -53.7, 55.2, -51.8)
+width = 1.8
+default_color = Color(0.537255, 0.317647, 0.278431, 1)
+joint_mode = 2
+begin_cap_mode = 2
+end_cap_mode = 2
+antialiased = true
+
+[node name="EspinalSuperiorEspina05Borde" type="Polygon2D" parent="."]
+color = Color(0.200000, 0.168627, 0.160784, 1)
+polygon = PackedVector2Array(-44, -63.8, -56.2, -66.7, -48.2, -57)
+antialiased = true
+
+[node name="EspinalSuperiorEspina05Marfil" type="Polygon2D" parent="."]
+color = Color(0.878431, 0.811765, 0.666667, 1)
+polygon = PackedVector2Array(-44.6, -62.8, -54.7, -65.8, -47.6, -58.1)
+antialiased = true
+
+[node name="EspinalSuperiorEspina15Borde" type="Polygon2D" parent="."]
+color = Color(0.200000, 0.168627, 0.160784, 1)
+polygon = PackedVector2Array(-11.5, -85.9, -18.2, -97.7, -19.3, -84.2)
+antialiased = true
+
+[node name="EspinalSuperiorEspina15Marfil" type="Polygon2D" parent="."]
+color = Color(0.878431, 0.811765, 0.666667, 1)
+polygon = PackedVector2Array(-12.7, -85.7, -17.8, -95.8, -18.2, -84.5)
+antialiased = true
+
+[node name="EspinalSuperiorEspina25Borde" type="Polygon2D" parent="."]
+color = Color(0.200000, 0.168627, 0.160784, 1)
+polygon = PackedVector2Array(22.1, -85.2, 20.2, -96.4, 14.2, -86.7)
+antialiased = true
+
+[node name="EspinalSuperiorEspina25Marfil" type="Polygon2D" parent="."]
+color = Color(0.878431, 0.811765, 0.666667, 1)
+polygon = PackedVector2Array(20.9, -85.4, 19.9, -94.9, 15.4, -86.5)
+antialiased = true
+
+[node name="EspinalSuperiorEspina35Borde" type="Polygon2D" parent="."]
+color = Color(0.200000, 0.168627, 0.160784, 1)
+polygon = PackedVector2Array(49.3, -61.3, 57.4, -72.1, 44.6, -67.8)
+antialiased = true
+
+[node name="EspinalSuperiorEspina35Marfil" type="Polygon2D" parent="."]
+color = Color(0.878431, 0.811765, 0.666667, 1)
+polygon = PackedVector2Array(48.6, -62.3, 55.8, -70.9, 45.3, -66.8)
+antialiased = true
+
+[node name="CopaOscura00" type="Polygon2D" parent="."]
+color = Color(0.152941, 0.223529, 0.160784, 1)
+polygon = PackedVector2Array(-2.6, -39, -9.8, -26.7, -26.6, -22.3, -38.1, -10.6, -54.6, -17.4, -73.2, -20.1, -79.8, -32.6, -80.8, -45.6, -73.4, -58, -54, -59.5, -38.1, -67.6, -23.9, -58.5, -9.1, -51.6)
+antialiased = true
+
+[node name="CopaOscura01" type="Polygon2D" parent="."]
+color = Color(0.109804, 0.168627, 0.141176, 1)
+polygon = PackedVector2Array(27.5, -48, 17, -31.7, 8.1, -16, -9.8, -13.1, -26.7, -14.6, -36.2, -28.3, -42.6, -41, -53.6, -57.8, -37.4, -68.7, -25.5, -78.4, -9.9, -81.6, 2.8, -72.3, 14.2, -62.8)
+antialiased = true
+
+[node name="CopaOscura02" type="Polygon2D" parent="."]
+color = Color(0.152941, 0.223529, 0.160784, 1)
+polygon = PackedVector2Array(56.4, -52, 55, -36.3, 42, -23.8, 22.4, -22.6, 1, -15.8, -13.5, -29.4, -16.4, -45.1, -21.5, -59.9, -13.1, -74.3, 5.7, -78.3, 23.4, -87.7, 44.5, -83, 52, -66.5)
+antialiased = true
+
+[node name="CopaOscura03" type="Polygon2D" parent="."]
+color = Color(0.109804, 0.168627, 0.141176, 1)
+polygon = PackedVector2Array(84.3, -36, 77.8, -23.5, 66.9, -13.2, 51, -5.3, 32.6, -9.5, 22.9, -20.7, 15.5, -30.4, 7.1, -43.2, 23.4, -51, 35.7, -56.4, 49.7, -58.8, 68.1, -60.1, 82, -50.2)
+antialiased = true
+
+[node name="CopaOscura04" type="Polygon2D" parent="."]
+color = Color(0.152941, 0.223529, 0.160784, 1)
+polygon = PackedVector2Array(28.6, -22, 34.5, -7.4, 18.4, 3.7, -4.4, 6.6, -28.8, 9, -49.9, 0.1, -50.2, -15.8, -57, -29.2, -40.1, -38.7, -25.2, -47, -4, -53.1, 14.7, -44.4, 32.9, -36.1)
+antialiased = true
+
+[node name="CopaOscura05" type="Polygon2D" parent="."]
+color = Color(0.109804, 0.168627, 0.141176, 1)
+polygon = PackedVector2Array(61, -24, 54.7, -12.8, 45.5, -1.2, 25.8, 5.6, 1.2, 6.7, -14.8, -5, -24.7, -17.2, -17.2, -29.7, -16.2, -43.8, 3, -51.6, 26.3, -55.8, 51.8, -52.5, 55.4, -35.5)
+antialiased = true
+
+[node name="CopaOscura06" type="Polygon2D" parent="."]
+color = Color(0.152941, 0.223529, 0.160784, 1)
+polygon = PackedVector2Array(44.1, -54, 42.8, -35.3, 27.8, -20.8, 6.1, -18.2, -10.8, -27.4, -28.3, -31.8, -45, -44.3, -38.9, -62.4, -35.4, -81.5, -13.8, -87.4, 6.6, -93.6, 21, -78.7, 40.3, -71.6)
+antialiased = true
+
+[node name="CopaVerde00" type="Polygon2D" parent="."]
+color = Color(0.200000, 0.313725, 0.215686, 1)
+polygon = PackedVector2Array(-21.7, -43, -17.2, -33.1, -28.6, -28.5, -37.8, -24.9, -47.9, -25.8, -59.2, -26.8, -62.5, -35.5, -67.8, -43, -65.8, -51.8, -59.5, -59.6, -49.2, -64.9, -37.8, -61.3, -27.1, -58.9, -19.5, -52.1)
+antialiased = true
+
+[node name="CopaVerde01" type="Polygon2D" parent="."]
+color = Color(0.239216, 0.360784, 0.215686, 1)
+polygon = PackedVector2Array(11.1, -61, 4.1, -51.5, -5, -45.2, -14.7, -39.4, -27.4, -38.9, -39.3, -43, -49.3, -50.3, -52.2, -61, -48, -71.2, -37.4, -77.1, -26.8, -80.8, -14.4, -83.6, -1.7, -80, 3.7, -70.3)
+antialiased = true
+
+[node name="CopaVerde02" type="Polygon2D" parent="."]
+color = Color(0.203922, 0.290196, 0.196078, 1)
+polygon = PackedVector2Array(40.3, -66, 44.5, -56.1, 35.3, -47.6, 19.3, -47.9, 5.3, -44, -9.1, -47.8, -14.4, -57.3, -20.2, -66, -16.4, -75.3, -6.8, -82.3, 6.6, -84.3, 20.8, -88.3, 35.4, -84.5, 43.9, -75.8)
+antialiased = true
+
+[node name="CopaVerde03" type="Polygon2D" parent="."]
+color = Color(0.239216, 0.349020, 0.200000, 1)
+polygon = PackedVector2Array(71.8, -46, 73.6, -35.5, 65.3, -27.6, 54.6, -21.3, 42.2, -24.4, 29.3, -26.1, 22.1, -35.4, 23.9, -46, 21.7, -56.8, 32.4, -62.7, 42.3, -67.3, 53.5, -66.5, 63.4, -62.5, 75.3, -57.2)
+antialiased = true
+
+[node name="CopaVerde04" type="Polygon2D" parent="."]
+color = Color(0.250980, 0.364706, 0.215686, 1)
+polygon = PackedVector2Array(-4.1, -25, -4.9, -15.7, -11.8, -7, -25.6, -5, -39.5, -1.6, -51.7, -7.4, -57.2, -16.4, -61.6, -25, -62.3, -35.3, -51, -42, -38.2, -44.3, -24.9, -47.1, -13.1, -41.8, -5.7, -34)
+antialiased = true
+
+[node name="CopaVerde05" type="Polygon2D" parent="."]
+color = Color(0.176471, 0.282353, 0.188235, 1)
+polygon = PackedVector2Array(60.1, -27, 52.6, -18.9, 48.7, -8.8, 32, -8.2, 17, -5.6, 3.6, -10.6, -11.2, -16.4, -9.9, -27, -10, -37.3, 0.6, -45.7, 16.7, -49.1, 33.2, -49, 49.8, -46, 53.7, -35.4)
+antialiased = true
+
+[node name="CopaVerde06" type="Polygon2D" parent="."]
+color = Color(0.203922, 0.301961, 0.196078, 1)
+polygon = PackedVector2Array(40.8, -23, 34.5, -12.2, 25.6, -1.7, 5.9, -1.7, -11.1, 1.4, -26.9, -3.8, -37, -12.6, -40.6, -23, -36.7, -33.3, -26.6, -42, -10, -44.6, 5.4, -42.9, 21.8, -41.4, 35.5, -34.1)
+antialiased = true
+
+[node name="ZarzaMediaIzquierdaSombra" type="Line2D" parent="."]
+points = PackedVector2Array(-66, -14, -66.4, -15.5, -66.9, -17.5, -67.7, -19.9, -68.5, -22.5, -69.3, -25.4, -70, -28.4, -70.5, -31.4, -70.7, -34.4, -70.6, -37.3, -70, -40, -68.9, -42.7, -67.5, -45.6, -65.7, -48.7, -63.6, -51.7, -61.3, -54.7, -58.9, -57.5, -56.4, -60.2, -53.9, -62.5, -51.4, -64.5, -49, -66, -46.6, -67.1, -44.1, -67.8, -41.5, -68.3, -38.8, -68.5, -36.1, -68.4, -33.5, -68.1, -30.9, -67.5, -28.4, -66.8, -26.1, -66, -24, -65, -22, -63.7, -20.1, -61.9, -18.3, -59.8, -16.6, -57.4, -14.9, -54.9, -13.4, -52.5, -12.1, -50.1, -10.9, -48, -9.8, -46.3, -9, -45)
+width = 13
+default_color = Color(0.223529, 0.145098, 0.164706, 1)
+joint_mode = 2
+begin_cap_mode = 2
+end_cap_mode = 2
+antialiased = true
+
+[node name="ZarzaMediaIzquierdaCorteza" type="Line2D" parent="."]
+points = PackedVector2Array(-66, -14, -66.4, -15.5, -66.9, -17.5, -67.7, -19.9, -68.5, -22.5, -69.3, -25.4, -70, -28.4, -70.5, -31.4, -70.7, -34.4, -70.6, -37.3, -70, -40, -68.9, -42.7, -67.5, -45.6, -65.7, -48.7, -63.6, -51.7, -61.3, -54.7, -58.9, -57.5, -56.4, -60.2, -53.9, -62.5, -51.4, -64.5, -49, -66, -46.6, -67.1, -44.1, -67.8, -41.5, -68.3, -38.8, -68.5, -36.1, -68.4, -33.5, -68.1, -30.9, -67.5, -28.4, -66.8, -26.1, -66, -24, -65, -22, -63.7, -20.1, -61.9, -18.3, -59.8, -16.6, -57.4, -14.9, -54.9, -13.4, -52.5, -12.1, -50.1, -10.9, -48, -9.8, -46.3, -9, -45)
+width = 9
+default_color = Color(0.454902, 0.274510, 0.247059, 1)
+joint_mode = 2
+begin_cap_mode = 2
+end_cap_mode = 2
+antialiased = true
+
+[node name="ZarzaMediaIzquierdaReflejo" type="Line2D" parent="."]
+points = PackedVector2Array(-67.8, -15.8, -68.2, -17.3, -68.7, -19.3, -69.5, -21.7, -70.3, -24.3, -71.1, -27.2, -71.8, -30.2, -72.3, -33.2, -72.5, -36.2, -72.4, -39.1, -71.8, -41.8, -70.7, -44.5, -69.3, -47.4, -67.5, -50.5, -65.4, -53.5, -63.1, -56.5, -60.7, -59.3, -58.2, -62, -55.7, -64.3, -53.2, -66.3, -50.8, -67.8, -48.4, -68.9, -45.9, -69.6, -43.3, -70.1, -40.6, -70.3, -37.9, -70.2, -35.3, -69.9, -32.7, -69.3, -30.2, -68.6, -27.9, -67.8, -25.8, -66.8, -23.8, -65.5, -21.9, -63.7, -20.1, -61.6, -18.4, -59.2, -16.7, -56.7, -15.2, -54.3, -13.9, -51.9, -12.7, -49.8, -11.6, -48.1, -10.8, -46.8)
+width = 1.8
+default_color = Color(0.537255, 0.317647, 0.278431, 1)
+joint_mode = 2
+begin_cap_mode = 2
+end_cap_mode = 2
+antialiased = true
+
+[node name="ZarzaMediaIzquierdaEspina05Borde" type="Polygon2D" parent="."]
+color = Color(0.200000, 0.168627, 0.160784, 1)
+polygon = PackedVector2Array(-70.3, -29.2, -81.4, -22.3, -68.3, -21.5)
+antialiased = true
+
+[node name="ZarzaMediaIzquierdaEspina05Marfil" type="Polygon2D" parent="."]
+color = Color(0.878431, 0.811765, 0.666667, 1)
+polygon = PackedVector2Array(-70, -28.1, -79.6, -22.7, -68.6, -22.7)
+antialiased = true
+
+[node name="ZarzaMediaIzquierdaEspina15Borde" type="Polygon2D" parent="."]
+color = Color(0.200000, 0.168627, 0.160784, 1)
+polygon = PackedVector2Array(-58.8, -57.8, -68.3, -60.3, -63.8, -51.6)
+antialiased = true
+
+[node name="ZarzaMediaIzquierdaEspina15Marfil" type="Polygon2D" parent="."]
+color = Color(0.878431, 0.811765, 0.666667, 1)
+polygon = PackedVector2Array(-59.6, -56.9, -67.3, -59.5, -63.1, -52.5)
+antialiased = true
+
+[node name="ZarzaMediaIzquierdaEspina25Borde" type="Polygon2D" parent="."]
+color = Color(0.200000, 0.168627, 0.160784, 1)
+polygon = PackedVector2Array(-32.1, -68.1, -35.5, -76.5, -40.1, -68.7)
+antialiased = true
+
+[node name="ZarzaMediaIzquierdaEspina25Marfil" type="Polygon2D" parent="."]
+color = Color(0.878431, 0.811765, 0.666667, 1)
+polygon = PackedVector2Array(-33.3, -68.2, -35.6, -75.3, -38.9, -68.6)
+antialiased = true
+
+[node name="ZarzaMediaIzquierdaEspina35Borde" type="Polygon2D" parent="."]
+color = Color(0.200000, 0.168627, 0.160784, 1)
+polygon = PackedVector2Array(-12.8, -51.6, -6.3, -60.4, -17.1, -58.3)
+antialiased = true
+
+[node name="ZarzaMediaIzquierdaEspina35Marfil" type="Polygon2D" parent="."]
+color = Color(0.878431, 0.811765, 0.666667, 1)
+polygon = PackedVector2Array(-13.4, -52.6, -7.6, -59.6, -16.4, -57.3)
+antialiased = true
+
+[node name="ZarzaMediaDerechaSombra" type="Line2D" parent="."]
+points = PackedVector2Array(60, -10, 60.6, -11.3, 61.6, -13, 62.7, -15, 64, -17.3, 65.3, -19.7, 66.6, -22.2, 67.6, -24.8, 68.5, -27.3, 69, -29.7, 69, -32, 68.6, -34.2, 67.9, -36.5, 66.9, -38.8, 65.6, -41.1, 64.2, -43.4, 62.6, -45.6, 61, -47.7, 59.3, -49.6, 57.6, -51.4, 56, -53, 54.4, -54.4, 52.8, -55.6, 51.2, -56.6, 49.5, -57.5, 47.8, -58.3, 46, -59, 44.1, -59.6, 42.2, -60.1, 40.1, -60.6, 38, -61, 35.7, -61.4, 33.3, -61.8, 30.7, -62.2, 28.1, -62.5, 25.4, -62.7, 22.6, -62.8, 19.9, -62.6, 17.2, -62.3, 14.6, -61.8, 12, -61, 9.4, -59.8, 6.7, -58.1, 3.9, -56.1, 1.1, -53.9, -1.6, -51.5, -4.2, -49.1, -6.6, -46.9, -8.8, -44.9, -10.6, -43.2, -12, -42)
+width = 14
+default_color = Color(0.223529, 0.145098, 0.164706, 1)
+joint_mode = 2
+begin_cap_mode = 2
+end_cap_mode = 2
+antialiased = true
+
+[node name="ZarzaMediaDerechaCorteza" type="Line2D" parent="."]
+points = PackedVector2Array(60, -10, 60.6, -11.3, 61.6, -13, 62.7, -15, 64, -17.3, 65.3, -19.7, 66.6, -22.2, 67.6, -24.8, 68.5, -27.3, 69, -29.7, 69, -32, 68.6, -34.2, 67.9, -36.5, 66.9, -38.8, 65.6, -41.1, 64.2, -43.4, 62.6, -45.6, 61, -47.7, 59.3, -49.6, 57.6, -51.4, 56, -53, 54.4, -54.4, 52.8, -55.6, 51.2, -56.6, 49.5, -57.5, 47.8, -58.3, 46, -59, 44.1, -59.6, 42.2, -60.1, 40.1, -60.6, 38, -61, 35.7, -61.4, 33.3, -61.8, 30.7, -62.2, 28.1, -62.5, 25.4, -62.7, 22.6, -62.8, 19.9, -62.6, 17.2, -62.3, 14.6, -61.8, 12, -61, 9.4, -59.8, 6.7, -58.1, 3.9, -56.1, 1.1, -53.9, -1.6, -51.5, -4.2, -49.1, -6.6, -46.9, -8.8, -44.9, -10.6, -43.2, -12, -42)
+width = 10
+default_color = Color(0.454902, 0.274510, 0.247059, 1)
+joint_mode = 2
+begin_cap_mode = 2
+end_cap_mode = 2
+antialiased = true
+
+[node name="ZarzaMediaDerechaReflejo" type="Line2D" parent="."]
+points = PackedVector2Array(58.2, -11.8, 58.8, -13.1, 59.8, -14.8, 60.9, -16.8, 62.2, -19.1, 63.5, -21.5, 64.8, -24, 65.8, -26.6, 66.7, -29.1, 67.2, -31.5, 67.2, -33.8, 66.8, -36, 66.1, -38.3, 65.1, -40.6, 63.8, -42.9, 62.4, -45.2, 60.8, -47.4, 59.2, -49.5, 57.5, -51.4, 55.8, -53.2, 54.2, -54.8, 52.6, -56.2, 51, -57.4, 49.4, -58.4, 47.7, -59.3, 46, -60.1, 44.2, -60.8, 42.3, -61.4, 40.4, -61.9, 38.3, -62.4, 36.2, -62.8, 33.9, -63.2, 31.5, -63.6, 28.9, -64, 26.3, -64.3, 23.6, -64.5, 20.8, -64.6, 18.1, -64.4, 15.4, -64.1, 12.8, -63.6, 10.2, -62.8, 7.6, -61.6, 4.9, -59.9, 2.1, -57.9, -0.7, -55.7, -3.4, -53.3, -6, -50.9, -8.4, -48.7, -10.6, -46.7, -12.4, -45, -13.8, -43.8)
+width = 2
+default_color = Color(0.537255, 0.317647, 0.278431, 1)
+joint_mode = 2
+begin_cap_mode = 2
+end_cap_mode = 2
+antialiased = true
+
+[node name="ZarzaMediaDerechaEspina05Borde" type="Polygon2D" parent="."]
+color = Color(0.200000, 0.168627, 0.160784, 1)
+polygon = PackedVector2Array(67.1, -23.2, 57.7, -23.6, 63.5, -16.1)
+antialiased = true
+
+[node name="ZarzaMediaDerechaEspina05Marfil" type="Polygon2D" parent="."]
+color = Color(0.878431, 0.811765, 0.666667, 1)
+polygon = PackedVector2Array(66.6, -22.2, 58.9, -23, 64, -17.2)
+antialiased = true
+
+[node name="ZarzaMediaDerechaEspina13Borde" type="Polygon2D" parent="."]
+color = Color(0.200000, 0.168627, 0.160784, 1)
+polygon = PackedVector2Array(65.1, -42.4, 55.9, -33.4, 68.6, -35.2)
+antialiased = true
+
+[node name="ZarzaMediaDerechaEspina13Marfil" type="Polygon2D" parent="."]
+color = Color(0.878431, 0.811765, 0.666667, 1)
+polygon = PackedVector2Array(65.6, -41.3, 57.6, -34.2, 68.1, -36.3)
+antialiased = true
+
+[node name="ZarzaMediaDerechaEspina21Borde" type="Polygon2D" parent="."]
+color = Color(0.200000, 0.168627, 0.160784, 1)
+polygon = PackedVector2Array(51.3, -56.9, 46.7, -44.8, 57.5, -51.8)
+antialiased = true
+
+[node name="ZarzaMediaDerechaEspina21Marfil" type="Polygon2D" parent="."]
+color = Color(0.878431, 0.811765, 0.666667, 1)
+polygon = PackedVector2Array(52.3, -56.1, 47.9, -46.3, 56.6, -52.6)
+antialiased = true
+
+[node name="ZarzaMediaDerechaEspina29Borde" type="Polygon2D" parent="."]
+color = Color(0.200000, 0.168627, 0.160784, 1)
+polygon = PackedVector2Array(36.2, -61.4, 37.7, -48.9, 44.1, -59.8)
+antialiased = true
+
+[node name="ZarzaMediaDerechaEspina29Marfil" type="Polygon2D" parent="."]
+color = Color(0.878431, 0.811765, 0.666667, 1)
+polygon = PackedVector2Array(37.4, -61.2, 38.1, -50.7, 42.9, -60)
+antialiased = true
+
+[node name="ZarzaMediaDerechaEspina37Borde" type="Polygon2D" parent="."]
+color = Color(0.200000, 0.168627, 0.160784, 1)
+polygon = PackedVector2Array(15.9, -62.3, 20.6, -52.9, 23.9, -62.9)
+antialiased = true
+
+[node name="ZarzaMediaDerechaEspina37Marfil" type="Polygon2D" parent="."]
+color = Color(0.878431, 0.811765, 0.666667, 1)
+polygon = PackedVector2Array(17.1, -62.4, 20.5, -54.3, 22.7, -62.9)
+antialiased = true
+
+[node name="ZarzaMediaDerechaEspina45Borde" type="Polygon2D" parent="."]
+color = Color(0.200000, 0.168627, 0.160784, 1)
+polygon = PackedVector2Array(-4.6, -48.9, 6.1, -42.8, 1.4, -54.1)
+antialiased = true
+
+[node name="ZarzaMediaDerechaEspina45Marfil" type="Polygon2D" parent="."]
+color = Color(0.878431, 0.811765, 0.666667, 1)
+polygon = PackedVector2Array(-3.7, -49.6, 4.9, -44.1, 0.5, -53.4)
+antialiased = true
+
+[node name="FollajeCentral00Borde" type="Polygon2D" parent="."]
+color = Color(0.094118, 0.172549, 0.145098, 1)
+polygon = PackedVector2Array(-34, -26, -36.4, -34.2, -41.4, -42.9, -48.5, -46.8, -56.1, -42.8, -64, -37, -64, -37, -60.3, -31.3, -56.1, -26.2, -47.9, -25.1, -39.8, -24.9, -34, -26)
+antialiased = true
+
+[node name="FollajeCentral00Hoja" type="Polygon2D" parent="."]
+color = Color(0.286275, 0.427451, 0.239216, 1)
+polygon = PackedVector2Array(-36, -27, -38.4, -35.2, -43.4, -43.9, -50.5, -47.8, -58.1, -43.8, -66, -38, -66, -38, -62.3, -32.3, -58.1, -27.2, -49.9, -26.1, -41.8, -25.9, -36, -27)
+antialiased = true
+
+[node name="FollajeCentral00Nervio" type="Line2D" parent="."]
+points = PackedVector2Array(-36, -27, -40.1, -30.6, -46.7, -35, -54.3, -37.5, -60.2, -38, -66, -38)
+width = 1.3
+default_color = Color(0.470588, 0.596078, 0.313725, 1)
+joint_mode = 2
+begin_cap_mode = 2
+end_cap_mode = 2
+antialiased = true
+
+[node name="FollajeCentral01Borde" type="Polygon2D" parent="."]
+color = Color(0.094118, 0.172549, 0.145098, 1)
+polygon = PackedVector2Array(-40, -31, -37.2, -38.4, -36.1, -47.5, -39.1, -54.1, -46.9, -55.2, -56, -55, -56, -55, -56.2, -48.9, -55.8, -43, -50.4, -37.9, -44.7, -33.4, -40, -31)
+antialiased = true
+
+[node name="FollajeCentral01Hoja" type="Polygon2D" parent="."]
+color = Color(0.258824, 0.372549, 0.215686, 1)
+polygon = PackedVector2Array(-42, -32, -39.2, -39.4, -38.1, -48.5, -41.1, -55.1, -48.9, -56.2, -58, -56, -58, -56, -58.2, -49.9, -57.8, -44, -52.4, -38.9, -46.7, -34.4, -42, -32)
+antialiased = true
+
+[node name="FollajeCentral01Nervio" type="Line2D" parent="."]
+points = PackedVector2Array(-42, -32, -43, -36.9, -45.2, -43.7, -49.4, -49.6, -53.6, -53, -58, -56)
+width = 1.3
+default_color = Color(0.470588, 0.596078, 0.313725, 1)
+joint_mode = 2
+begin_cap_mode = 2
+end_cap_mode = 2
+antialiased = true
+
+[node name="FollajeCentral02Borde" type="Polygon2D" parent="."]
+color = Color(0.094118, 0.172549, 0.145098, 1)
+polygon = PackedVector2Array(-25, -39, -23.2, -47.7, -23.5, -58.2, -28, -65.7, -36.9, -66.6, -47, -66, -47, -66, -46.5, -58.8, -45.1, -51.9, -38.2, -46.2, -30.9, -41.4, -25, -39)
+antialiased = true
+
+[node name="FollajeCentral02Hoja" type="Polygon2D" parent="."]
+color = Color(0.333333, 0.466667, 0.278431, 1)
+polygon = PackedVector2Array(-27, -40, -25.2, -48.7, -25.5, -59.2, -30, -66.7, -38.9, -67.6, -49, -67, -49, -67, -48.5, -59.8, -47.1, -52.9, -40.2, -47.2, -32.9, -42.4, -27, -40)
+antialiased = true
+
+[node name="FollajeCentral02Nervio" type="Line2D" parent="."]
+points = PackedVector2Array(-27, -40, -29, -45.5, -32.9, -53.2, -38.5, -59.8, -43.7, -63.7, -49, -67)
+width = 1.3
+default_color = Color(0.470588, 0.596078, 0.313725, 1)
+joint_mode = 2
+begin_cap_mode = 2
+end_cap_mode = 2
+antialiased = true
+
+[node name="FollajeCentral03Borde" type="Polygon2D" parent="."]
+color = Color(0.094118, 0.172549, 0.145098, 1)
+polygon = PackedVector2Array(-13, -47, -6.3, -54.2, -0.8, -63.9, -1.1, -72.6, -10, -76.7, -21, -80, -21, -80, -25.3, -73, -28.3, -66, -24.2, -58.3, -18.5, -51.2, -13, -47)
+antialiased = true
+
+[node name="FollajeCentral03Hoja" type="Polygon2D" parent="."]
+color = Color(0.203922, 0.298039, 0.184314, 1)
+polygon = PackedVector2Array(-15, -48, -8.3, -55.2, -2.8, -64.9, -3.1, -73.6, -12, -77.7, -23, -81, -23, -81, -27.3, -74, -30.3, -67, -26.2, -59.3, -20.5, -52.2, -15, -48)
+antialiased = true
+
+[node name="FollajeCentral03Nervio" type="Line2D" parent="."]
+points = PackedVector2Array(-15, -48, -14.4, -53.7, -14.5, -62.1, -16.7, -70.3, -19.7, -75.9, -23, -81)
+width = 1.3
+default_color = Color(0.470588, 0.596078, 0.313725, 1)
+joint_mode = 2
+begin_cap_mode = 2
+end_cap_mode = 2
+antialiased = true
+
+[node name="FollajeCentral04Borde" type="Polygon2D" parent="."]
+color = Color(0.094118, 0.172549, 0.145098, 1)
+polygon = PackedVector2Array(4, -48, 12.4, -53.4, 20.2, -61.5, 22.2, -70.2, 14.7, -76.8, 5, -83, 5, -83, -1, -77.2, -2.8, -71, -0.8, -62.2, -0.2, -53.7, 4, -48)
+antialiased = true
+
+[node name="FollajeCentral04Hoja" type="Polygon2D" parent="."]
+color = Color(0.270588, 0.396078, 0.227451, 1)
+polygon = PackedVector2Array(5, -49, 13.4, -54.4, 21.2, -62.5, 23.2, -71.2, 15.7, -77.8, 6, -84, 6, -84, 0, -78.2, -4.8, -72, -2.8, -63.2, 0.8, -54.7, 5, -49)
+antialiased = true
+
+[node name="FollajeCentral04Nervio" type="Line2D" parent="."]
+points = PackedVector2Array(5, -49, 7.1, -54.5, 9.2, -62.9, 9.2, -71.6, 7.9, -78, 6, -84)
+width = 1.3
+default_color = Color(0.470588, 0.596078, 0.313725, 1)
+joint_mode = 2
+begin_cap_mode = 2
+end_cap_mode = 2
+antialiased = true
+
+[node name="FollajeCentral05Borde" type="Polygon2D" parent="."]
+color = Color(0.094118, 0.172549, 0.145098, 1)
+polygon = PackedVector2Array(28, -46, 37.6, -48.6, 47.6, -54.1, 52.4, -62, 47.8, -70.8, 41, -80, 41, -80, 33.6, -76.2, 27.2, -71.6, 25.9, -62.4, 26.2, -52.9, 28, -46)
+antialiased = true
+
+[node name="FollajeCentral05Hoja" type="Polygon2D" parent="."]
+color = Color(0.333333, 0.450980, 0.243137, 1)
+polygon = PackedVector2Array(29, -47, 38.6, -49.6, 48.6, -55.1, 53.4, -63, 48.8, -71.8, 42, -81, 42, -81, 34.6, -77.2, 28.2, -72.6, 26.9, -63.4, 27.2, -53.9, 29, -47)
+antialiased = true
+
+[node name="FollajeCentral05Nervio" type="Line2D" parent="."]
+points = PackedVector2Array(29, -47, 32.9, -51.8, 37.8, -59.2, 40.8, -67.8, 41.7, -74.5, 42, -81)
+width = 1.3
+default_color = Color(0.470588, 0.596078, 0.313725, 1)
+joint_mode = 2
+begin_cap_mode = 2
+end_cap_mode = 2
+antialiased = true
+
+[node name="FollajeCentral06Borde" type="Polygon2D" parent="."]
+color = Color(0.094118, 0.172549, 0.145098, 1)
+polygon = PackedVector2Array(45, -39, 53.3, -37.5, 62.9, -38, 68.9, -42.3, 67.7, -50.6, 65, -60, 65, -60, 58.4, -59.5, 52.3, -58.1, 48.6, -51.6, 45.8, -44.6, 45, -39)
+antialiased = true
+
+[node name="FollajeCentral06Hoja" type="Polygon2D" parent="."]
+color = Color(0.286275, 0.427451, 0.239216, 1)
+polygon = PackedVector2Array(46, -40, 54.3, -38.5, 63.9, -39, 69.9, -43.3, 68.7, -51.6, 66, -61, 66, -61, 59.4, -60.5, 53.3, -59.1, 49.6, -52.6, 46.8, -45.6, 46, -40)
+antialiased = true
+
+[node name="FollajeCentral06Nervio" type="Line2D" parent="."]
+points = PackedVector2Array(46, -40, 50.6, -42, 56.8, -45.8, 61.6, -51.2, 64.1, -56, 66, -61)
+width = 1.3
+default_color = Color(0.470588, 0.596078, 0.313725, 1)
+joint_mode = 2
+begin_cap_mode = 2
+end_cap_mode = 2
+antialiased = true
+
+[node name="FollajeCentral07Borde" type="Polygon2D" parent="."]
+color = Color(0.094118, 0.172549, 0.145098, 1)
+polygon = PackedVector2Array(34, -22, 40.9, -16.6, 50.8, -12.2, 60.2, -12.5, 65.9, -19.4, 71, -28, 71, -28, 64.1, -30.5, 57, -32.3, 48, -29.1, 39.5, -25.5, 34, -22)
+antialiased = true
+
+[node name="FollajeCentral07Hoja" type="Polygon2D" parent="."]
+color = Color(0.258824, 0.372549, 0.215686, 1)
+polygon = PackedVector2Array(35, -23, 41.9, -17.6, 51.8, -13.2, 61.2, -13.5, 66.9, -20.4, 72, -29, 72, -29, 65.1, -31.5, 58, -33.3, 49, -30.1, 40.5, -26.5, 35, -23)
+antialiased = true
+
+[node name="FollajeCentral07Nervio" type="Line2D" parent="."]
+points = PackedVector2Array(35, -23, 41.2, -22.1, 50.4, -21.6, 59.6, -23.4, 66, -26, 72, -29)
+width = 1.3
+default_color = Color(0.470588, 0.596078, 0.313725, 1)
+joint_mode = 2
+begin_cap_mode = 2
+end_cap_mode = 2
+antialiased = true
+
+[node name="FollajeCentral08Borde" type="Polygon2D" parent="."]
+color = Color(0.094118, 0.172549, 0.145098, 1)
+polygon = PackedVector2Array(-13, -24, -12.8, -33.1, -15.1, -43.5, -21, -49.9, -30, -48.3, -40, -45, -40, -45, -38.3, -37.7, -35.7, -31, -27.8, -27.3, -19.5, -24.6, -13, -24)
+antialiased = true
+
+[node name="FollajeCentral08Hoja" type="Polygon2D" parent="."]
+color = Color(0.333333, 0.466667, 0.278431, 1)
+polygon = PackedVector2Array(-15, -25, -14.8, -34.1, -17.1, -44.5, -23, -50.9, -32, -49.3, -42, -46, -42, -46, -40.3, -38.7, -37.7, -32, -29.8, -28.3, -21.5, -25.6, -15, -25)
+antialiased = true
+
+[node name="FollajeCentral08Nervio" type="Line2D" parent="."]
+points = PackedVector2Array(-15, -25, -18.1, -29.9, -23.5, -36.4, -30.4, -41.5, -36.2, -44, -42, -46)
+width = 1.3
+default_color = Color(0.470588, 0.596078, 0.313725, 1)
+joint_mode = 2
+begin_cap_mode = 2
+end_cap_mode = 2
+antialiased = true
+
+[node name="FollajeCentral09Borde" type="Polygon2D" parent="."]
+color = Color(0.094118, 0.172549, 0.145098, 1)
+polygon = PackedVector2Array(11, -17, 18.9, -16.3, 28, -17.7, 33.6, -22.4, 32.5, -30.3, 30, -39, 30, -39, 24.1, -37.6, 18.5, -35.5, 15, -28.9, 12.1, -22.2, 11, -17)
+antialiased = true
+
+[node name="FollajeCentral09Hoja" type="Polygon2D" parent="."]
+color = Color(0.203922, 0.298039, 0.184314, 1)
+polygon = PackedVector2Array(12, -18, 19.9, -17.3, 29, -18.7, 34.6, -23.4, 33.5, -31.3, 31, -40, 31, -40, 25.1, -38.6, 19.5, -36.5, 16, -29.9, 13.1, -23.2, 12, -18)
+antialiased = true
+
+[node name="FollajeCentral09Nervio" type="Line2D" parent="."]
+points = PackedVector2Array(12, -18, 16.5, -20.3, 22.5, -24.3, 27, -30, 29.3, -34.9, 31, -40)
+width = 1.3
+default_color = Color(0.470588, 0.596078, 0.313725, 1)
+joint_mode = 2
+begin_cap_mode = 2
+end_cap_mode = 2
+antialiased = true
+
+[node name="FollajeCentral10Borde" type="Polygon2D" parent="."]
+color = Color(0.094118, 0.172549, 0.145098, 1)
+polygon = PackedVector2Array(0, -34, 5, -38.2, 12.4, -44.4, 14.1, -50.9, 6.6, -55.6, 0, -60, 0, -60, -5.5, -55.6, -9.9, -50.9, -7.8, -44.4, -4.1, -38.2, 0, -34)
+antialiased = true
+
+[node name="FollajeCentral10Hoja" type="Polygon2D" parent="."]
+color = Color(0.270588, 0.396078, 0.227451, 1)
+polygon = PackedVector2Array(-2, -35, 6, -39.2, 13.4, -45.4, 15.1, -51.9, 7.6, -56.6, -2, -61, -2, -61, -7.5, -56.6, -11.9, -51.9, -9.8, -45.4, -6.1, -39.2, -2, -35)
+antialiased = true
+
+[node name="FollajeCentral10Nervio" type="Line2D" parent="."]
+points = PackedVector2Array(-2, -35, -0.1, -39.2, 1.8, -45.4, 1.6, -51.9, 0, -56.6, -2, -61)
+width = 1.3
+default_color = Color(0.470588, 0.596078, 0.313725, 1)
+joint_mode = 2
+begin_cap_mode = 2
+end_cap_mode = 2
+antialiased = true
+
+[node name="FollajeCentral11Borde" type="Polygon2D" parent="."]
+color = Color(0.094118, 0.172549, 0.145098, 1)
+polygon = PackedVector2Array(-1, -15, 0.7, -23.4, 0.6, -32.3, -0, -36.9, -7.5, -33.3, -16, -28, -16, -28, -16, -21.5, -15.2, -15.8, -9.5, -14.2, -3.2, -13.9, -1, -15)
+antialiased = true
+
+[node name="FollajeCentral11Hoja" type="Polygon2D" parent="."]
+color = Color(0.333333, 0.450980, 0.243137, 1)
+polygon = PackedVector2Array(0, -16, 1.7, -24.4, 1.6, -33.3, -2, -37.9, -9.5, -34.3, -18, -29, -18, -29, -18, -22.5, -17.2, -16.8, -11.5, -15.2, -5.2, -14.9, 0, -16)
+antialiased = true
+
+[node name="FollajeCentral11Nervio" type="Line2D" parent="."]
+points = PackedVector2Array(0, -16, -1.8, -19.6, -5, -24.3, -9.6, -27.3, -13.7, -28.4, -18, -29)
+width = 1.3
+default_color = Color(0.470588, 0.596078, 0.313725, 1)
+joint_mode = 2
+begin_cap_mode = 2
+end_cap_mode = 2
+antialiased = true
+
+[node name="FollajeCentral12Borde" type="Polygon2D" parent="."]
+color = Color(0.094118, 0.172549, 0.145098, 1)
+polygon = PackedVector2Array(18, -16, 25.2, -13, 32.8, -11.3, 36.6, -13.3, 33.6, -20, 29, -28, 29, -28, 23.7, -29.1, 18.9, -29.5, 17.6, -25.2, 17.2, -20.3, 18, -16)
+antialiased = true
+
+[node name="FollajeCentral12Hoja" type="Polygon2D" parent="."]
+color = Color(0.286275, 0.427451, 0.239216, 1)
+polygon = PackedVector2Array(19, -17, 26.2, -14, 33.8, -12.3, 37.6, -14.3, 34.6, -21, 30, -29, 30, -29, 24.7, -30.1, 19.9, -30.5, 18.6, -26.2, 18.2, -21.3, 19, -17)
+antialiased = true
+
+[node name="FollajeCentral12Nervio" type="Line2D" parent="."]
+points = PackedVector2Array(19, -17, 22.2, -17.6, 26.2, -19.2, 28.8, -22.4, 29.6, -25.6, 30, -29)
+width = 1.3
+default_color = Color(0.470588, 0.596078, 0.313725, 1)
+joint_mode = 2
+begin_cap_mode = 2
+end_cap_mode = 2
+antialiased = true
+
+[node name="FollajeCentral13Borde" type="Polygon2D" parent="."]
+color = Color(0.094118, 0.172549, 0.145098, 1)
+polygon = PackedVector2Array(-27, -12, -27.3, -19.9, -29.7, -28.7, -35.1, -33.7, -42.7, -31.6, -51, -28, -51, -28, -48.9, -22.3, -46.2, -17, -39.3, -14.4, -32.3, -12.4, -27, -12)
+antialiased = true
+
+[node name="FollajeCentral13Hoja" type="Polygon2D" parent="."]
+color = Color(0.258824, 0.372549, 0.215686, 1)
+polygon = PackedVector2Array(-29, -13, -29.3, -20.9, -31.7, -29.7, -37.1, -34.7, -44.7, -32.6, -53, -29, -53, -29, -50.9, -23.3, -48.2, -18, -41.3, -15.4, -34.3, -13.4, -29, -13)
+antialiased = true
+
+[node name="FollajeCentral13Nervio" type="Line2D" parent="."]
+points = PackedVector2Array(-29, -13, -31.8, -17.2, -36.5, -22.6, -42.6, -26.4, -47.8, -28, -53, -29)
+width = 1.3
+default_color = Color(0.470588, 0.596078, 0.313725, 1)
+joint_mode = 2
+begin_cap_mode = 2
+end_cap_mode = 2
+antialiased = true
+
+[node name="FollajeCentral14Borde" type="Polygon2D" parent="."]
+color = Color(0.094118, 0.172549, 0.145098, 1)
+polygon = PackedVector2Array(44, -13, 50.9, -11.6, 58.5, -11.8, 62.6, -15.2, 60.5, -21.6, 57, -29, 57, -29, 52.2, -28.4, 47.8, -27.1, 45.8, -22.2, 44.3, -17, 44, -13)
+antialiased = true
+
+[node name="FollajeCentral14Hoja" type="Polygon2D" parent="."]
+color = Color(0.333333, 0.466667, 0.278431, 1)
+polygon = PackedVector2Array(45, -14, 51.9, -12.6, 59.5, -12.8, 63.6, -16.2, 61.5, -22.6, 58, -30, 58, -30, 53.2, -29.4, 48.8, -28.1, 46.8, -23.2, 45.3, -18, 45, -14)
+antialiased = true
+
+[node name="FollajeCentral14Nervio" type="Line2D" parent="."]
+points = PackedVector2Array(45, -14, 48.6, -15.3, 53.2, -18, 56.2, -22.2, 57.4, -26, 58, -30)
+width = 1.3
+default_color = Color(0.470588, 0.596078, 0.313725, 1)
+joint_mode = 2
+begin_cap_mode = 2
+end_cap_mode = 2
+antialiased = true
+
+[node name="RostroSombra" type="Polygon2D" parent="."]
+color = Color(0.074510, 0.141176, 0.109804, 1)
+polygon = PackedVector2Array(-29, -44, -22, -54, -7, -56, 15, -54, 30, -44, 23, -30, 2, -25, -19, -30)
+antialiased = true
+
+[node name="SombraFrente" type="Polygon2D" parent="."]
+color = Color(0.152941, 0.215686, 0.164706, 1)
+polygon = PackedVector2Array(-28, -51, -13, -58, 7, -55, 23, -51, 17, -44, 0, -48, -23, -42)
+antialiased = true
+
+[node name="OjoIzquierdoHalo" type="Polygon2D" parent="."]
+color = Color(0.341176, 0.184314, 0.156863, 1)
+polygon = PackedVector2Array(-22, -43, -5, -39, -10, -31, -20, -35)
+antialiased = true
+
+[node name="OjoDerechoHalo" type="Polygon2D" parent="."]
+color = Color(0.333333, 0.176471, 0.164706, 1)
+polygon = PackedVector2Array(8, -39, 25, -44, 21, -35, 12, -31)
+antialiased = true
+
+[node name="OjoIzquierdo" type="Polygon2D" parent="."]
+color = Color(0.913725, 0.321569, 0.270588, 1)
+polygon = PackedVector2Array(-21, -44, -7, -41, -12, -35, -20, -38)
+antialiased = true
+
+[node name="OjoDerecho" type="Polygon2D" parent="."]
+color = Color(0.913725, 0.341176, 0.294118, 1)
+polygon = PackedVector2Array(10, -41, 24, -44, 21, -38, 15, -35)
+antialiased = true
+
+[node name="OjoIzquierdoBrillo" type="Polygon2D" parent="."]
+color = Color(1.000000, 0.643137, 0.368627, 1)
+polygon = PackedVector2Array(-17, -41, -9, -40, -12, -38)
+antialiased = true
+
+[node name="OjoDerechoBrillo" type="Polygon2D" parent="."]
+color = Color(1.000000, 0.698039, 0.411765, 1)
+polygon = PackedVector2Array(14, -40, 21, -41, 19, -39)
+antialiased = true
+
+[node name="CejaIzquierda" type="Line2D" parent="."]
+points = PackedVector2Array(-23, -47, -9, -45)
+width = 3
+default_color = Color(0.062745, 0.121569, 0.105882, 1)
+joint_mode = 2
+begin_cap_mode = 2
+end_cap_mode = 2
+antialiased = true
+
+[node name="CejaDerecha" type="Line2D" parent="."]
+points = PackedVector2Array(10, -45, 25, -48)
+width = 3
+default_color = Color(0.062745, 0.121569, 0.105882, 1)
+joint_mode = 2
+begin_cap_mode = 2
+end_cap_mode = 2
+antialiased = true
+
+[node name="HojaFrontal00Borde" type="Polygon2D" parent="."]
+color = Color(0.094118, 0.172549, 0.145098, 1)
+polygon = PackedVector2Array(-45, -6, -45.4, -14.7, -48.2, -24.4, -54.2, -30.3, -62.7, -28.5, -72, -25, -72, -25, -69.8, -18.4, -66.8, -12.3, -59.1, -9, -51.1, -6.6, -45, -6)
+antialiased = true
+
+[node name="HojaFrontal00Hoja" type="Polygon2D" parent="."]
+color = Color(0.219608, 0.341176, 0.200000, 1)
+polygon = PackedVector2Array(-47, -7, -47.4, -15.7, -50.2, -25.4, -56.2, -31.3, -64.7, -29.5, -74, -26, -74, -26, -71.8, -19.4, -68.8, -13.3, -61.1, -10, -53.1, -7.6, -47, -7)
+antialiased = true
+
+[node name="HojaFrontal00Nervio" type="Line2D" parent="."]
+points = PackedVector2Array(-47, -7, -50.2, -11.6, -55.6, -17.7, -62.5, -22.3, -68.2, -24.4, -74, -26)
+width = 1.3
+default_color = Color(0.458824, 0.588235, 0.301961, 1)
+joint_mode = 2
+begin_cap_mode = 2
+end_cap_mode = 2
+antialiased = true
+
+[node name="HojaFrontal01Borde" type="Polygon2D" parent="."]
+color = Color(0.094118, 0.172549, 0.145098, 1)
+polygon = PackedVector2Array(-36, -8, -33.5, -14.8, -32.6, -23.1, -35.5, -29, -42.7, -29.5, -51, -29, -51, -29, -50.9, -23.7, -50.2, -18.5, -45.2, -14.1, -40.1, -10.1, -36, -8)
+antialiased = true
+
+[node name="HojaFrontal01Hoja" type="Polygon2D" parent="."]
+color = Color(0.266667, 0.419608, 0.235294, 1)
+polygon = PackedVector2Array(-38, -9, -35.5, -15.8, -34.6, -24.1, -37.5, -30, -44.7, -30.5, -53, -30, -53, -30, -52.9, -24.7, -52.2, -19.5, -47.2, -15.1, -42.1, -11.1, -38, -9)
+antialiased = true
+
+[node name="HojaFrontal01Nervio" type="Line2D" parent="."]
+points = PackedVector2Array(-38, -9, -38.8, -13.5, -40.9, -19.6, -44.8, -24.7, -48.8, -27.6, -53, -30)
+width = 1.3
+default_color = Color(0.458824, 0.588235, 0.301961, 1)
+joint_mode = 2
+begin_cap_mode = 2
+end_cap_mode = 2
+antialiased = true
+
+[node name="HojaFrontal02Borde" type="Polygon2D" parent="."]
+color = Color(0.094118, 0.172549, 0.145098, 1)
+polygon = PackedVector2Array(-27, -6, -23.7, -13, -21.9, -21.5, -24.4, -27.5, -32, -27.8, -41, -27, -41, -27, -41.8, -21.3, -41.9, -15.8, -36.9, -11.5, -31.6, -7.8, -27, -6)
+antialiased = true
+
+[node name="HojaFrontal02Hoja" type="Polygon2D" parent="."]
+color = Color(0.305882, 0.443137, 0.239216, 1)
+polygon = PackedVector2Array(-29, -7, -25.7, -14, -23.9, -22.5, -26.4, -28.5, -34, -28.8, -43, -28, -43, -28, -43.8, -22.3, -43.9, -16.8, -38.9, -12.5, -33.6, -8.8, -29, -7)
+antialiased = true
+
+[node name="HojaFrontal02Nervio" type="Line2D" parent="."]
+points = PackedVector2Array(-29, -7, -29.6, -11.4, -31.4, -17.5, -35.1, -22.6, -38.9, -25.6, -43, -28)
+width = 1.3
+default_color = Color(0.458824, 0.588235, 0.301961, 1)
+joint_mode = 2
+begin_cap_mode = 2
+end_cap_mode = 2
+antialiased = true
+
+[node name="HojaFrontal03Borde" type="Polygon2D" parent="."]
+color = Color(0.094118, 0.172549, 0.145098, 1)
+polygon = PackedVector2Array(-6, -7, -1.8, -13.1, 1.2, -20.7, -0.3, -26.5, -7.4, -27.7, -16, -28, -16, -28, -17.5, -22.9, -18.3, -17.9, -14.3, -13.3, -9.9, -9.3, -6, -7)
+antialiased = true
+
+[node name="HojaFrontal03Hoja" type="Polygon2D" parent="."]
+color = Color(0.219608, 0.360784, 0.200000, 1)
+polygon = PackedVector2Array(-8, -8, -3.8, -14.1, -0.8, -21.7, -2.3, -27.5, -9.4, -28.7, -18, -29, -18, -29, -19.5, -23.9, -20.3, -18.9, -16.3, -14.3, -11.9, -10.3, -8, -8)
+antialiased = true
+
+[node name="HojaFrontal03Nervio" type="Line2D" parent="."]
+points = PackedVector2Array(-8, -8, -7.9, -12.2, -8.6, -18, -11.3, -23.2, -14.5, -26.3, -18, -29)
+width = 1.3
+default_color = Color(0.458824, 0.588235, 0.301961, 1)
+joint_mode = 2
+begin_cap_mode = 2
+end_cap_mode = 2
+antialiased = true
+
+[node name="HojaFrontal04Borde" type="Polygon2D" parent="."]
+color = Color(0.094118, 0.172549, 0.145098, 1)
+polygon = PackedVector2Array(10, -6, 15.9, -11.1, 21, -18, 21, -24, 13.9, -26.8, 5, -29, 5, -29, 1.8, -24.2, -0.5, -19.4, 2.5, -14, 6.2, -9, 10, -6)
+antialiased = true
+
+[node name="HojaFrontal04Hoja" type="Polygon2D" parent="."]
+color = Color(0.313725, 0.431373, 0.231373, 1)
+polygon = PackedVector2Array(11, -7, 16.9, -12.1, 22, -19, 22, -25, 14.9, -27.8, 6, -30, 6, -30, 2.8, -25.2, 0.5, -20.4, 3.5, -15, 7.2, -10, 11, -7)
+antialiased = true
+
+[node name="HojaFrontal04Nervio" type="Line2D" parent="."]
+points = PackedVector2Array(11, -7, 12.1, -11.1, 12.7, -17, 11.2, -22.7, 8.8, -26.5, 6, -30)
+width = 1.3
+default_color = Color(0.458824, 0.588235, 0.301961, 1)
+joint_mode = 2
+begin_cap_mode = 2
+end_cap_mode = 2
+antialiased = true
+
+[node name="HojaFrontal05Borde" type="Polygon2D" parent="."]
+color = Color(0.094118, 0.172549, 0.145098, 1)
+polygon = PackedVector2Array(28, -6, 35, -7.5, 42.4, -11, 45.6, -16.4, 42.1, -22.5, 37, -29, 37, -29, 32.7, -26.2, 28.8, -22.9, 27.9, -16.6, 27.5, -10.5, 28, -6)
+antialiased = true
+
+[node name="HojaFrontal05Hoja" type="Polygon2D" parent="."]
+color = Color(0.219608, 0.341176, 0.200000, 1)
+polygon = PackedVector2Array(29, -7, 36, -8.5, 43.4, -12, 46.6, -17.4, 43.1, -23.5, 38, -30, 38, -30, 33.7, -27.2, 29.8, -23.9, 28.9, -17.6, 28.5, -11.5, 29, -7)
+antialiased = true
+
+[node name="HojaFrontal05Nervio" type="Line2D" parent="."]
+points = PackedVector2Array(29, -7, 32.2, -10, 36.1, -14.8, 38.2, -20.7, 38.4, -25.3, 38, -30)
+width = 1.3
+default_color = Color(0.458824, 0.588235, 0.301961, 1)
+joint_mode = 2
+begin_cap_mode = 2
+end_cap_mode = 2
+antialiased = true
+
+[node name="HojaFrontal06Borde" type="Polygon2D" parent="."]
+color = Color(0.094118, 0.172549, 0.145098, 1)
+polygon = PackedVector2Array(40, -6, 47.8, -2.7, 57, -1.2, 63.1, -4, 62.7, -12.3, 61, -22, 61, -22, 54.6, -23, 48.5, -23.1, 44.5, -17.6, 41.3, -11.3, 40, -6)
+antialiased = true
+
+[node name="HojaFrontal06Hoja" type="Polygon2D" parent="."]
+color = Color(0.266667, 0.419608, 0.235294, 1)
+polygon = PackedVector2Array(41, -7, 48.8, -3.7, 58, -2.2, 64.1, -5, 63.7, -13.3, 62, -23, 62, -23, 55.6, -24, 49.5, -24.1, 45.5, -18.6, 42.3, -12.3, 41, -7)
+antialiased = true
+
+[node name="HojaFrontal06Nervio" type="Line2D" parent="."]
+points = PackedVector2Array(41, -7, 45.5, -8, 51.7, -10.4, 56.8, -14.6, 59.7, -18.7, 62, -23)
+width = 1.3
+default_color = Color(0.458824, 0.588235, 0.301961, 1)
+joint_mode = 2
+begin_cap_mode = 2
+end_cap_mode = 2
+antialiased = true
+
+[node name="HojaFrontal07Borde" type="Polygon2D" parent="."]
+color = Color(0.094118, 0.172549, 0.145098, 1)
+polygon = PackedVector2Array(54, -6, 60.3, -2.3, 68.4, 0.1, 74.8, -1.7, 76.9, -8.7, 78, -17, 78, -17, 72.7, -17.9, 67.3, -18.1, 62, -14, 57, -9.7, 54, -6)
+antialiased = true
+
+[node name="HojaFrontal07Hoja" type="Polygon2D" parent="."]
+color = Color(0.305882, 0.443137, 0.239216, 1)
+polygon = PackedVector2Array(55, -7, 61.3, -3.3, 69.4, -0.9, 75.8, -2.7, 77.9, -9.7, 79, -18, 79, -18, 73.7, -18.9, 68.3, -19.1, 63, -15, 58, -10.7, 55, -7)
+antialiased = true
+
+[node name="HojaFrontal07Nervio" type="Line2D" parent="."]
+points = PackedVector2Array(55, -7, 59.6, -7, 66.2, -7.9, 72.1, -10.9, 75.8, -14.3, 79, -18)
+width = 1.3
+default_color = Color(0.458824, 0.588235, 0.301961, 1)
+joint_mode = 2
+begin_cap_mode = 2
+end_cap_mode = 2
+antialiased = true
+
+[node name="HojaFrontal08Borde" type="Polygon2D" parent="."]
+color = Color(0.094118, 0.172549, 0.145098, 1)
+polygon = PackedVector2Array(-5, -6, -7.2, -13, -11.5, -20.2, -17.4, -23.2, -23.6, -19.4, -30, -14, -30, -14, -26.7, -9.8, -22.9, -6, -16.2, -5.5, -9.6, -5.3, -5, -6)
+antialiased = true
+
+[node name="HojaFrontal08Hoja" type="Polygon2D" parent="."]
+color = Color(0.219608, 0.360784, 0.200000, 1)
+polygon = PackedVector2Array(-7, -7, -9.2, -14, -13.5, -21.2, -19.4, -24.2, -25.6, -20.4, -32, -15, -32, -15, -28.7, -10.8, -24.9, -7, -18.2, -6.5, -11.6, -6.3, -7, -7)
+antialiased = true
+
+[node name="HojaFrontal08Nervio" type="Line2D" parent="."]
+points = PackedVector2Array(-7, -7, -10.4, -10.1, -15.8, -13.8, -22.2, -15.6, -27.1, -15.6, -32, -15)
+width = 1.3
+default_color = Color(0.458824, 0.588235, 0.301961, 1)
+joint_mode = 2
+begin_cap_mode = 2
+end_cap_mode = 2
+antialiased = true
+
+[node name="HojaFrontal09Borde" type="Polygon2D" parent="."]
+color = Color(0.094118, 0.172549, 0.145098, 1)
+polygon = PackedVector2Array(19, -5, 25.2, -0.9, 33, 2, 39.2, 0.5, 41, -6.6, 42, -15, 42, -15, 36.8, -16.3, 31.6, -16.9, 26.5, -13, 21.7, -8.8, 19, -5)
+antialiased = true
+
+[node name="HojaFrontal09Hoja" type="Polygon2D" parent="."]
+color = Color(0.313725, 0.431373, 0.231373, 1)
+polygon = PackedVector2Array(20, -6, 26.2, -1.9, 34, 1, 40.2, -0.5, 42, -7.6, 43, -16, 43, -16, 37.8, -17.3, 32.6, -17.9, 27.5, -14, 22.7, -9.8, 20, -6)
+antialiased = true
+
+[node name="HojaFrontal09Nervio" type="Line2D" parent="."]
+points = PackedVector2Array(20, -6, 24.4, -5.8, 30.7, -6.5, 36.4, -9.2, 39.9, -12.4, 43, -16)
+width = 1.3
+default_color = Color(0.458824, 0.588235, 0.301961, 1)
+joint_mode = 2
+begin_cap_mode = 2
+end_cap_mode = 2
+antialiased = true
+
+[node name="EspinalFrontalInferiorSombra" type="Line2D" parent="."]
+points = PackedVector2Array(-67, -13, -66, -13.9, -64.8, -15, -63.3, -16.5, -61.7, -18, -59.9, -19.7, -58, -21.4, -56, -23, -54, -24.6, -52, -25.9, -50, -27, -48, -27.9, -45.9, -28.8, -43.7, -29.7, -41.5, -30.4, -39.2, -31.1, -36.9, -31.6, -34.6, -32, -32.4, -32.2, -30.1, -32.2, -28, -32, -25.9, -31.5, -23.8, -30.6, -21.8, -29.4, -19.7, -28, -17.7, -26.6, -15.7, -25.1, -13.7, -23.7, -11.8, -22.5, -9.9, -21.6, -8, -21, -6.2, -20.8, -4.5, -20.8, -2.8, -21, -1.2, -21.3, 0.4, -21.8, 2.1, -22.4, 3.7, -23, 5.4, -23.7, 7.2, -24.4, 9, -25, 10.9, -25.7, 12.9, -26.7, 14.9, -27.7, 17, -28.9, 19.1, -30, 21.2, -31, 23.4, -31.9, 25.5, -32.6, 27.8, -33, 30, -33, 32.3, -32.6, 34.8, -31.8, 37.4, -30.8, 40.1, -29.5, 42.7, -28.1, 45.3, -26.6, 47.7, -25.1, 50, -23.6, 52.2, -22.2, 54, -21, 55.6, -19.9, 57.1, -18.7, 58.3, -17.5, 59.5, -16.4, 60.5, -15.2, 61.4, -14.2, 62.2, -13.2, 62.9, -12.3, 63.5, -11.6, 64, -11)
+width = 11.2
+default_color = Color(0.223529, 0.145098, 0.164706, 1)
+joint_mode = 2
+begin_cap_mode = 2
+end_cap_mode = 2
+antialiased = true
+
+[node name="EspinalFrontalInferiorCorteza" type="Line2D" parent="."]
+points = PackedVector2Array(-67, -13, -66, -13.9, -64.8, -15, -63.3, -16.5, -61.7, -18, -59.9, -19.7, -58, -21.4, -56, -23, -54, -24.6, -52, -25.9, -50, -27, -48, -27.9, -45.9, -28.8, -43.7, -29.7, -41.5, -30.4, -39.2, -31.1, -36.9, -31.6, -34.6, -32, -32.4, -32.2, -30.1, -32.2, -28, -32, -25.9, -31.5, -23.8, -30.6, -21.8, -29.4, -19.7, -28, -17.7, -26.6, -15.7, -25.1, -13.7, -23.7, -11.8, -22.5, -9.9, -21.6, -8, -21, -6.2, -20.8, -4.5, -20.8, -2.8, -21, -1.2, -21.3, 0.4, -21.8, 2.1, -22.4, 3.7, -23, 5.4, -23.7, 7.2, -24.4, 9, -25, 10.9, -25.7, 12.9, -26.7, 14.9, -27.7, 17, -28.9, 19.1, -30, 21.2, -31, 23.4, -31.9, 25.5, -32.6, 27.8, -33, 30, -33, 32.3, -32.6, 34.8, -31.8, 37.4, -30.8, 40.1, -29.5, 42.7, -28.1, 45.3, -26.6, 47.7, -25.1, 50, -23.6, 52.2, -22.2, 54, -21, 55.6, -19.9, 57.1, -18.7, 58.3, -17.5, 59.5, -16.4, 60.5, -15.2, 61.4, -14.2, 62.2, -13.2, 62.9, -12.3, 63.5, -11.6, 64, -11)
+width = 7.2
+default_color = Color(0.454902, 0.274510, 0.247059, 1)
+joint_mode = 2
+begin_cap_mode = 2
+end_cap_mode = 2
+antialiased = true
+
+[node name="EspinalFrontalInferiorReflejo" type="Line2D" parent="."]
+points = PackedVector2Array(-68.8, -14.8, -67.8, -15.7, -66.6, -16.8, -65.1, -18.3, -63.5, -19.8, -61.7, -21.5, -59.8, -23.2, -57.8, -24.8, -55.8, -26.4, -53.8, -27.7, -51.8, -28.8, -49.8, -29.7, -47.7, -30.6, -45.5, -31.5, -43.3, -32.2, -41, -32.9, -38.7, -33.4, -36.4, -33.8, -34.2, -34, -31.9, -34, -29.8, -33.8, -27.7, -33.3, -25.6, -32.4, -23.6, -31.2, -21.5, -29.8, -19.5, -28.4, -17.5, -26.9, -15.5, -25.5, -13.6, -24.3, -11.7, -23.4, -9.8, -22.8, -8, -22.6, -6.3, -22.6, -4.6, -22.8, -3, -23.1, -1.4, -23.6, 0.3, -24.2, 1.9, -24.8, 3.6, -25.5, 5.4, -26.2, 7.2, -26.8, 9.1, -27.5, 11.1, -28.5, 13.1, -29.5, 15.2, -30.7, 17.3, -31.8, 19.4, -32.8, 21.6, -33.7, 23.7, -34.4, 26, -34.8, 28.2, -34.8, 30.5, -34.4, 33, -33.6, 35.6, -32.6, 38.3, -31.3, 40.9, -29.9, 43.5, -28.4, 45.9, -26.9, 48.2, -25.4, 50.4, -24, 52.2, -22.8, 53.8, -21.7, 55.3, -20.5, 56.5, -19.3, 57.7, -18.2, 58.7, -17.1, 59.6, -16, 60.4, -15, 61.1, -14.1, 61.7, -13.4, 62.2, -12.8)
+width = 1.44
+default_color = Color(0.537255, 0.317647, 0.278431, 1)
+joint_mode = 2
+begin_cap_mode = 2
+end_cap_mode = 2
+antialiased = true
+
+[node name="EspinalFrontalInferiorEspina05Borde" type="Polygon2D" parent="."]
+color = Color(0.200000, 0.168627, 0.160784, 1)
+polygon = PackedVector2Array(-62.8, -17, -52.2, -11.2, -56.9, -22.4)
+antialiased = true
+
+[node name="EspinalFrontalInferiorEspina05Marfil" type="Polygon2D" parent="."]
+color = Color(0.878431, 0.811765, 0.666667, 1)
+polygon = PackedVector2Array(-61.9, -17.8, -53.4, -12.5, -57.8, -21.6)
+antialiased = true
+
+[node name="EspinalFrontalInferiorEspina13Borde" type="Polygon2D" parent="."]
+color = Color(0.200000, 0.168627, 0.160784, 1)
+polygon = PackedVector2Array(-47.5, -28.3, -39.8, -18.7, -39.9, -31)
+antialiased = true
+
+[node name="EspinalFrontalInferiorEspina13Marfil" type="Polygon2D" parent="."]
+color = Color(0.878431, 0.811765, 0.666667, 1)
+polygon = PackedVector2Array(-46.3, -28.7, -40.4, -20.3, -41.1, -30.6)
+antialiased = true
+
+[node name="EspinalFrontalInferiorEspina21Borde" type="Polygon2D" parent="."]
+color = Color(0.200000, 0.168627, 0.160784, 1)
+polygon = PackedVector2Array(-29.7, -32.8, -29, -22.3, -22.1, -30.2)
+antialiased = true
+
+[node name="EspinalFrontalInferiorEspina21Marfil" type="Polygon2D" parent="."]
+color = Color(0.878431, 0.811765, 0.666667, 1)
+polygon = PackedVector2Array(-28.6, -32.4, -28.5, -23.7, -23.3, -30.6)
+antialiased = true
+
+[node name="EspinalFrontalInferiorEspina29Borde" type="Polygon2D" parent="."]
+color = Color(0.200000, 0.168627, 0.160784, 1)
+polygon = PackedVector2Array(-13.6, -23, -13.2, -13.1, -6.2, -20.1)
+antialiased = true
+
+[node name="EspinalFrontalInferiorEspina29Marfil" type="Polygon2D" parent="."]
+color = Color(0.878431, 0.811765, 0.666667, 1)
+polygon = PackedVector2Array(-12.5, -22.6, -12.7, -14.3, -7.3, -20.5)
+antialiased = true
+
+[node name="EspinalFrontalInferiorEspina37Borde" type="Polygon2D" parent="."]
+color = Color(0.200000, 0.168627, 0.160784, 1)
+polygon = PackedVector2Array(-0, -21.6, 8.2, -11.7, 7.4, -24.5)
+antialiased = true
+
+[node name="EspinalFrontalInferiorEspina37Marfil" type="Polygon2D" parent="."]
+color = Color(0.878431, 0.811765, 0.666667, 1)
+polygon = PackedVector2Array(1.1, -22, 7.5, -13.4, 6.3, -24.1)
+antialiased = true
+
+[node name="EspinalFrontalInferiorEspina45Borde" type="Polygon2D" parent="."]
+color = Color(0.200000, 0.168627, 0.160784, 1)
+polygon = PackedVector2Array(15.5, -28.2, 22.8, -22.7, 22.6, -31.8)
+antialiased = true
+
+[node name="EspinalFrontalInferiorEspina45Marfil" type="Polygon2D" parent="."]
+color = Color(0.878431, 0.811765, 0.666667, 1)
+polygon = PackedVector2Array(16.6, -28.7, 22.3, -23.8, 21.6, -31.3)
+antialiased = true
+
+[node name="EspinalFrontalInferiorEspina53Borde" type="Polygon2D" parent="."]
+color = Color(0.200000, 0.168627, 0.160784, 1)
+polygon = PackedVector2Array(33.8, -32.4, 34.2, -23.4, 41.1, -29.2)
+antialiased = true
+
+[node name="EspinalFrontalInferiorEspina53Marfil" type="Polygon2D" parent="."]
+color = Color(0.878431, 0.811765, 0.666667, 1)
+polygon = PackedVector2Array(34.9, -31.9, 34.6, -24.5, 40, -29.7)
+antialiased = true
+
+[node name="EspinalFrontalInferiorEspina61Borde" type="Polygon2D" parent="."]
+color = Color(0.200000, 0.168627, 0.160784, 1)
+polygon = PackedVector2Array(52.4, -22.3, 50.3, -12.8, 58.8, -17.5)
+antialiased = true
+
+[node name="EspinalFrontalInferiorEspina61Marfil" type="Polygon2D" parent="."]
+color = Color(0.878431, 0.811765, 0.666667, 1)
+polygon = PackedVector2Array(53.4, -21.6, 51.1, -13.8, 57.9, -18.2)
+antialiased = true
+
+[node name="EspinalFrontalLateralSombra" type="Line2D" parent="."]
+points = PackedVector2Array(-38, -7, -38.3, -8, -38.7, -9.3, -39.2, -10.9, -39.8, -12.6, -40.3, -14.5, -40.8, -16.5, -41.2, -18.4, -41.4, -20.4, -41.3, -22.3, -41, -24, -40.3, -25.7, -39.4, -27.4, -38.3, -29.2, -37, -30.9, -35.5, -32.6, -34, -34.3, -32.4, -35.9, -30.9, -37.4, -29.4, -38.8, -28, -40, -26.6, -41.1, -25.2, -42.1, -23.7, -43, -22.2, -43.8, -20.7, -44.5, -19.3, -45.1, -17.9, -45.7, -16.8, -46.2, -15.8, -46.6, -15, -47)
+width = 10.8
+default_color = Color(0.223529, 0.145098, 0.164706, 1)
+joint_mode = 2
+begin_cap_mode = 2
+end_cap_mode = 2
+antialiased = true
+
+[node name="EspinalFrontalLateralCorteza" type="Line2D" parent="."]
+points = PackedVector2Array(-38, -7, -38.3, -8, -38.7, -9.3, -39.2, -10.9, -39.8, -12.6, -40.3, -14.5, -40.8, -16.5, -41.2, -18.4, -41.4, -20.4, -41.3, -22.3, -41, -24, -40.3, -25.7, -39.4, -27.4, -38.3, -29.2, -37, -30.9, -35.5, -32.6, -34, -34.3, -32.4, -35.9, -30.9, -37.4, -29.4, -38.8, -28, -40, -26.6, -41.1, -25.2, -42.1, -23.7, -43, -22.2, -43.8, -20.7, -44.5, -19.3, -45.1, -17.9, -45.7, -16.8, -46.2, -15.8, -46.6, -15, -47)
+width = 6.8
+default_color = Color(0.454902, 0.274510, 0.247059, 1)
+joint_mode = 2
+begin_cap_mode = 2
+end_cap_mode = 2
+antialiased = true
+
+[node name="EspinalFrontalLateralReflejo" type="Line2D" parent="."]
+points = PackedVector2Array(-39.8, -8.8, -40.1, -9.8, -40.5, -11.1, -41, -12.7, -41.6, -14.4, -42.1, -16.3, -42.6, -18.3, -43, -20.2, -43.2, -22.2, -43.1, -24.1, -42.8, -25.8, -42.1, -27.5, -41.2, -29.2, -40.1, -31, -38.8, -32.7, -37.3, -34.4, -35.8, -36.1, -34.2, -37.7, -32.7, -39.2, -31.2, -40.6, -29.8, -41.8, -28.4, -42.9, -27, -43.9, -25.5, -44.8, -24, -45.6, -22.5, -46.3, -21.1, -46.9, -19.7, -47.5, -18.6, -48, -17.6, -48.4, -16.8, -48.8)
+width = 1.4
+default_color = Color(0.537255, 0.317647, 0.278431, 1)
+joint_mode = 2
+begin_cap_mode = 2
+end_cap_mode = 2
+antialiased = true
+
+[node name="EspinalFrontalLateralEspina05Borde" type="Polygon2D" parent="."]
+color = Color(0.200000, 0.168627, 0.160784, 1)
+polygon = PackedVector2Array(-39.2, -10.6, -28.6, -17.7, -41.4, -18.4)
+antialiased = true
+
+[node name="EspinalFrontalLateralEspina05Marfil" type="Polygon2D" parent="."]
+color = Color(0.878431, 0.811765, 0.666667, 1)
+polygon = PackedVector2Array(-39.6, -11.8, -30.4, -17.2, -41.1, -17.2)
+antialiased = true
+
+[node name="EspinalFrontalLateralEspina12Borde" type="Polygon2D" parent="."]
+color = Color(0.200000, 0.168627, 0.160784, 1)
+polygon = PackedVector2Array(-41.5, -24, -31.8, -22.8, -37.4, -30.8)
+antialiased = true
+
+[node name="EspinalFrontalLateralEspina12Marfil" type="Polygon2D" parent="."]
+color = Color(0.878431, 0.811765, 0.666667, 1)
+polygon = PackedVector2Array(-40.9, -25, -32.9, -23.5, -38, -29.8)
+antialiased = true
+
+[node name="EspinalFrontalLateralEspina19Borde" type="Polygon2D" parent="."]
+color = Color(0.200000, 0.168627, 0.160784, 1)
+polygon = PackedVector2Array(-32.3, -36.1, -21.1, -29.7, -26.4, -41.5)
+antialiased = true
+
+[node name="EspinalFrontalLateralEspina19Marfil" type="Polygon2D" parent="."]
+color = Color(0.878431, 0.811765, 0.666667, 1)
+polygon = PackedVector2Array(-31.4, -36.9, -22.3, -31.1, -27.3, -40.7)
+antialiased = true
+
+[node name="EspinalFrontalLateralEspina26Borde" type="Polygon2D" parent="."]
+color = Color(0.200000, 0.168627, 0.160784, 1)
+polygon = PackedVector2Array(-22.9, -43.5, -14.8, -34.8, -15.6, -46.7)
+antialiased = true
+
+[node name="EspinalFrontalLateralEspina26Marfil" type="Polygon2D" parent="."]
+color = Color(0.878431, 0.811765, 0.666667, 1)
+polygon = PackedVector2Array(-21.8, -44, -15.4, -36.4, -16.7, -46.3)
+antialiased = true
+
+[node name="BroteSuperior00Borde" type="Polygon2D" parent="."]
+color = Color(0.094118, 0.172549, 0.145098, 1)
+polygon = PackedVector2Array(-47, -43, -51, -49.2, -57.5, -55.3, -64.6, -56.9, -70.4, -52.3, -76, -46, -76, -46, -71.4, -42.8, -66.4, -40, -59, -40.7, -51.8, -41.6, -47, -43)
+antialiased = true
+
+[node name="BroteSuperior00Hoja" type="Polygon2D" parent="."]
+color = Color(0.349020, 0.482353, 0.266667, 1)
+polygon = PackedVector2Array(-49, -44, -53, -50.2, -59.5, -56.3, -66.6, -57.9, -72.4, -53.3, -78, -47, -78, -47, -73.4, -43.8, -68.4, -41, -61, -41.7, -53.8, -42.6, -49, -44)
+antialiased = true
+
+[node name="BroteSuperior00Nervio" type="Line2D" parent="."]
+points = PackedVector2Array(-49, -44, -53.4, -46.4, -60.2, -49, -67.5, -49.5, -72.9, -48.5, -78, -47)
+width = 1.3
+default_color = Color(0.552941, 0.650980, 0.352941, 1)
+joint_mode = 2
+begin_cap_mode = 2
+end_cap_mode = 2
+antialiased = true
+
+[node name="BroteSuperior01Borde" type="Polygon2D" parent="."]
+color = Color(0.094118, 0.172549, 0.145098, 1)
+polygon = PackedVector2Array(-37, -67, -34.2, -72.7, -32.5, -79.7, -34.6, -84.9, -40.7, -85.9, -48, -86, -48, -86, -48, -81.7, -47.6, -77.4, -43.7, -73.3, -40, -69.3, -37, -67)
+antialiased = true
+
+[node name="BroteSuperior01Hoja" type="Polygon2D" parent="."]
+color = Color(0.349020, 0.482353, 0.266667, 1)
+polygon = PackedVector2Array(-39, -68, -36.2, -73.7, -34.5, -80.7, -36.6, -85.9, -42.7, -86.9, -50, -87, -50, -87, -50, -82.7, -49.6, -78.4, -45.7, -74.3, -42, -70.3, -39, -68)
+antialiased = true
+
+[node name="BroteSuperior01Nervio" type="Line2D" parent="."]
+points = PackedVector2Array(-39, -68, -39.1, -72, -40.1, -77.5, -43.1, -82.1, -46.4, -84.8, -50, -87)
+width = 1.3
+default_color = Color(0.552941, 0.650980, 0.352941, 1)
+joint_mode = 2
+begin_cap_mode = 2
+end_cap_mode = 2
+antialiased = true
+
+[node name="BroteSuperior02Borde" type="Polygon2D" parent="."]
+color = Color(0.094118, 0.172549, 0.145098, 1)
+polygon = PackedVector2Array(15, -77, 21.5, -77.3, 28.6, -79.2, 32.2, -83.6, 29.8, -89.5, 26, -96, 26, -96, 22, -94, 18.3, -91.6, 16.7, -86.1, 15.3, -80.9, 15, -77)
+antialiased = true
+
+[node name="BroteSuperior02Hoja" type="Polygon2D" parent="."]
+color = Color(0.349020, 0.482353, 0.266667, 1)
+polygon = PackedVector2Array(16, -78, 22.5, -78.3, 29.6, -80.2, 33.2, -84.6, 30.8, -90.5, 27, -97, 27, -97, 23, -95, 19.3, -92.6, 17.7, -87.1, 16.3, -81.9, 16, -78)
+antialiased = true
+
+[node name="BroteSuperior02Nervio" type="Line2D" parent="."]
+points = PackedVector2Array(16, -78, 19.4, -80.1, 23.7, -83.7, 26.2, -88.6, 26.9, -92.7, 27, -97)
+width = 1.3
+default_color = Color(0.552941, 0.650980, 0.352941, 1)
+joint_mode = 2
+begin_cap_mode = 2
+end_cap_mode = 2
+antialiased = true
+
+[node name="BroteSuperior03Borde" type="Polygon2D" parent="."]
+color = Color(0.094118, 0.172549, 0.145098, 1)
+polygon = PackedVector2Array(42, -63, 49.2, -61.5, 58.2, -61.8, 65.2, -65.6, 67.1, -72.8, 68, -81, 68, -81, 62.3, -79.7, 56.7, -77.9, 50.9, -72.4, 45.3, -67.1, 42, -63)
+antialiased = true
+
+[node name="BroteSuperior03Hoja" type="Polygon2D" parent="."]
+color = Color(0.349020, 0.482353, 0.266667, 1)
+polygon = PackedVector2Array(43, -64, 50.2, -62.5, 59.2, -62.8, 66.2, -66.6, 68.1, -73.8, 69, -82, 69, -82, 63.3, -80.7, 57.7, -78.9, 51.9, -73.4, 46.3, -68.1, 43, -64)
+antialiased = true
+
+[node name="BroteSuperior03Nervio" type="Line2D" parent="."]
+points = PackedVector2Array(43, -64, 48.3, -65.3, 55.6, -68.1, 61.9, -72.8, 65.7, -77.3, 69, -82)
+width = 1.3
+default_color = Color(0.552941, 0.650980, 0.352941, 1)
+joint_mode = 2
+begin_cap_mode = 2
+end_cap_mode = 2
+antialiased = true
+
+[node name="BroteSuperior04Borde" type="Polygon2D" parent="."]
+color = Color(0.094118, 0.172549, 0.145098, 1)
+polygon = PackedVector2Array(51, -39, 56.7, -35, 64.3, -32, 70.8, -33.2, 73.7, -39.4, 76, -47, 76, -47, 71, -48, 65.9, -48.4, 60.1, -45.1, 54.5, -41.9, 51, -39)
+antialiased = true
+
+[node name="BroteSuperior04Hoja" type="Polygon2D" parent="."]
+color = Color(0.349020, 0.482353, 0.266667, 1)
+polygon = PackedVector2Array(52, -40, 57.7, -36, 65.3, -33, 71.8, -34.2, 74.7, -40.4, 77, -48, 77, -48, 72, -49, 66.9, -49.4, 61.1, -46.1, 55.5, -42.9, 52, -40)
+antialiased = true
+
+[node name="BroteSuperior04Nervio" type="Line2D" parent="."]
+points = PackedVector2Array(52, -40, 56.6, -39.4, 63.2, -39.6, 69.3, -41.8, 73.4, -44.7, 77, -48)
+width = 1.3
+default_color = Color(0.552941, 0.650980, 0.352941, 1)
+joint_mode = 2
+begin_cap_mode = 2
+end_cap_mode = 2
+antialiased = true
+
+[node name="EspinaSilueta00Borde" type="Polygon2D" parent="."]
+color = Color(0.200000, 0.168627, 0.160784, 1)
+polygon = PackedVector2Array(-66.2, -57.8, -79.5, -65.7, -71.8, -52.2)
+antialiased = true
+
+[node name="EspinaSilueta00Marfil" type="Polygon2D" parent="."]
+color = Color(0.878431, 0.811765, 0.666667, 1)
+polygon = PackedVector2Array(-67, -57, -78, -64.1, -71, -53)
+antialiased = true
+
+[node name="EspinaSilueta01Borde" type="Polygon2D" parent="."]
+color = Color(0.200000, 0.168627, 0.160784, 1)
+polygon = PackedVector2Array(-46.4, -82.8, -56.2, -93.5, -53.6, -79.2)
+antialiased = true
+
+[node name="EspinaSilueta01Marfil" type="Polygon2D" parent="."]
+color = Color(0.878431, 0.811765, 0.666667, 1)
+polygon = PackedVector2Array(-47.5, -82.2, -55.3, -91.7, -52.5, -79.8)
+antialiased = true
+
+[node name="EspinaSilueta02Borde" type="Polygon2D" parent="."]
+color = Color(0.200000, 0.168627, 0.160784, 1)
+polygon = PackedVector2Array(-26.1, -92.8, -33.5, -108.6, -33.9, -91.2)
+antialiased = true
+
+[node name="EspinaSilueta02Marfil" type="Polygon2D" parent="."]
+color = Color(0.878431, 0.811765, 0.666667, 1)
+polygon = PackedVector2Array(-27.3, -92.6, -33, -106.1, -32.7, -91.4)
+antialiased = true
+
+[node name="EspinaSilueta03Borde" type="Polygon2D" parent="."]
+color = Color(0.200000, 0.168627, 0.160784, 1)
+polygon = PackedVector2Array(-0, -95.7, -2.7, -111.9, -8, -96.3)
+antialiased = true
+
+[node name="EspinaSilueta03Marfil" type="Polygon2D" parent="."]
+color = Color(0.878431, 0.811765, 0.666667, 1)
+polygon = PackedVector2Array(-1.2, -95.8, -2.9, -109.6, -6.8, -96.2)
+antialiased = true
+
+[node name="EspinaSilueta04Borde" type="Polygon2D" parent="."]
+color = Color(0.200000, 0.168627, 0.160784, 1)
+polygon = PackedVector2Array(27.7, -90.4, 30.2, -106.7, 20.3, -93.6)
+antialiased = true
+
+[node name="EspinaSilueta04Marfil" type="Polygon2D" parent="."]
+color = Color(0.878431, 0.811765, 0.666667, 1)
+polygon = PackedVector2Array(26.6, -90.9, 29.3, -104.5, 21.4, -93.1)
+antialiased = true
+
+[node name="EspinaSilueta05Borde" type="Polygon2D" parent="."]
+color = Color(0.200000, 0.168627, 0.160784, 1)
+polygon = PackedVector2Array(50.9, -77.3, 59.6, -92.4, 45.1, -82.7)
+antialiased = true
+
+[node name="EspinaSilueta05Marfil" type="Polygon2D" parent="."]
+color = Color(0.878431, 0.811765, 0.666667, 1)
+polygon = PackedVector2Array(50, -78.1, 57.9, -90.6, 46, -81.9)
+antialiased = true
+
+[node name="EspinaSilueta06Borde" type="Polygon2D" parent="."]
+color = Color(0.200000, 0.168627, 0.160784, 1)
+polygon = PackedVector2Array(71.8, -55.4, 85.2, -66.7, 68.2, -62.6)
+antialiased = true
+
+[node name="EspinaSilueta06Marfil" type="Polygon2D" parent="."]
+color = Color(0.878431, 0.811765, 0.666667, 1)
+polygon = PackedVector2Array(71.3, -56.5, 82.9, -65.5, 68.7, -61.5)
+antialiased = true
+
+[node name="EspinaSilueta07Borde" type="Polygon2D" parent="."]
+color = Color(0.200000, 0.168627, 0.160784, 1)
+polygon = PackedVector2Array(78.8, -31.1, 91.7, -37.6, 77.2, -38.9)
+antialiased = true
+
+[node name="EspinaSilueta07Marfil" type="Polygon2D" parent="."]
+color = Color(0.878431, 0.811765, 0.666667, 1)
+polygon = PackedVector2Array(78.5, -32.3, 89.7, -37.2, 77.5, -37.7)
+antialiased = true
+
+[node name="EspinaSilueta08Borde" type="Polygon2D" parent="."]
+color = Color(0.200000, 0.168627, 0.160784, 1)
+polygon = PackedVector2Array(-75, -35.9, -89.6, -35.3, -77, -28.1)
+antialiased = true
+
+[node name="EspinaSilueta08Marfil" type="Polygon2D" parent="."]
+color = Color(0.878431, 0.811765, 0.666667, 1)
+polygon = PackedVector2Array(-75.3, -34.7, -87.6, -34.8, -76.7, -29.3)
+antialiased = true
+
+[node name="EspinaSilueta09Borde" type="Polygon2D" parent="."]
+color = Color(0.200000, 0.168627, 0.160784, 1)
+polygon = PackedVector2Array(-68, -16.9, -78.7, -10.1, -66, -9.1)
+antialiased = true
+
+[node name="EspinaSilueta09Marfil" type="Polygon2D" parent="."]
+color = Color(0.878431, 0.811765, 0.666667, 1)
+polygon = PackedVector2Array(-67.7, -15.7, -76.9, -10.6, -66.3, -10.3)
+antialiased = true
+
+[node name="EspinaSilueta10Borde" type="Polygon2D" parent="."]
+color = Color(0.200000, 0.168627, 0.160784, 1)
+polygon = PackedVector2Array(71.1, -10.1, 83.7, -11.4, 72.9, -17.9)
+antialiased = true
+
+[node name="EspinaSilueta10Marfil" type="Polygon2D" parent="."]
+color = Color(0.878431, 0.811765, 0.666667, 1)
+polygon = PackedVector2Array(71.4, -11.3, 82, -11.8, 72.6, -16.7)
+antialiased = true
+
+[node name="MotaVerde01" type="Polygon2D" parent="."]
+color = Color(0.380392, 0.490196, 0.266667, 1)
+polygon = PackedVector2Array(21.7, -70.4, 23.4, -71.3, 24.5, -70.4, 23.4, -69.1)
+antialiased = true
+
+[node name="MotaVerde02" type="Polygon2D" parent="."]
+color = Color(0.145098, 0.215686, 0.156863, 1)
+polygon = PackedVector2Array(-53.4, -49.1, -51.3, -50.3, -50, -49.1, -51.3, -47.5)
+antialiased = true
+
+[node name="MotaVerde03" type="Polygon2D" parent="."]
+color = Color(0.635294, 0.635294, 0.376471, 1)
+polygon = PackedVector2Array(45, -17.9, 46.6, -18.8, 47.6, -17.9, 46.6, -16.7)
+antialiased = true
+
+[node name="MotaVerde04" type="Polygon2D" parent="."]
+color = Color(0.513725, 0.584314, 0.352941, 1)
+polygon = PackedVector2Array(-19.3, -19.9, -17.9, -20.6, -17.1, -19.9, -17.9, -18.8)
+antialiased = true
+
+[node name="MotaVerde05" type="Polygon2D" parent="."]
+color = Color(0.380392, 0.490196, 0.266667, 1)
+polygon = PackedVector2Array(-42.8, -51.1, -41.1, -52.1, -40, -51.1, -41.1, -49.8)
+antialiased = true
+
+[node name="MotaVerde06" type="Polygon2D" parent="."]
+color = Color(0.145098, 0.215686, 0.156863, 1)
+polygon = PackedVector2Array(-41.5, -47.3, -39.5, -48.5, -38.3, -47.3, -39.5, -45.8)
+antialiased = true
+
+[node name="MotaVerde07" type="Polygon2D" parent="."]
+color = Color(0.635294, 0.635294, 0.376471, 1)
+polygon = PackedVector2Array(-33, -9.7, -31, -10.8, -29.8, -9.7, -31, -8.2)
+antialiased = true
+
+[node name="MotaVerde08" type="Polygon2D" parent="."]
+color = Color(0.513725, 0.584314, 0.352941, 1)
+polygon = PackedVector2Array(17.2, -59.9, 19.8, -61.3, 21.3, -59.9, 19.8, -57.9)
+antialiased = true
+
+[node name="MotaVerde10" type="Polygon2D" parent="."]
+color = Color(0.145098, 0.215686, 0.156863, 1)
+polygon = PackedVector2Array(1.9, -11.3, 3.6, -12.2, 4.7, -11.3, 3.6, -9.9)
+antialiased = true
+
+[node name="MotaVerde11" type="Polygon2D" parent="."]
+color = Color(0.635294, 0.635294, 0.376471, 1)
+polygon = PackedVector2Array(-23.3, -28.7, -20.8, -30.1, -19.3, -28.7, -20.8, -26.8)
+antialiased = true
+
+[node name="MotaVerde12" type="Polygon2D" parent="."]
+color = Color(0.513725, 0.584314, 0.352941, 1)
+polygon = PackedVector2Array(-21.7, -28.3, -20.1, -29.2, -19.1, -28.3, -20.1, -27)
+antialiased = true
+
+[node name="MotaVerde13" type="Polygon2D" parent="."]
+color = Color(0.380392, 0.490196, 0.266667, 1)
+polygon = PackedVector2Array(-47.7, -41.5, -45.5, -42.8, -44.1, -41.5, -45.5, -39.8)
+antialiased = true
+
+[node name="MotaVerde14" type="Polygon2D" parent="."]
+color = Color(0.145098, 0.215686, 0.156863, 1)
+polygon = PackedVector2Array(44.1, -11.4, 45.6, -12.3, 46.5, -11.4, 45.6, -10.3)
+antialiased = true
+
+[node name="MotaVerde17" type="Polygon2D" parent="."]
+color = Color(0.380392, 0.490196, 0.266667, 1)
+polygon = PackedVector2Array(39.4, -61.8, 40.6, -62.4, 41.3, -61.8, 40.6, -60.8)
+antialiased = true
+
+[node name="MotaVerde18" type="Polygon2D" parent="."]
+color = Color(0.145098, 0.215686, 0.156863, 1)
+polygon = PackedVector2Array(-37.6, -56.9, -36.3, -57.6, -35.6, -56.9, -36.3, -55.9)
+antialiased = true
+
+[node name="MotaVerde19" type="Polygon2D" parent="."]
+color = Color(0.635294, 0.635294, 0.376471, 1)
+polygon = PackedVector2Array(47.5, -17.8, 49.9, -19.2, 51.3, -17.8, 49.9, -16)
+antialiased = true
+
+[node name="MotaVerde20" type="Polygon2D" parent="."]
+color = Color(0.513725, 0.584314, 0.352941, 1)
+polygon = PackedVector2Array(40.8, -67.9, 42.9, -69.1, 44.1, -67.9, 42.9, -66.4)
+antialiased = true
+
+[node name="MotaVerde21" type="Polygon2D" parent="."]
+color = Color(0.380392, 0.490196, 0.266667, 1)
+polygon = PackedVector2Array(37.3, -53.7, 39.1, -54.7, 40.2, -53.7, 39.1, -52.3)
+antialiased = true
+
+[node name="MotaVerde22" type="Polygon2D" parent="."]
+color = Color(0.145098, 0.215686, 0.156863, 1)
+polygon = PackedVector2Array(-36, -45.2, -34.2, -46.2, -33.1, -45.2, -34.2, -43.9)
+antialiased = true
+
+[node name="MotaVerde23" type="Polygon2D" parent="."]
+color = Color(0.635294, 0.635294, 0.376471, 1)
+polygon = PackedVector2Array(-43.5, -67.7, -42.2, -68.4, -41.5, -67.7, -42.2, -66.8)
+antialiased = true
+

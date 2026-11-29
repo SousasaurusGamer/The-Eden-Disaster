@@ -9,10 +9,14 @@
 [ext_resource type="PackedScene" uid="uid://jffie53pn3fb" path="res://scenes/props/estanteria_refugio.tscn" id="6_qyd2l"]
 [ext_resource type="PackedScene" uid="uid://cnskv3ubhq2be" path="res://scenes/props/foco_colgante.tscn" id="8_7o2m7"]
 [ext_resource type="PackedScene" path="res://scenes/props/mesa_investigacion.tscn" id="8_77qpt"]
+[ext_resource type="Texture2D" uid="uid://dg5hpb6aekr4n" path="res://scenes/npc/María.png" id="8_l8p63"]
+[ext_resource type="Texture2D" uid="uid://duvaktap62wvf" path="res://scenes/npc/Marcus.png" id="9_1b1ya"]
+[ext_resource type="Texture2D" uid="uid://cdefi6g1i3qbm" path="res://scenes/npc/Dr. Elena.png" id="10_ju721"]
 [ext_resource type="PackedScene" path="res://scenes/props/puerta_refugio_reforzada.tscn" id="11_2xutp"]
 [ext_resource type="PackedScene" uid="uid://sraeciu0wnxt" path="res://scenes/npc/npc_refugio.tscn" id="12_2xutp"]
 [ext_resource type="PackedScene" uid="uid://7ylw67e5mkw3" path="res://scenes/props/nota_recuerdo.tscn" id="12_ec8m4"]
 [ext_resource type="Texture2D" uid="uid://cnhsmtuiaacgt" path="res://assets/recuerdos/Informe E-01 Alerta Biológica.png" id="13_2xutp"]
+[ext_resource type="Script" uid="uid://bnuileaqaksf6" path="res://scripts/generador_cajas_refugio.gd" id="14_tm8h7"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_op1xx"]
 size = Vector2(1412, 86)
@@ -52,11 +56,12 @@ debug_color = Color(0, 0.6, 0.69803923, 0)
 
 [node name="Steve" parent="." unique_id=1515212709 instance=ExtResource("1_bni87")]
 z_index = 5
-position = Vector2(100, 600)
+position = Vector2(82, 557)
 
 [node name="Camera2D" parent="Steve" index="3" unique_id=1693207895]
-limit_right = 1368
-limit_bottom = 658
+limit_top = 9
+limit_right = 1369
+limit_bottom = 657
 
 [node name="HUD" parent="." unique_id=265695125 instance=ExtResource("2_xdkps")]
 
@@ -65,6 +70,7 @@ z_index = -2
 position = Vector2(1235, 498)
 script = ExtResource("4_3chtq")
 destination_scene = "uid://bwvrs6sy8y8jf"
+texto_aviso = "PRESS E TO ENTER"
 
 [node name="ColorRect2" type="ColorRect" parent="SalidaRefugio" unique_id=1846252287]
 z_index = -2
@@ -84,13 +90,13 @@ shape = SubResource("RectangleShape2D_3chtq")
 position = Vector2(766, 613)
 
 [node name="FocoColgante" parent="Focos" unique_id=447179231 instance=ExtResource("8_7o2m7")]
-position = Vector2(-530, -586)
+position = Vector2(-547, -640)
 
 [node name="FocoColgante2" parent="Focos" unique_id=1303109907 instance=ExtResource("8_7o2m7")]
 position = Vector2(-93, -590)
 
 [node name="FocoColgante3" parent="Focos" unique_id=1703567903 instance=ExtResource("8_7o2m7")]
-position = Vector2(246, -748)
+position = Vector2(348, -587)
 
 [node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=2050378800]
 
@@ -101,12 +107,11 @@ shape = SubResource("RectangleShape2D_887tc")
 [node name="StaticBody2D2" type="StaticBody2D" parent="." unique_id=1151456823]
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D2" unique_id=1072035211]
-position = Vector2(1385, 332)
+position = Vector2(1384, 342)
 shape = SubResource("RectangleShape2D_887tc")
 
 [node name="Maria" parent="." unique_id=88952096 instance=ExtResource("12_2xutp")]
 position = Vector2(382, 567)
-nombre_npc = "Maria"
 dialogo = "Hola... No te había visto antes por aquí.
 ¿Cómo te llamas?
 ¿Steve? Mucho gusto.
@@ -115,6 +120,23 @@ Cuando comenzó el desastre, mi familia y yo intentamos escapar.
 Una de esas plantas mutantes nos encontró.
 Yo conseguí sobrevivir, pero mi familia no.
 Por favor, Steve... ten cuidado ahí fuera."
+
+[node name="María" type="Sprite2D" parent="Maria/Visual" parent_id_path=PackedInt32Array(88952096, 969831866) index="0" unique_id=811632505]
+position = Vector2(7.3575068, -61.148766)
+scale = Vector2(0.10935371, 0.114698246)
+texture = ExtResource("8_l8p63")
+
+[node name="Cabeza" parent="Maria/Visual" parent_id_path=PackedInt32Array(88952096, 969831866) index="1" unique_id=1747234906]
+visible = false
+
+[node name="Cuerpo" parent="Maria/Visual" parent_id_path=PackedInt32Array(88952096, 969831866) index="2" unique_id=580883668]
+visible = false
+
+[node name="Piernas" parent="Maria/Visual" parent_id_path=PackedInt32Array(88952096, 969831866) index="3" unique_id=344228224]
+visible = false
+
+[node name="CollisionShape2D" parent="Maria" index="1" unique_id=1343540110]
+position = Vector2(10, -38)
 
 [node name="Marcus" parent="." unique_id=1064914055 instance=ExtResource("12_2xutp")]
 position = Vector2(1065, 561)
@@ -127,6 +149,20 @@ Intenté salvarlo, pero no pude.
 Desde entonces protejo este refugio.
 Puedes quedarte, pero no causes problemas.
 Y ten cuidado ahí fuera, Steve."
+
+[node name="Marcus2" type="Sprite2D" parent="Marcus/Visual" parent_id_path=PackedInt32Array(1064914055, 969831866) index="0" unique_id=1060387491]
+position = Vector2(2.4999983, -88.562515)
+scale = Vector2(0.14355461, 0.12296549)
+texture = ExtResource("9_1b1ya")
+
+[node name="Cabeza" parent="Marcus/Visual" parent_id_path=PackedInt32Array(1064914055, 969831866) index="1" unique_id=1747234906]
+visible = false
+
+[node name="Cuerpo" parent="Marcus/Visual" parent_id_path=PackedInt32Array(1064914055, 969831866) index="2" unique_id=580883668]
+visible = false
+
+[node name="Piernas" parent="Marcus/Visual" parent_id_path=PackedInt32Array(1064914055, 969831866) index="3" unique_id=344228224]
+visible = false
 
 [node name="Elena" parent="." unique_id=1747372533 instance=ExtResource("12_2xutp")]
 position = Vector2(702, 561)
@@ -142,6 +178,20 @@ Tal vez recuerdes quién eras realmente.
 Y si encuentras algo del Proyecto Edén, avísame.
 "
 
+[node name="Dr_Elena" type="Sprite2D" parent="Elena/Visual" parent_id_path=PackedInt32Array(1747372533, 969831866) index="0" unique_id=1867718160]
+position = Vector2(-2.5000095, -70.00003)
+scale = Vector2(0.13183592, 0.10807294)
+texture = ExtResource("10_ju721")
+
+[node name="Cabeza" parent="Elena/Visual" parent_id_path=PackedInt32Array(1747372533, 969831866) index="1" unique_id=1747234906]
+visible = false
+
+[node name="Cuerpo" parent="Elena/Visual" parent_id_path=PackedInt32Array(1747372533, 969831866) index="2" unique_id=580883668]
+visible = false
+
+[node name="Piernas" parent="Elena/Visual" parent_id_path=PackedInt32Array(1747372533, 969831866) index="3" unique_id=344228224]
+visible = false
+
 [node name="MesaInvestigacionElena" parent="." unique_id=315156142 instance=ExtResource("8_77qpt")]
 z_index = -1
 position = Vector2(825, 568)
@@ -155,7 +205,7 @@ z_index = -1
 position = Vector2(221, 576)
 
 [node name="PuertaRefugioReforzada" parent="." unique_id=1352788613 instance=ExtResource("11_2xutp")]
-position = Vector2(1252, 564)
+position = Vector2(1254, 575)
 
 [node name="InformeE01" parent="." unique_id=875965010 instance=ExtResource("12_ec8m4")]
 position = Vector2(847, 515.99994)
@@ -194,5 +244,11 @@ color = Color(0.20392157, 0.36862746, 0.3137255, 1)
 [node name="CollisionShape2D" parent="InformeE01" index="1" unique_id=463882369]
 position = Vector2(1.0327747, -1.983223)
 
+[node name="GeneradorCajas" type="Node2D" parent="." unique_id=954964468]
+script = ExtResource("14_tm8h7")
+
 [editable path="Steve"]
+[editable path="Maria"]
+[editable path="Marcus"]
+[editable path="Elena"]
 [editable path="InformeE01"]

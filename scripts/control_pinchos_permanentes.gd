@@ -17,8 +17,16 @@ var ataques_creados: bool = false
 
 
 func _ready() -> void:
-	if jefe == null:
-		jefe = get_parent().get_node_or_null("JefePlanta")
+	if not is_instance_valid(jefe):
+		var escena = get_tree().current_scene
+
+		if escena != null:
+			jefe = escena.get_node_or_null("JefePlanta") as Node2D
+
+	if is_instance_valid(jefe):
+		print("Control de pinchos permanentes conectado")
+	else:
+		push_warning("No se encontro JefePlanta")
 
 
 func _process(_delta: float) -> void:
@@ -28,6 +36,10 @@ func _process(_delta: float) -> void:
 	if not is_instance_valid(jefe):
 		return
 
+	if jefe.get("derrotado") == true:
+		return
+
+	# Activar solamente en fase 2
 	if jefe.get("fase") == 2:
 		ataques_creados = true
 		cubrir_suelo_con_pinchos()

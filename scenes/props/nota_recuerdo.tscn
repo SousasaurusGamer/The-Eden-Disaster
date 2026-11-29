@@ -25,12 +25,12 @@ offset_bottom = -17.0
 color = Color(0.4627451, 0.35686275, 0.23529412, 1)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=463882369]
-position = Vector2(0, -25)
+position = Vector2(-0.03289956, 1.9997311)
 shape = SubResource("RectangleShape2D_op1xx")
 
 [node name="Aviso" type="Label" parent="." unique_id=550701628]
-offset_left = -95.0
-offset_top = -75.0
-offset_right = 83.0
-offset_bottom = -52.0
+offset_left = -90.247444
+offset_top = -46.490837
+offset_right = 87.752556
+offset_bottom = -23.490837
 text = "PRESIONA E PARA LEER"
