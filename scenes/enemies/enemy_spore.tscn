@@ -99,7 +99,7 @@ animations = [{
 radius = 4.25
 
 [node name="EnemySpore" type="Area2D" unique_id=647333233]
-scale = Vector2(4, 4)
+scale = Vector2(3, 3)
 collision_layer = 16
 script = ExtResource("1_62db7")
 
