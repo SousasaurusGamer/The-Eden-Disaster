@@ -1,6 +1,6 @@
 [gd_scene format=4 uid="uid://cap31o2f8dawg"]
 
-[ext_resource type="PackedScene" path="res://scenes/props/fondo_laboratorio_ruinas.tscn" id="1_5y7tf"]
+[ext_resource type="PackedScene" uid="uid://xoudh27hpayn" path="res://scenes/props/fondo_laboratorio_ruinas.tscn" id="1_5y7tf"]
 [ext_resource type="PackedScene" uid="uid://dxbq7pncklnoo" path="res://scenes/ui/hud.tscn" id="1_xbuhi"]
 [ext_resource type="PackedScene" uid="uid://bs4wjh4g2wxnf" path="res://scenes/player/steve.tscn" id="2_gkwyn"]
 [ext_resource type="PackedScene" uid="uid://bhjhv3042iaxg" path="res://scenes/enemies/plant_enemy.tscn" id="3_drsfp"]
@@ -112,21 +112,20 @@ shape = SubResource("RectangleShape2D_kmatr")
 
 [node name="NotaRecuerdo" parent="." unique_id=875965010 instance=ExtResource("10_a668s")]
 position = Vector2(1239, 492)
-contenido = "Registro de investigación 001.
+titulo_nota = "FILE 001 - PROJECT EDEN"
+contenido = "Research Log 001.
 
-Elena y yo comenzamos el Proyecto Edén con un solo objetivo: restaurar la naturaleza.
+Elena and I started Project Eden with one goal: to restore nature.
 
-Las primeras pruebas fueron un éxito.
+The first experiments were successful.
 
-Pero durante el experimento final, algo salió mal.
+But during the final experiment, something went wrong.
 
-Las plantas comenzaron a crecer sin control.
-
-"
+The plants began growing out of control."
 imagen_recuerdo = ExtResource("11_avfp2")
-pensamiento_steve = "Recuerdo las alarmas, los gritos y una luz verde...
-Después de eso, todo está borroso.
-¿Por qué no puedo recordar qué ocurrió?"
+pensamiento_steve = "I remember the alarms, the screams, and a green light...
+After that, everything is a blur.
+Why can't I remember what happened?"
 
 [node name="Decoracion" type="Node2D" parent="." unique_id=1368775906]
 z_index = -3

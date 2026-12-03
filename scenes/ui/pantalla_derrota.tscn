@@ -148,7 +148,6 @@ grow_horizontal = 2
 grow_vertical = 2
 
 [node name="Fondo" type="ColorRect" parent="Pantalla" unique_id=1317610671]
-visible = false
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -159,9 +158,22 @@ mouse_filter = 2
 color = Color(0.043137256, 0.09019608, 0.1254902, 0.9019608)
 
 [node name="FondoDerrota" type="Sprite2D" parent="Pantalla" unique_id=354412613]
+visible = false
 position = Vector2(576, 324)
 scale = Vector2(0.6889952, 0.6886291)
 texture = ExtResource("2_wg20l")
+
+[node name="FondoAdaptado" type="TextureRect" parent="Pantalla" unique_id=572353840]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("2_wg20l")
+expand_mode = 1
+stretch_mode = 6
 
 [node name="OverlayOscuro" type="ColorRect" parent="Pantalla" unique_id=1263595718]
 layout_mode = 1

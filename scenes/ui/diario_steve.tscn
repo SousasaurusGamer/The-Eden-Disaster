@@ -53,14 +53,15 @@ layout_mode = 2
 
 [node name="Titulo" type="Label" parent="Pantalla/Centro/Panel/Margen/Principal/Cabecera" unique_id=1355537052]
 layout_mode = 2
-text = "DIARIO DE STEVE"
+text = "STEVE'S JOURNAL"
 
 [node name="Contador" type="Label" parent="Pantalla/Centro/Panel/Margen/Principal/Cabecera" unique_id=1626853991]
 layout_mode = 2
 
 [node name="Cerrar" type="Button" parent="Pantalla/Centro/Panel/Margen/Principal/Cabecera" unique_id=183011289]
 layout_mode = 2
-text = "CERRAR"
+text = "CLOSE
+}"
 
 [node name="Columnas" type="HBoxContainer" parent="Pantalla/Centro/Panel/Margen/Principal" unique_id=490456541]
 layout_mode = 2

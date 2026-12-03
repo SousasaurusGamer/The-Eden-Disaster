@@ -6,8 +6,10 @@ z_index = -15
 [node name="01_FondoMetalico" type="Node2D" parent="." unique_id=601711759]
 
 [node name="FondoTotal001" type="ColorRect" parent="01_FondoMetalico" unique_id=1770190288]
-offset_right = 1360.0
-offset_bottom = 640.0
+offset_left = -800.0
+offset_top = -600.0
+offset_right = 2700.0
+offset_bottom = 1400.0
 mouse_filter = 2
 color = Color(0.12549, 0.172549, 0.207843, 1)
 

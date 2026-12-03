@@ -42,7 +42,7 @@ offset_left = -85.0
 offset_top = -80.0
 offset_right = 74.0
 offset_bottom = -57.0
-text = "PULSA E PARA ABRIR"
+text = "PRESS E TO OPEN"
 
 [node name="SonidoAparicion" type="AudioStreamPlayer2D" parent="." unique_id=220161473]
 process_mode = 3

@@ -712,19 +712,17 @@ antialiased = true
 collision_layer = 0
 script = ExtResource("1_westh")
 id_nota = "nota_002"
-titulo_nota = "ARCHIVO 002 - EL ROSTRO DE EDÉN"
-contenido = "CAMPAÑA PÚBLICA DEL PROYECTO EDÉN
+titulo_nota = "FILE 002 - THE FACE"
+contenido = "PROJECT EDEN PUBLIC CAMPAIGN
 
-Prometimos devolver la vida al planeta.
+We promised to bring life back to the planet.
 
-Steve era el rostro visible del proyecto.
-
-Sus investigaciones, junto a Elena, impulsaron el primer experimento de restauración vegetal."
+Steve was the public face of the project."
 imagen_recuerdo = ExtResource("2_8he2m")
-pensamiento_steve = "¿Ese... soy yo?
-Mi nombre estaba en la publicidad de toda la ciudad...
-¿Yo fui quien impulsó el Proyecto Edén?
-Entonces... ¿qué responsabilidad tuve en el desastre?"
+pensamiento_steve = "Is that... me?
+My name was on advertisements all over the city...
+Was I the one who promoted Project Eden?
+Then... how much responsibility did I have for the disaster?"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="LectorCartel" unique_id=865380342]
 position = Vector2(7.75, -101.5)
@@ -737,4 +735,4 @@ offset_top = -201.0
 offset_right = 122.0
 offset_bottom = -170.0
 theme_override_font_sizes/font_size = 22
-text = "PRESIONA E PARA LEER"
+text = "PRESS E TO READ"
