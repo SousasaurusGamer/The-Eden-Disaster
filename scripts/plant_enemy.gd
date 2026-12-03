@@ -1,4 +1,3 @@
-
 extends CharacterBody2D
 
 # ESCENAS
@@ -27,6 +26,10 @@ var fotograma_golpe: int = 5
 )
 
 @onready var area_dano: Area2D = $AreaDano
+@onready var sonido_dano: AudioStreamPlayer2D = $SonidoDano
+@onready var sonido_muerte: AudioStreamPlayer2D = $SonidoMuerte
+@onready var sonido_espinas: AudioStreamPlayer2D = $SonidoEspinas
+
 
 # VARIABLES
 var health: int
@@ -158,12 +161,16 @@ func _on_sprite_frame_changed() -> void:
 		aplicar_golpe_espinas()
 
 
+
 # APLICAR DANO
 func aplicar_golpe_espinas() -> void:
 	if golpe_aplicado:
 		return
 
 	golpe_aplicado = true
+
+	# Reproducir sonido al extender las espinas
+	sonido_espinas.play()
 
 	# Revisar jugadores dentro del area
 	for body in area_dano.get_overlapping_bodies():
@@ -175,6 +182,7 @@ func aplicar_golpe_espinas() -> void:
 			body.take_damage(attack_damage)
 
 			print("Espinas golpearon a Steve")
+
 
 
 # TERMINAR ANIMACION DE ATAQUE
@@ -190,28 +198,52 @@ func _on_sprite_animation_finished() -> void:
 		sprite.play("idle")
 
 
+# ==========================================
 # SOLTAR MUNICION
+# ==========================================
+
 func soltar_municion() -> void:
 	if randf() > probabilidad_municion:
 		return
 
+	# Crear la caja de municion
 	var caja = CAJA_MUNICION.instantiate()
 
-	get_tree().current_scene.add_child(caja)
-
-	caja.global_position = (
+	# Guardar la posicion donde murio el enemigo
+	var posicion_caja: Vector2 = (
 		global_position + Vector2(0, -12)
+	)
+
+	# Agregar la caja cuando termine el proceso de fisica
+	get_tree().current_scene.call_deferred(
+		"add_child",
+		caja
+	)
+
+	# Colocarla en su posicion despues de agregarla
+	caja.set_deferred(
+		"global_position",
+		posicion_caja
 	)
 
 	print("El enemigo solto municion")
 
 
+
+# ==========================================
 # RECIBIR DANO
+# ==========================================
+
 func take_damage(amount: int) -> void:
-	if derrotado:
+	if derrotado or amount <= 0:
 		return
 
+	# Reducir la vida
 	health -= amount
+
+	# Reproducir sonido de impacto
+	if health > 0:
+		sonido_dano.play()
 
 	print("Vida del enemigo: ", health)
 
@@ -219,7 +251,11 @@ func take_damage(amount: int) -> void:
 		die()
 
 
+
+# ==========================================
 # MORIR
+# ==========================================
+
 func die() -> void:
 	if derrotado:
 		return
@@ -228,6 +264,24 @@ func die() -> void:
 
 	print("Enemigo derrotado")
 
+	# Reproducir el sonido de muerte
+	if sonido_muerte.stream != null:
+
+		# Separar el sonido del enemigo
+		# para que no desaparezca con el
+		sonido_muerte.reparent(
+			get_tree().current_scene
+		)
+
+		# Eliminar el reproductor al terminar
+		sonido_muerte.finished.connect(
+			sonido_muerte.queue_free
+		)
+
+		sonido_muerte.play()
+
+	# Soltar municion normalmente
 	soltar_municion()
 
+	# Eliminar la planta
 	queue_free()

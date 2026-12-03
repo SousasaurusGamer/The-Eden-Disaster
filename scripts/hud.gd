@@ -93,33 +93,44 @@ func actualizar_municion() -> void:
 	]
 
 
+
+# ==========================================
 # RECARGA AUTOMATICA
+# ==========================================
+
 func actualizar_recarga(delta: float) -> void:
 	var recargando: bool = bool(steve.get("recargando"))
 
 	if recargando:
-		var duracion: float = float(steve.get("recarga_mejorada"))
+		# Tiempo base de recarga de Steve
+		var duracion: float = 2.0 * MejorasJugador.multiplicador_recarga
 
 		# Detectar cuando empieza una recarga
 		if not estaba_recargando:
 			tiempo_recarga_restante = duracion
 			reload_bar.max_value = duracion
+			reload_bar.value = 0.0
 
+		# Actualizar tiempo restante
 		tiempo_recarga_restante = maxf(
 			tiempo_recarga_restante - delta,
 			0.0
 		)
 
+		# Actualizar barra de recarga
 		reload_bar.value = duracion - tiempo_recarga_restante
 
-		recarga_label.text = "RELOADING... %.1f s" % tiempo_recarga_restante
+		# Mostrar tiempo restante
+		recarga_label.text = "RECARGANDO... %.1f s" % tiempo_recarga_restante
 
 		recarga_label.show()
 		reload_bar.show()
 
 	else:
+		# Ocultar barra cuando termina la recarga
 		recarga_label.hide()
 		reload_bar.hide()
+
 		tiempo_recarga_restante = 0.0
 
 	estaba_recargando = recargando

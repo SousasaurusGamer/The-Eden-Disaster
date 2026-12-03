@@ -99,7 +99,6 @@ animations = [{
 radius = 15.0
 
 [node name="ProyectilVenenoso" type="Area2D" unique_id=1731804709]
-scale = Vector2(1.5, 1.5)
 script = ExtResource("1_7yap0")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1520829254]

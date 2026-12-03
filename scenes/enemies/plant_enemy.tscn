@@ -4,6 +4,9 @@
 [ext_resource type="Texture2D" uid="uid://basol22d1t8y5" path="res://assets/enemies/plant_enemy_idle.png" id="2_b0n8e"]
 [ext_resource type="Texture2D" uid="uid://f1qb57b3xgeb" path="res://assets/enemies/plant_enemy_spikes.png" id="3_5vclp"]
 [ext_resource type="Script" uid="uid://j0srbxpubj73" path="res://scripts/dano_contacto_planta.gd" id="3_gb2jg"]
+[ext_resource type="AudioStream" uid="uid://bf4411as8m301" path="res://assets/audio/sfx/06_impacto_planta_organico.wav" id="5_5vclp"]
+[ext_resource type="AudioStream" uid="uid://daxt7k4k1fpq6" path="res://assets/audio/sfx/07_muerte_planta.wav" id="6_h1fwu"]
+[ext_resource type="AudioStream" uid="uid://c3j7qr5e82sqw" path="res://assets/audio/sfx/08_ataque_espinas_planta.wav" id="7_xn4d8"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_h1fwu"]
 atlas = ExtResource("2_b0n8e")
@@ -181,3 +184,15 @@ script = ExtResource("3_gb2jg")
 [node name="CollisionShape2D" type="CollisionShape2D" parent="AreaDano" unique_id=2078434095]
 position = Vector2(0, -9)
 shape = SubResource("CircleShape2D_kmatr")
+
+[node name="SonidoDano" type="AudioStreamPlayer2D" parent="." unique_id=1142393313]
+stream = ExtResource("5_5vclp")
+volume_db = -5.0
+
+[node name="SonidoMuerte" type="AudioStreamPlayer2D" parent="." unique_id=156926913]
+stream = ExtResource("6_h1fwu")
+volume_db = -5.0
+
+[node name="SonidoEspinas" type="AudioStreamPlayer2D" parent="." unique_id=1237237682]
+stream = ExtResource("7_xn4d8")
+volume_db = -6.0

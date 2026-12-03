@@ -1,0 +1,203 @@
+[gd_scene format=3 uid="uid://bbglbhfknocgw"]
+
+[ext_resource type="Script" uid="uid://cgoirp73hr8q" path="res://scripts/final_historia.gd" id="1_fe37e"]
+[ext_resource type="Texture2D" uid="uid://8mo5a35dpcy7" path="res://assets/ui/fondo_victoria.png" id="2_8wkod"]
+[ext_resource type="AudioStream" uid="uid://31p0d4026yym" path="res://assets/audio/musica/06_escena_final.ogg" id="3_a6fe7"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_op1xx"]
+bg_color = Color(0.039215688, 0.1254902, 0.14117648, 0.8509804)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.5372549, 0.89411765, 0.627451, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_8wkod"]
+bg_color = Color(0.09411765, 0.21960784, 0.18039216, 1)
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+border_color = Color(0.30980393, 0.6862745, 0.56078434, 1)
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_right = 16
+corner_radius_bottom_left = 16
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_rv4t1"]
+bg_color = Color(0.07058824, 0.16862746, 0.13333334, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.72156864, 1, 0.8156863, 1)
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_right = 16
+corner_radius_bottom_left = 16
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_a6fe7"]
+bg_color = Color(0.14117648, 0.32941177, 0.2627451, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.5529412, 0.9098039, 0.6313726, 1)
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_right = 16
+corner_radius_bottom_left = 16
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_xm34c"]
+bg_color = Color(0.101960786, 0.12156863, 0.11372549, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.29803923, 0.3529412, 0.33333334, 1)
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_right = 16
+corner_radius_bottom_left = 16
+
+[node name="FinalHistoria" type="CanvasLayer" unique_id=1456133087]
+script = ExtResource("1_fe37e")
+
+[node name="Narracion" type="Control" parent="." unique_id=818726181]
+visible = false
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="FondoNarracion" type="ColorRect" parent="Narracion" unique_id=554679807]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.023529412, 0.08235294, 0.11372549, 0.9019608)
+
+[node name="FondoVictoria" type="Sprite2D" parent="Narracion" unique_id=1766438167]
+position = Vector2(576.49994, 325)
+scale = Vector2(0.68720096, 0.69075453)
+texture = ExtResource("2_8wkod")
+
+[node name="CajaDialogo" type="Panel" parent="Narracion" unique_id=598014355]
+layout_mode = 1
+anchors_preset = -1
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 270.0
+offset_top = -180.0
+offset_right = -30.0
+offset_bottom = -25.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_op1xx")
+
+[node name="NombreSteve" type="Label" parent="Narracion" unique_id=822328922]
+layout_mode = 1
+anchors_preset = -1
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 290.0
+offset_top = -175.0
+offset_right = 450.0
+offset_bottom = -132.0
+theme_override_colors/font_color = Color(0.654902, 0.9607843, 0.7294118, 1)
+theme_override_colors/font_outline_color = Color(0.023529412, 0.08235294, 0.11372549, 1)
+theme_override_constants/outline_size = 5
+theme_override_font_sizes/font_size = 22
+text = "STEVE"
+
+[node name="CentroNarracion" type="CenterContainer" parent="Narracion" unique_id=697456548]
+layout_mode = 1
+anchors_preset = -1
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 290.0
+offset_top = -153.0
+offset_right = -48.0
+offset_bottom = -43.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="MensajeSteve" type="Label" parent="Narracion/CentroNarracion" unique_id=965359289]
+custom_minimum_size = Vector2(650, 0)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.9490196, 0.9764706, 0.95686275, 1)
+theme_override_colors/font_outline_color = Color(0.023529412, 0.08235294, 0.11372549, 1)
+theme_override_constants/outline_size = 5
+theme_override_font_sizes/font_size = 25
+autowrap_mode = 3
+
+[node name="PantallaFinal" type="Control" parent="." unique_id=554688984]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="FondoFinal" type="ColorRect" parent="PantallaFinal" unique_id=885682754]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.023529412, 0.0627451, 0.08627451, 0.9607843)
+
+[node name="CentroFinal" type="CenterContainer" parent="PantallaFinal" unique_id=872527986]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="OpcionesFinal" type="VBoxContainer" parent="PantallaFinal/CentroFinal" unique_id=1702199936]
+layout_mode = 2
+theme_override_constants/separation = 22
+
+[node name="TituloFinal" type="Label" parent="PantallaFinal/CentroFinal/OpcionesFinal" unique_id=821707644]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.9490196, 0.95686275, 0.9372549, 1)
+theme_override_colors/font_outline_color = Color(0.09411765, 0.22745098, 0.1882353, 1)
+theme_override_constants/outline_size = 20
+theme_override_font_sizes/font_size = 38
+text = "THE EDEN DISASTER"
+horizontal_alignment = 1
+
+[node name="SubtituloFinal" type="Label" parent="PantallaFinal/CentroFinal/OpcionesFinal" unique_id=1112521512]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.5411765, 0.8352941, 0.654902, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 20
+theme_override_font_sizes/font_size = 22
+text = "TO BE CONTINUED"
+horizontal_alignment = 1
+
+[node name="BotonMenu" type="Button" parent="PantallaFinal/CentroFinal/OpcionesFinal" unique_id=1421043306]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.9490196, 0.95686275, 0.9372549, 1)
+theme_override_font_sizes/font_size = 18
+theme_override_styles/normal = SubResource("StyleBoxFlat_8wkod")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_rv4t1")
+theme_override_styles/hover = SubResource("StyleBoxFlat_a6fe7")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_xm34c")
+text = "MAIN MENU"
+
+[node name="MusicaFinal" type="AudioStreamPlayer" parent="." unique_id=1388938902]
+stream = ExtResource("3_a6fe7")
+volume_db = -8.0
+autoplay = true

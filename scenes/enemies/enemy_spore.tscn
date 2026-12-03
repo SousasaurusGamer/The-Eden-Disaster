@@ -91,7 +91,7 @@ animations = [{
 "texture": SubResource("AtlasTexture_ci4cr")
 }],
 "loop": 1,
-"name": &"bala",
+"name": &"volar",
 "speed": 10.0
 }]
 
@@ -102,13 +102,13 @@ radius = 4.25
 scale = Vector2(3, 3)
 collision_layer = 16
 script = ExtResource("1_62db7")
+speed = 300.0
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1911995850]
 position = Vector2(-2, 0)
 scale = Vector2(0.063535914, 0.07700277)
 sprite_frames = SubResource("SpriteFrames_op1xx")
-animation = &"bala"
-frame_progress = 0.7758797
+animation = &"volar"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1314353214]
 shape = SubResource("CircleShape2D_op1xx")

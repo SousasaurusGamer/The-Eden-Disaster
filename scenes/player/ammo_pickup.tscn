@@ -1,14 +1,21 @@
 [gd_scene format=3 uid="uid://clb203aksgex6"]
 
 [ext_resource type="Script" uid="uid://dr5mpioccgmrc" path="res://scripts/ammo_pickup.gd" id="1_d0dgo"]
+[ext_resource type="Texture2D" uid="uid://df37ct47utvo" path="res://assets/weapons/Caja de munición militar pixel art.png" id="2_ntwhp"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_op1xx"]
-size = Vector2(18, 18)
+size = Vector2(43, 22)
 
 [node name="AmmoPickup" type="Area2D" unique_id=1355191995]
 script = ExtResource("1_d0dgo")
 
+[node name="CajaDeMuniciónMilitarPixelArt" type="Sprite2D" parent="." unique_id=1909006475]
+position = Vector2(0, -15)
+scale = Vector2(0.039876305, 0.05273438)
+texture = ExtResource("2_ntwhp")
+
 [node name="ColorRect" type="ColorRect" parent="." unique_id=1571563812]
+visible = false
 offset_left = -9.0
 offset_top = -9.0
 offset_right = 9.0
@@ -16,4 +23,5 @@ offset_bottom = 9.0
 color = Color(1, 0.9411765, 0.15686275, 1)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1712009822]
+position = Vector2(-1, -8)
 shape = SubResource("RectangleShape2D_op1xx")
