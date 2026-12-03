@@ -49,8 +49,8 @@ shape = SubResource("RectangleShape2D_op1xx")
 
 [node name="Aviso" type="Label" parent="." unique_id=1809389209]
 z_index = 2
-offset_left = -44.0
-offset_top = -49.0
-offset_right = 96.0
-offset_bottom = -26.0
+offset_left = -46.0
+offset_top = -44.0
+offset_right = 94.0
+offset_bottom = -21.0
 text = "PRESS E TO ENTER"

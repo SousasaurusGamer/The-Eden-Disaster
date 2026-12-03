@@ -163,16 +163,19 @@ scale = Vector2(1.5, 1.5)
 scale = Vector2(1.3, 1.3)
 
 [node name="SporeShooter4" parent="enemigos" unique_id=1111440388 instance=ExtResource("5_pksu5")]
-position = Vector2(3461.5386, 45.38462)
+position = Vector2(3257.6924, 46.92308)
+
+[node name="SporeShooter5" parent="enemigos" unique_id=428102256 instance=ExtResource("5_pksu5")]
+position = Vector2(3456.9233, 51.538452)
 
 [node name="SporeShooter3" parent="enemigos" unique_id=821515555 instance=ExtResource("5_pksu5")]
-position = Vector2(2490.7693, 120.769226)
+position = Vector2(2199.231, 54.615387)
 
 [node name="SporeShooter2" parent="enemigos" unique_id=103427737 instance=ExtResource("5_pksu5")]
 position = Vector2(581.3333, 56.666664)
 
-[node name="SporeShooter" parent="enemigos" unique_id=428102256 instance=ExtResource("5_pksu5")]
-position = Vector2(1476.9232, 70.76923)
+[node name="SporeShooter" parent="enemigos" unique_id=1931017325 instance=ExtResource("5_pksu5")]
+position = Vector2(1485.3846, 79.230774)
 
 [node name="PlantEnemy6" parent="enemigos" unique_id=1167385387 instance=ExtResource("3_wyqnf")]
 position = Vector2(3069.231, 450.7693)
@@ -194,7 +197,7 @@ position = Vector2(530.00006, 456.9231)
 
 [node name="CofreMejoras" parent="." unique_id=698091632 node_paths=PackedStringArray("enemigos_de_zona") instance=ExtResource("10_nqxve")]
 position = Vector2(4221, 587)
-enemigos_de_zona = [NodePath("../enemigos/PlantEnemy4"), NodePath("../enemigos/PlantEnemy5"), NodePath("../enemigos/PlantEnemy6"), NodePath("../enemigos/SporeShooter4"), NodePath("../enemigos/SporeShooter3")]
+enemigos_de_zona = [NodePath("../enemigos/PlantEnemy4"), NodePath("../enemigos/PlantEnemy5"), NodePath("../enemigos/PlantEnemy6"), NodePath("../enemigos/SporeShooter4"), NodePath("../enemigos/SporeShooter3"), NodePath("../enemigos/SporeShooter5")]
 id_cofre = "ciudad_1"
 
 [node name="CofreMejoras2" parent="." unique_id=1385011170 node_paths=PackedStringArray("enemigos_de_zona") instance=ExtResource("10_nqxve")]

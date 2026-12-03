@@ -220,7 +220,20 @@ grow_vertical = 2
 script = ExtResource("1_tu06j")
 escena_primer_nivel = "uid://cap31o2f8dawg"
 
+[node name="FondoAdaptado" type="TextureRect" parent="." unique_id=1553794343]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("2_guvrm")
+expand_mode = 1
+stretch_mode = 6
+
 [node name="FondoMenu" type="Sprite2D" parent="." unique_id=1738114055]
+visible = false
 position = Vector2(576, 328)
 texture = ExtResource("2_guvrm")
 

@@ -91,6 +91,18 @@ position = Vector2(576.49994, 325)
 scale = Vector2(0.68720096, 0.69075453)
 texture = ExtResource("2_8wkod")
 
+[node name="FondoVictoriaAdaptable" type="TextureRect" parent="Narracion" unique_id=1268502912]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("2_8wkod")
+expand_mode = 1
+stretch_mode = 6
+
 [node name="CajaDialogo" type="Panel" parent="Narracion" unique_id=598014355]
 layout_mode = 1
 anchors_preset = -1

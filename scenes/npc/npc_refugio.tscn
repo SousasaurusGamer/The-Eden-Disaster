@@ -32,8 +32,8 @@ position = Vector2(0, -45)
 shape = SubResource("RectangleShape2D_op1xx")
 
 [node name="Aviso" type="Label" parent="." unique_id=2001193479]
-offset_left = -95.0
+offset_left = -66.0
 offset_top = -52.0
-offset_right = 109.0
+offset_right = 70.0
 offset_bottom = -29.0
-text = "PRESIONA E PARA HABLAR"
+text = "PRESS E TO TALK"

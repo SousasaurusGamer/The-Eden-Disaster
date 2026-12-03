@@ -763,5 +763,5 @@ theme_override_colors/font_shadow_color = Color(0, 0.09, 0.06, 0.96)
 theme_override_constants/shadow_offset_x = 1
 theme_override_constants/shadow_offset_y = 2
 theme_override_font_sizes/font_size = 40
-text = "PRESIONA E PARA RECOGER"
+text = "PRESS E TO COLLECT"
 horizontal_alignment = 1
