@@ -1,4 +1,3 @@
-
 extends CharacterBody2D
 
 # ==========================================
@@ -12,6 +11,11 @@ extends CharacterBody2D
 @onready var brazo_pistola: Sprite2D = $WeaponPivot/BrazoPistola
 @onready var sprite: AnimatedSprite2D = $Visual/AnimatedSprite2D
 @onready var muzzle: Marker2D = $WeaponPivot/Muzzle
+@onready var sonido_disparo: AudioStreamPlayer2D = $SonidoDisparo
+@onready var sonido_disparo_cargado: AudioStreamPlayer2D = $SonidoDisparoCargado
+@onready var sonido_recarga: AudioStreamPlayer2D = $SonidoRecarga
+@onready var sonido_dano: AudioStreamPlayer2D = $SonidoDano
+@onready var sonido_muerte: AudioStreamPlayer2D = $SonidoMuerte
 
 
 # ==========================================
@@ -26,7 +30,6 @@ extends CharacterBody2D
 const BULLET_SCENE = preload("res://scenes/player/bullet.tscn")
 const DEFEAT_SCENE = preload("res://scenes/ui/pantalla_derrota.tscn")
 
-const VIDA_BASE: int = 100
 const RECARGA_BASE: float = 2.0
 
 
@@ -34,7 +37,7 @@ const RECARGA_BASE: float = 2.0
 # MOVIMIENTO
 # ==========================================
 
-const SPEED = 300.0
+const SPEED = 200.0
 const JUMP_FORCE = -600.0
 
 const CHARGE_TIME = 0.8
@@ -97,17 +100,9 @@ var reproduciendo_disparo: bool = false
 
 
 # ==========================================
-# MEJORAS
-# ==========================================
-
-var vida_maxima_mejorada: int = 100
-var recarga_mejorada: float = 2.0
-var multiplicador_dano: float = 1.0
-
-
-# ==========================================
 # INICIO
 # ==========================================
+
 
 func _ready() -> void:
 	add_to_group("player")
@@ -117,16 +112,13 @@ func _ready() -> void:
 		_on_sprite_animation_finished
 	)
 
-	# Aplicar mejoras
-	aplicar_mejoras()
+	# Aplicar vida maxima extra SIN curar a Steve
+	max_health += MejorasJugador.vida_extra
 
+	# Recuperar la capacidad extra del cargador
+	max_ammo += MejorasJugador.balas_extra_cargador
+	
 	if GameState.has_saved_stats:
-		health = clampi(
-			GameState.health,
-			1,
-			max_health
-		)
-
 		ammo = clampi(
 			GameState.ammo,
 			0,
@@ -139,20 +131,37 @@ func _ready() -> void:
 			reserva_maxima
 		)
 	else:
-		health = max_health
 		ammo = max_ammo
 		municion_reserva = 0
+
+	# Recuperar la vida actual de Steve
+	if MejorasJugador.vida_actual_guardada >= 0:
+		health = clampi(
+			MejorasJugador.vida_actual_guardada,
+			1,
+			max_health
+		)
+
+	elif GameState.has_saved_stats:
+		health = clampi(
+			GameState.health,
+			1,
+			max_health
+		)
+
+	else:
+		health = max_health
 
 	print("Vida de Steve: ", health, "/", max_health)
 	print("Municion de Steve: ", ammo)
 	print("Municion de reserva: ", municion_reserva)
-	print("Multiplicador de dano: ", multiplicador_dano)
-	print("Tiempo de recarga: ", recarga_mejorada)
+	print("Tiempo de recarga: ", RECARGA_BASE)
 
 	# Animacion inicial
 	if sprite.sprite_frames != null:
 		if sprite.sprite_frames.has_animation("idle"):
 			sprite.play("idle")
+
 
 
 # ==========================================
@@ -214,16 +223,16 @@ func _physics_process(delta: float) -> void:
 		roll_time = ROLL_DURATION
 		roll_cooldown = ROLL_COOLDOWN
 
-		# Interrumpir la animacion de disparo
+		# Interrumpir animacion de disparo
 		reproduciendo_disparo = false
 
-		# Determinar direccion de la rodada
+		# Determinar direccion de rodada
 		if absf(direction) > 0.01:
 			roll_direction = signf(direction)
 		else:
 			roll_direction = facing_direction
 
-		# Reproducir animacion de rodar
+		# Reproducir animacion
 		if sprite.sprite_frames != null:
 			if sprite.sprite_frames.has_animation("roll"):
 				sprite.stop()
@@ -242,7 +251,8 @@ func _physics_process(delta: float) -> void:
 		visual.scale.x = roll_direction
 
 	else:
-		velocity.x = direction * SPEED
+		velocity.x = direction * SPEED * MejorasJugador.multiplicador_velocidad
+
 		visual.scale.x = facing_direction
 
 	# ======================================
@@ -319,7 +329,7 @@ func _physics_process(delta: float) -> void:
 	# Movimiento fisico
 	move_and_slide()
 
-	# Animaciones
+	# Actualizar animaciones
 	actualizar_animaciones()
 
 
@@ -340,9 +350,8 @@ func deal_damage() -> void:
 
 			enemigos_golpeados.append(body)
 
-			body.take_damage(
-				calcular_dano_mejorado(ATTACK_DAMAGE)
-			)
+			# Dano fijo sin mejoras
+			body.take_damage(ATTACK_DAMAGE)
 
 			print("Enemigo golpeado: ", body.name)
 
@@ -375,11 +384,26 @@ func take_damage(amount: int) -> void:
 		return
 
 	# Invulnerabilidad durante la rodada
+	
 	if roll_time > 0.0:
 		print("Steve esquivo el ataque")
 		return
 
+	# Reproducir sonido al recibir dano
+	if amount > 0:
+		sonido_dano.play()
+
+	
+	# Reducir la vida de Steve
 	health = maxi(health - amount, 0)
+
+	# Elegir el sonido dependiendo de la vida
+	if amount > 0:
+		if health <= 0:
+			sonido_muerte.play()
+		else:
+			sonido_dano.play()
+
 
 	print("Vida de Steve: ", health, "/", max_health)
 
@@ -387,6 +411,9 @@ func take_damage(amount: int) -> void:
 		is_dead = true
 
 		print("Steve ha muerto")
+
+		# Reiniciar la vida guardada para la siguiente partida
+		MejorasJugador.vida_actual_guardada = -1
 
 		GameState.has_saved_stats = false
 
@@ -412,10 +439,19 @@ func shoot(charged: bool = false) -> void:
 	if charged and ammo < CHARGED_AMMO_COST:
 		charged = false
 
+	
 	# Crear bala
 	var bullet = BULLET_SCENE.instantiate()
 
+	# Reproducir el sonido correspondiente al disparo
+	if charged:
+		sonido_disparo_cargado.play()
+	else:
+		sonido_disparo.play()
+
+
 	get_tree().current_scene.add_child(bullet)
+
 
 	bullet.global_position = muzzle.global_position
 
@@ -430,7 +466,8 @@ func shoot(charged: bool = false) -> void:
 
 	# Disparo cargado
 	if charged:
-		bullet.damage = calcular_dano_mejorado(30)
+		# Dano fijo de 30
+		bullet.damage = roundi(30.0 * MejorasJugador.multiplicador_dano)
 		bullet.speed = 450.0
 		bullet.scale = Vector2(1.8, 1.8)
 
@@ -440,7 +477,8 @@ func shoot(charged: bool = false) -> void:
 
 	# Disparo normal
 	else:
-		bullet.damage = calcular_dano_mejorado(10)
+		# Dano fijo de 10
+		bullet.damage = roundi(10.0 * MejorasJugador.multiplicador_dano)
 
 		ammo -= 1
 
@@ -448,9 +486,10 @@ func shoot(charged: bool = false) -> void:
 
 	# Animacion de Steve disparando
 	reproducir_animacion_disparo()
+	
+	# Tiempo entre disparos con modificador CADENCIA
+	tiempo_disparo = intervalo_disparo / MejorasJugador.multiplicador_cadencia
 
-	# Tiempo entre disparos
-	tiempo_disparo = intervalo_disparo
 
 	print("Municion restante: ", ammo)
 	print("Proximo disparo en: ", intervalo_disparo, " segundos")
@@ -512,10 +551,17 @@ func recargar_automaticamente() -> void:
 		return
 
 	recargando = true
+	sonido_recarga.play()
 
 	print("Steve esta recargando...")
 
-	await get_tree().create_timer(recarga_mejorada).timeout
+	# Aplicar el modificador de recarga
+	var tiempo_recarga: float = (
+		RECARGA_BASE * MejorasJugador.multiplicador_recarga
+	)
+
+	await get_tree().create_timer(tiempo_recarga).timeout
+
 
 	if not is_inside_tree() or is_dead:
 		return
@@ -533,27 +579,6 @@ func recargar_automaticamente() -> void:
 	print("Recarga terminada")
 	print("Balas principales: ", ammo, "/", max_ammo)
 	print("Balas guardadas: ", municion_reserva)
-
-
-# ==========================================
-# APLICAR MEJORAS
-# ==========================================
-
-func aplicar_mejoras() -> void:
-	# Mejoras de vida
-	vida_maxima_mejorada = VIDA_BASE + GameState.mejoras_vida * 10
-
-	max_health = vida_maxima_mejorada
-
-	# Mejoras de dano
-	multiplicador_dano = 1.0 + GameState.mejoras_dano * 0.05
-
-	# Mejoras de recarga
-	recarga_mejorada = RECARGA_BASE - GameState.mejoras_recarga * 0.1
-
-
-func calcular_dano_mejorado(dano_base: int) -> int:
-	return roundi(dano_base * multiplicador_dano)
 
 
 # ==========================================
@@ -640,3 +665,46 @@ func _on_sprite_animation_finished() -> void:
 
 		if roll_time <= 0.0:
 			actualizar_animaciones()
+
+
+# ==========================================
+# MEJORA: VITALIDAD
+# ==========================================
+
+func aumentar_vida_maxima(cantidad: int) -> void:
+	max_health += cantidad
+
+	# Aumentar tambien la vida actual
+	health = mini(health + cantidad, max_health)
+
+	print("Vida maxima: ", max_health)
+	print("Vida actual: ", health)
+
+
+# ==========================================
+# GUARDAR VIDA AL SALIR DEL NIVEL
+# ==========================================
+
+func _exit_tree() -> void:
+	if health > 0:
+		MejorasJugador.vida_actual_guardada = health
+		print("Vida guardada de Steve: ", health)
+
+
+# ==========================================
+# MEJORA: CARGADOR AMPLIADO
+# ==========================================
+
+func aumentar_capacidad_cargador(cantidad: int) -> void:
+	if cantidad <= 0:
+		return
+
+	# Aumentar la capacidad maxima
+	max_ammo += cantidad
+
+	# Añadir las nuevas balas al cargador
+	ammo = mini(ammo + cantidad, max_ammo)
+
+	print("CARGADOR AMPLIADO ACTIVADO")
+	print("Capacidad maxima: ", max_ammo)
+	print("Balas actuales: ", ammo)

@@ -29,6 +29,9 @@ var fotograma_disparo: int = 5
 @onready var pivote_disparo: Node2D = $PivoteDisparo
 
 @onready var punto_disparo: Marker2D = $PivoteDisparo/PuntoDisparo
+@onready var sonido_dano: AudioStreamPlayer2D = $SonidoDano
+@onready var sonido_muerte: AudioStreamPlayer2D = $SonidoMuerte
+@onready var sonido_espora: AudioStreamPlayer2D = $SonidoEspora
 
 # VARIABLES
 var health: int = 20
@@ -153,6 +156,7 @@ func _on_sprite_frame_changed() -> void:
 		crear_espora()
 
 
+
 # CREAR EL PROYECTIL REAL
 func crear_espora() -> void:
 	if is_dead:
@@ -160,6 +164,9 @@ func crear_espora() -> void:
 
 	if not is_instance_valid(jugador):
 		return
+
+	# SONIDO CUANDO LA PLANTA DISPARA
+	sonido_espora.play()
 
 	var espora = ESCENA_ESPORA.instantiate()
 
@@ -184,6 +191,7 @@ func crear_espora() -> void:
 	print("Planta lanzadora disparo una espora")
 
 
+
 # TERMINAR ANIMACION DE ATAQUE
 func _on_sprite_animation_finished() -> void:
 	if is_dead:
@@ -203,12 +211,18 @@ func _on_sprite_animation_finished() -> void:
 		sprite.play("idle")
 
 
-# RECIBIR DAÑO
+
+# RECIBIR DANO
 func take_damage(amount: int) -> void:
-	if is_dead:
+	if is_dead or amount <= 0:
 		return
 
+	# Reducir la vida de la planta
 	health = maxi(health - amount, 0)
+
+	# Reproducir impacto si la planta sobrevive
+	if health > 0:
+		sonido_dano.play()
 
 	print("Vida de planta lanzadora: ", health)
 
@@ -216,7 +230,11 @@ func take_damage(amount: int) -> void:
 		die()
 
 
-# MORIR
+
+# ==========================================
+# MORIR - PLANTA LANZADORA
+# ==========================================
+
 func die() -> void:
 	if is_dead:
 		return
@@ -225,9 +243,26 @@ func die() -> void:
 
 	print("Planta lanzadora derrotada")
 
+	# Reproducir el sonido sin que se corte
+	if sonido_muerte.stream != null:
+		# Conservar la posicion del sonido
+		sonido_muerte.reparent(
+			get_tree().current_scene
+		)
+
+		# Eliminar el sonido cuando termine
+		sonido_muerte.finished.connect(
+			sonido_muerte.queue_free
+		)
+
+		sonido_muerte.play()
+
+	# Mantener el sistema de municion
 	soltar_municion()
 
+	# Eliminar la planta
 	queue_free()
+
 
 
 # SOLTAR MUNICION

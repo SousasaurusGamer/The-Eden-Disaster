@@ -3,6 +3,9 @@
 [ext_resource type="Script" uid="uid://c4s0icjvn6ngl" path="res://scripts/spore_shooter.gd" id="1_nxjul"]
 [ext_resource type="Texture2D" uid="uid://cw8oufxngk5s3" path="res://assets/enemies/spore_idle_12_frames.png" id="2_nbvf2"]
 [ext_resource type="Texture2D" uid="uid://8ns606mte3gk" path="res://assets/enemies/spore_shoot_12_frames.png" id="3_wvrw1"]
+[ext_resource type="AudioStream" uid="uid://bf4411as8m301" path="res://assets/audio/sfx/06_impacto_planta_organico.wav" id="4_wvrw1"]
+[ext_resource type="AudioStream" uid="uid://daxt7k4k1fpq6" path="res://assets/audio/sfx/07_muerte_planta.wav" id="5_qoyax"]
+[ext_resource type="AudioStream" uid="uid://cqkqfmjn0cesm" path="res://assets/audio/sfx/09_lanzamiento_espora.wav" id="6_npig1"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_qoyax"]
 atlas = ExtResource("2_nbvf2")
@@ -190,7 +193,7 @@ size = Vector2(47, 67)
 
 [node name="SporeShooter" type="StaticBody2D" unique_id=428102256]
 script = ExtResource("1_nxjul")
-attack_range = 1000.0
+attack_cooldown = 3.0
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1850979228]
 position = Vector2(-9.536743e-07, -43)
@@ -215,3 +218,15 @@ position = Vector2(0, -20)
 
 [node name="PuntoDisparo" type="Marker2D" parent="PivoteDisparo" unique_id=213839399]
 position = Vector2(34, -34)
+
+[node name="SonidoDano" type="AudioStreamPlayer2D" parent="." unique_id=23545597]
+stream = ExtResource("4_wvrw1")
+volume_db = -5.0
+
+[node name="SonidoMuerte" type="AudioStreamPlayer2D" parent="." unique_id=234145442]
+stream = ExtResource("5_qoyax")
+volume_db = -5.0
+
+[node name="SonidoEspora" type="AudioStreamPlayer2D" parent="." unique_id=1072246504]
+stream = ExtResource("6_npig1")
+volume_db = -5.0

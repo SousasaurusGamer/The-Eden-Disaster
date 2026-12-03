@@ -1,0 +1,58 @@
+[gd_scene format=3 uid="uid://2ekpykn7t7hg"]
+
+[ext_resource type="Script" uid="uid://e2rjwqcwm8o6" path="res://scripts/cofre_mejoras.gd" id="1_xqu5e"]
+[ext_resource type="Texture2D" uid="uid://d2j8v3otteepf" path="res://assets/recuerdos/Cofre biotecnológico de ciencia ficción.png" id="2_fyjys"]
+[ext_resource type="AudioStream" uid="uid://bj84l8jr6amyi" path="res://assets/audio/sfx/10_cofre_eden_aparece.wav" id="3_frssb"]
+[ext_resource type="AudioStream" uid="uid://dbucirpfqu41n" path="res://assets/audio/sfx/11_cofre_eden_abrir.wav" id="4_ycv71"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_op1xx"]
+size = Vector2(110, 75)
+
+[node name="CofreMejoras" type="Area2D" unique_id=698091632]
+script = ExtResource("1_xqu5e")
+
+[node name="CofreBiotecnológicoDeCienciaFicción" type="Sprite2D" parent="." unique_id=411351985]
+position = Vector2(1.1920929e-07, -22)
+scale = Vector2(0.082275406, 0.09692383)
+texture = ExtResource("2_fyjys")
+
+[node name="CuerpoCofre" type="Polygon2D" parent="." unique_id=1886756561]
+visible = false
+color = Color(0.14901961, 0.23921569, 0.25490198, 1)
+polygon = PackedVector2Array(-38, -34, 38, -34, 38, 0, -38, 0)
+uv = PackedVector2Array(-38, -34, 38, -34, 38, 0, -38, 0)
+
+[node name="TapaCofre" type="Polygon2D" parent="." unique_id=145104292]
+visible = false
+color = Color(0.32156864, 0.45490196, 0.41568628, 1)
+polygon = PackedVector2Array(-43, -45, 43, -45, 43, -32, -43, -32)
+
+[node name="Cerradura" type="Polygon2D" parent="." unique_id=1769567034]
+visible = false
+color = Color(0.45882353, 1, 0.6666667, 1)
+polygon = PackedVector2Array(-8, -38, 8, -38, 8, -22, -8, -22)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=885906478]
+position = Vector2(0, -22)
+shape = SubResource("RectangleShape2D_op1xx")
+
+[node name="Aviso" type="Label" parent="." unique_id=1980441600]
+visible = false
+offset_left = -85.0
+offset_top = -80.0
+offset_right = 74.0
+offset_bottom = -57.0
+text = "PULSA E PARA ABRIR"
+
+[node name="SonidoAparicion" type="AudioStreamPlayer2D" parent="." unique_id=220161473]
+process_mode = 3
+stream = ExtResource("3_frssb")
+volume_db = -5.0
+
+[node name="SonidoApertura" type="AudioStreamPlayer2D" parent="." unique_id=2037930803]
+process_mode = 3
+stream = ExtResource("4_ycv71")
+volume_db = -4.0
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="body_exited" from="." to="." method="_on_body_exited"]

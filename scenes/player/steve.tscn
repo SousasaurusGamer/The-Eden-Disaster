@@ -7,6 +7,11 @@
 [ext_resource type="Texture2D" uid="uid://dd5w15xjhbvv" path="res://assets/characters/Steve/steve_jump.png" id="3_nqv88"]
 [ext_resource type="Texture2D" uid="uid://nc1g1dxlrepq" path="res://assets/characters/Steve/steve_roll_8frames_1fila.png" id="4_r1bg1"]
 [ext_resource type="Texture2D" uid="uid://bg3qkjt7wfnl" path="res://assets/characters/Steve/steve_shoot.png" id="6_r1bg1"]
+[ext_resource type="AudioStream" uid="uid://cvh3sgprj6uba" path="res://assets/audio/sfx/01_disparo_steve.wav" id="8_i7lpt"]
+[ext_resource type="AudioStream" uid="uid://cfy5b44yl4pk4" path="res://assets/audio/sfx/02_disparo_cargado_steve.wav" id="9_75wis"]
+[ext_resource type="AudioStream" uid="uid://c22yriqg6pk86" path="res://assets/audio/sfx/03_recarga_steve.wav" id="10_f18ti"]
+[ext_resource type="AudioStream" uid="uid://ciou3ilwa62q3" path="res://assets/audio/sfx/04_dano_steve.wav" id="11_jx6ar"]
+[ext_resource type="AudioStream" uid="uid://dloaqdr66d27v" path="res://assets/audio/sfx/05_muerte_steve.wav" id="12_mcw82"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_mmd8e"]
 atlas = ExtResource("2_xsbkx")
@@ -453,3 +458,24 @@ color = Color(1, 1, 0.015686275, 1)
 
 [node name="Muzzle" type="Marker2D" parent="WeaponPivot" unique_id=1777388647]
 position = Vector2(34, 0)
+
+[node name="SonidoDisparo" type="AudioStreamPlayer2D" parent="." unique_id=2109848239]
+stream = ExtResource("8_i7lpt")
+volume_db = -6.0
+
+[node name="SonidoDisparoCargado" type="AudioStreamPlayer2D" parent="." unique_id=2009374294]
+stream = ExtResource("9_75wis")
+volume_db = -5.0
+
+[node name="SonidoRecarga" type="AudioStreamPlayer2D" parent="." unique_id=376743939]
+stream = ExtResource("10_f18ti")
+volume_db = -5.0
+
+[node name="SonidoDano" type="AudioStreamPlayer2D" parent="." unique_id=1154136029]
+stream = ExtResource("11_jx6ar")
+volume_db = -5.0
+
+[node name="SonidoMuerte" type="AudioStreamPlayer2D" parent="." unique_id=803329095]
+process_mode = 3
+stream = ExtResource("12_mcw82")
+volume_db = -4.0
